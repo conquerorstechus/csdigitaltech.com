@@ -36,7 +36,7 @@ export default function HTML5Development() {
   const structuredData = getStructuredData(
     "HTML5 Development Company in Florida - Custom HTML5 Web Development Services",
     "Cornerstone Digital Technologies is a leading HTML5 development company in Florida offering custom HTML5 web development, responsive design, interactive applications, and modern web solutions. Expert HTML5 developers for your business needs.",
-    "/html5-development-company-in-Florida",
+    "/html5-development-company-in-florida",
     "Service"
   );
 

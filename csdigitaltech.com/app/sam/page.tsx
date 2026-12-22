@@ -96,8 +96,9 @@ export default function SamPage() {
         <div className="w-full max-w-md flex-shrink-0">
           <div className="overflow-hidden rounded-[2rem] border border-slate-800 bg-slate-900/70 p-3 shadow-2xl shadow-slate-950/50">
             <Image
-              src="/Sam Kasimalla.png"
+              src="/sam-kasimalla.webp"
               alt="Sam Kasimalla"
+              title="Sam Kasimalla"
               width={800}
               height={1000}
               priority

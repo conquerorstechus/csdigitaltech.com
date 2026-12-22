@@ -199,7 +199,10 @@ export default function CustomLLMsClient() {
                   src='/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp'
                   alt='Custom LLM Services'
                   className='relative w-full max-w-md rounded-lg shadow-xl object-cover'
-                />
+                    width="1060"
+                    height="707"
+                    title="Custom LLM Services"
+                  />
               </div>
             </div>
           </div>

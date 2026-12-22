@@ -1,6 +1,6 @@
-import heroBg1 from '../../public/digitalmarketing-new.png';
-import heroBg2 from '../../public/technology-two.png';
-import heroBg3 from '../../public/consulting-two.png';
+import heroBg1 from '../../public/digitalmarketing-new.webp';
+import heroBg2 from '../../public/technology-two.webp';
+import heroBg3 from '../../public/consulting-two.webp';
 
 const serviceData = [
   {

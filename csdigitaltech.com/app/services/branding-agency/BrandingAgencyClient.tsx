@@ -47,9 +47,10 @@ export default function BrandingServices() {
                   src='/Digitalcloud/Group-1-min.jpg'
                   alt='Digital Marketing Services'
                   title='iConquerors Digital Marketing and SEO Services'
-                  fill
-                  className='object-contain rounded-lg shadow-md'
-                />
+                  className='absolute inset-0 h-full w-full object-contain rounded-lg shadow-md'
+                
+              width={316}
+              height={75}/>
               </div>
             </div>
 

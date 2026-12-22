@@ -433,8 +433,9 @@ export default async function PortfolioDetailPage({
                   src={item.imageintroduction || item.image}
                   alt={item.title}
                   title={`${item.title} - Project Introduction`}
-                  fill
-                  className='object-cover'
+                  width={1024}
+                  height={731}
+                  className='absolute inset-0 h-full w-full object-cover'
                 />
               </div>
 

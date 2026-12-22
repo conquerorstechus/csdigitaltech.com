@@ -21,8 +21,9 @@ const Footer = () => {
           src='/bg-footer1.webp'
           alt='Footer Background'
           title='Cornerstone Digital Technologies footer background pattern'
-          fill
-          className='object-cover'
+          width={1920}
+          height={542}
+          className='h-full w-full object-cover'
           priority={false}
         />
       </div>
@@ -137,7 +138,7 @@ const Footer = () => {
               <div className='flex items-start space-x-2 md:space-x-3'>
                 <Phone className='w-4 h-4 md:w-5 md:h-5 text-white flex-shrink-0 mt-1' />
                 <a
-                  href='tel:+1 (813)563-0060'
+                  href='tel:+18135630060'
                   className='text-sm md:text-base font-semibold text-white hover:underline leading-tight'
                 >
                   +1  (813)563-0060

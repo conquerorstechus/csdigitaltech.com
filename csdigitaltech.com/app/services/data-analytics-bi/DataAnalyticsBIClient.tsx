@@ -163,7 +163,10 @@ export default function DataAnalyticsBIClient() {
                   src='/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp'
                   alt='Data Analytics & BI Services'
                   className='relative w-full max-w-md rounded-lg shadow-xl object-cover'
-                />
+                    width="1060"
+                    height="707"
+                    title="Data Analytics & BI Services"
+                  />
               </div>
             </div>
           </div>

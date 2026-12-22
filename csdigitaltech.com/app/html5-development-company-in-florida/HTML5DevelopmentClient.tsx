@@ -57,7 +57,9 @@ export default function HTML5DevelopmentClient() {
                   alt='HTML CSS JS Badges'
                   title='HTML CSS JS Badges'
                   className='w-full max-w-3xl h-auto object-contain'
-                />
+                    width="1024"
+                    height="576"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -154,6 +156,8 @@ export default function HTML5DevelopmentClient() {
                       src={item.img}
                       alt={item.label}
                       title={item.label === 'Development' ? 'HTML Development' : item.label === 'UI/UX Design' ? 'UI/UX Design for HTML' : item.label === 'Integration' ? 'HTML Integration' : item.label === 'Discovery' ? 'HTML Discovery' : 'HTML'}
+                      width={item.img.endsWith('images.jpg') ? 275 : item.img.includes('teamwork') ? 539 : 510}
+                      height={item.img.endsWith('images.jpg') ? 183 : 340}
                       className='w-full h-40 sm:h-full object-cover grayscale group-hover:grayscale-0 transition duration-500'
                     />
                     <div className='absolute inset-0 bg-black/30 group-hover:bg-black/50 transition duration-300 flex items-center justify-center'>
@@ -174,7 +178,9 @@ export default function HTML5DevelopmentClient() {
                   alt='HTML CSS JS Badges'
                   title='HTML Development'
                   className='w-full max-w-3xl h-auto object-contain'
-                />
+                    width="1024"
+                    height="576"
+                  />
               </div>
 
               {/* Right - Text Content */}

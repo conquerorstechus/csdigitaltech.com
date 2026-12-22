@@ -44,7 +44,7 @@ export default function FullstackDevelopmentClient() {
   const techButtons = [
     { label: 'Web Development', href: '/web-development' },
     { label: 'Mobile Development', href: '/mobile-app-development' },
-    { label: 'Software Development', href: '/services/software-development-in-florida' }
+    { label: 'Software Development', href: '/services/software-development' }
   ]
 
   return (
@@ -85,7 +85,10 @@ export default function FullstackDevelopmentClient() {
                   src='/WebDevlopment/1-1-min.jpg'
                   alt='Fullstack Development Technologies'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1024"
+                    height="576"
+                    title="Fullstack Development Technologies"
+                  />
               </div>
 
               <div>

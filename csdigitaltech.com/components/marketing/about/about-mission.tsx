@@ -7,9 +7,12 @@ export function AboutMission() {
           <div className="relative">
             <div className="rounded-2xl overflow-hidden aspect-square">
               <img
-                src="/marketing/about-mission-creating.png"
+                src="/marketing/about-mission-creating.webp"
                 alt="What we're creating at Cornerstone Digital Technologies"
                 className="w-full h-full object-cover"
+                width="1376"
+                height="768"
+                title="What we're creating at Cornerstone Digital Technologies"
               />
             </div>
           </div>

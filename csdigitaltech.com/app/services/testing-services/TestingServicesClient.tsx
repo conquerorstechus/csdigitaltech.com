@@ -66,7 +66,10 @@ export default function TestingServicesClient() {
                 src='/Digitalcloud/testing-services.jpg'
                 alt='Cloud Security'
                 className='w-full max-w-sm md:max-w-md rounded-lg shadow-md object-cover transform hover:scale-105 transition-transform duration-300'
-              />
+                  width="406"
+                  height="457"
+                  title="Cloud Security"
+                />
             </div>
 
             {/* Right Text */}

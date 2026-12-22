@@ -216,7 +216,7 @@ export default function ServicesClient () {
                 <>
                   <FaArrowRight className='w-3 h-3 transform transition-transform duration-300 group-hover:-translate-x-1' />
                   <span className='transform transition-transform duration-300 group-hover:-translate-x-1'>
-                    LEARN MORE
+                    Learn more about {service.title}
                   </span>
                 </>
               )

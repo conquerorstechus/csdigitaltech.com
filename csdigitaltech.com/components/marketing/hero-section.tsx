@@ -34,6 +34,7 @@ function HeroOurWorkCardDesktop({ example }: { example: PortfolioExample }) {
           <Image
             src="/marketing/logo-cornerstone.png"
             alt="Cornerstone Digital Technologies"
+            title="Cornerstone Digital Technologies"
             width={860}
             height={290}
             className="h-7 w-auto max-w-full object-contain object-left"
@@ -46,12 +47,13 @@ function HeroOurWorkCardDesktop({ example }: { example: PortfolioExample }) {
         </span>
       </div>
       <div className="relative aspect-square bg-[#F9FAFB] overflow-hidden">
-        <Image
+        <img
           src={example.image}
           alt={example.title}
-          fill
-          className="object-cover"
-          sizes="18rem"
+          title={example.title}
+          width={1080}
+          height={1350}
+          className="absolute inset-0 h-full w-full object-cover"
         />
       </div>
       <div className="px-3 py-2 flex items-center gap-3">
@@ -90,6 +92,7 @@ function HeroOurWorkCardMobile({ example }: { example: PortfolioExample }) {
           <Image
             src="/marketing/logo-cornerstone.png"
             alt="Cornerstone Digital Technologies"
+            title="Cornerstone Digital Technologies"
             width={860}
             height={290}
             className="h-6 w-auto max-w-full object-contain object-left"
@@ -102,12 +105,13 @@ function HeroOurWorkCardMobile({ example }: { example: PortfolioExample }) {
         </span>
       </div>
       <div className="relative h-32 sm:h-40 bg-[#F9FAFB] overflow-hidden">
-        <Image
+        <img
           src={example.image}
           alt={example.title}
-          fill
-          className="object-cover"
-          sizes="(max-width: 640px) 45vw, 30vw"
+          title={example.title}
+          width={1080}
+          height={1350}
+          className="absolute inset-0 h-full w-full object-cover"
         />
       </div>
       <div className="px-2 py-1.5 flex items-center gap-2">

@@ -56,7 +56,10 @@ export default function DataScienceServicesClient() {
                   src='/WebDevlopment/one-min-1.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1000"
+                    height="556"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -106,6 +109,9 @@ export default function DataScienceServicesClient() {
                       <img
                         src={item.img}
                         alt={item.label}
+                        title={item.label}
+                        width={510}
+                        height={340}
                         className='w-full h-32 object-cover transition-transform duration-300 group-hover:scale-110'
                       />
                       <div className='absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-30 transition-all duration-300'></div>
@@ -128,7 +134,10 @@ export default function DataScienceServicesClient() {
                   src='/WebDevlopment/Screenshot-14256-min.png'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="908"
+                    height="611"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
                <div className='flex justify-center'>
@@ -136,7 +145,10 @@ export default function DataScienceServicesClient() {
                   src='/WebDevlopment/Screenshot-141-min.png'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="707"
+                    height="550"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
                <div className='flex justify-center'>
@@ -144,7 +156,10 @@ export default function DataScienceServicesClient() {
                   src='/WebDevlopment/Screenshot-1412-min.webp'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="642"
+                    height="634"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
             </div>
@@ -181,7 +196,10 @@ export default function DataScienceServicesClient() {
                   src='/WebDevlopment/Screenshot-145678-min.png'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1033"
+                    height="451"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
               </div>
 

@@ -1,5 +1,3 @@
-import Image from 'next/image'
-
 type BlogCoverProps = {
   src: string
   alt: string
@@ -10,25 +8,18 @@ type BlogCoverProps = {
 
 export function BlogCover({ src, alt, title, priority = false, className }: BlogCoverProps) {
   const imageClass = className ?? 'object-cover'
-
-  if (src.startsWith('/')) {
-    return (
-      <Image
-        src={src}
-        alt={alt}
-        title={title}
-        fill
-        priority={priority}
-        className={imageClass}
-      />
-    )
-  }
+  const external = !src.startsWith('/')
+  const width = external ? 1200 : 1280
+  const height = external ? 630 : 720
 
   return (
     <img
       src={src}
       alt={alt}
-      title={title}
+      title={title ?? alt}
+      width={width}
+      height={height}
+      decoding={priority ? 'sync' : 'async'}
       className={`absolute inset-0 h-full w-full ${imageClass}`}
     />
   )

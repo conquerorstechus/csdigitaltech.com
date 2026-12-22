@@ -73,7 +73,10 @@ export default function DigitalCloudSolutionsClient() {
                 src='/Digitalcloud/hand-holding-cloud-system-with-data-protection_53876-124620.webp'
                 alt='Cloud Security'
                 className='w-full max-w-md rounded-lg shadow-md object-cover'
-              />
+                  width="1380"
+                  height="920"
+                  title="Cloud Security"
+                />
             </div>
           </div>
         </section>

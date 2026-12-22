@@ -58,7 +58,10 @@ export default function ContentManagementServicesClient() {
                   src='/WebDevlopment/10-2-min.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1024"
+                    height="576"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -118,7 +121,10 @@ export default function ContentManagementServicesClient() {
                     src='/WebDevlopment/123-1-min.jpg'
                     alt='HTML CSS JS Badges'
                     className='w-full h-96 object-contain rounded-lg'
-                  />
+                      width="500"
+                      height="500"
+                      title="HTML CSS JS Badges"
+                    />
                 </div>
               </div>
             </div>

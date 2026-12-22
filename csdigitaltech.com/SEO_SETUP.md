@@ -86,7 +86,7 @@ NEXT_PUBLIC_FACEBOOK_URL=https://www.facebook.com/conquerorstech
 - **Image**: `/softwaredevelopment1.jpg`
 - **Structured Data**: Service schema with provider information
 
-### ✅ Digital Cloud Solutions (`/services/digital-cloud-solutions-in-Florida`)
+### ✅ Digital Cloud Solutions (`/services/digital-cloud-solutions`)
 - **Type**: Service
 - **Keywords**: 20+ keywords focused on cloud and digital solutions
 - **Image**: `/Digitalcloud/cloud-computing-banner-background-smart-city_53876-108504.webp`
@@ -94,17 +94,17 @@ NEXT_PUBLIC_FACEBOOK_URL=https://www.facebook.com/conquerorstech
 
 ## Pages Pending SEO Update
 
-### 🔄 IT Consulting (`/services/it-consulting-in-Florida`)
+### 🔄 IT Consulting (`/services/it-consulting`)
 - **Status**: Client component created, needs server component update
 - **Keywords**: IT consulting, technology consulting, Salesforce, NetSuite, SAP
 - **Image**: `/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp`
 
-### 🔄 Testing Services (`/services/testing-services-in-Florida`)
+### 🔄 Testing Services (`/services/testing-services`)
 - **Status**: Needs complete SEO implementation
 - **Keywords**: QA testing, software testing, automation testing, manual testing
 - **Image**: `/testing-services.jpg`
 
-### 🔄 Cloud Services (`/services/cloud-services-in-Florida`)
+### 🔄 Cloud Services (`/services/cloud-services`)
 - **Status**: Needs complete SEO implementation
 - **Keywords**: Cloud services, AWS, Azure, Google Cloud, cloud migration
 - **Image**: `/Digitalcloud/cloud-computing-banner-background-smart-city_53876-108504.webp`

@@ -19,28 +19,28 @@ const quickSuggestions = [
 // Complete website search data
 const searchData = [
   // AI & ML Services
-  { title: 'AI & IT Consulting', href: '/services/it-consulting-in-Florida', type: 'service', keywords: ['ai', 'artificial intelligence', 'consulting', 'it'] },
-  { title: 'AI & ML Services', href: '/services/ai-ml-services-in-Florida', type: 'service', keywords: ['ai', 'ml', 'machine learning', 'artificial intelligence'] },
-  { title: 'Custom LLMs', href: '/services/custom-llms-in-Florida', type: 'service', keywords: ['llm', 'language model', 'ai', 'gpt', 'chatbot'] },
-  { title: 'AI Learning Solutions', href: '/services/ai-learning-in-Florida', type: 'service', keywords: ['ai', 'learning', 'education', 'training'] },
+  { title: 'AI & IT Consulting', href: '/services/it-consulting', type: 'service', keywords: ['ai', 'artificial intelligence', 'consulting', 'it'] },
+  { title: 'AI & ML Services', href: '/services/ai-ml-services', type: 'service', keywords: ['ai', 'ml', 'machine learning', 'artificial intelligence'] },
+  { title: 'Custom LLMs', href: '/services/custom-llms', type: 'service', keywords: ['llm', 'language model', 'ai', 'gpt', 'chatbot'] },
+  { title: 'AI Learning Solutions', href: '/services/ai-learning', type: 'service', keywords: ['ai', 'learning', 'education', 'training'] },
   { title: 'AI-Powered MMRAG Services', href: '/ai-powered-mmrag-services-florida', type: 'service', keywords: ['ai', 'mmrag', 'rag', 'retrieval'] },
   
   // Data Services
-  { title: 'Data Analytics & BI', href: '/services/data-analytics-bi-in-Florida', type: 'service', keywords: ['data', 'analytics', 'bi', 'business intelligence', 'reporting'] },
+  { title: 'Data Analytics & BI', href: '/services/data-analytics-bi', type: 'service', keywords: ['data', 'analytics', 'bi', 'business intelligence', 'reporting'] },
   { title: 'Data Science', href: '/services/data-science', type: 'service', keywords: ['data', 'science', 'analytics', 'statistics', 'ml'] },
   { title: 'Data Science Services Florida', href: '/data-science-services-florida', type: 'service', keywords: ['data', 'science', 'analytics', 'florida'] },
   { title: 'Business Intelligence', href: '/business-intelligence', type: 'service', keywords: ['bi', 'business intelligence', 'data', 'analytics', 'reporting'] },
   { title: 'Business Intelligence Development Florida', href: '/business-intelligence-development-company-in-florida', type: 'service', keywords: ['bi', 'business intelligence', 'florida'] },
   
   // Software Development
-  { title: 'Software Development', href: '/services/software-development-in-florida', type: 'service', keywords: ['software', 'development', 'custom', 'application'] },
+  { title: 'Software Development', href: '/services/software-development', type: 'service', keywords: ['software', 'development', 'custom', 'application'] },
   { title: 'Custom Software Development Florida', href: '/custom-software-development-company-in-florida', type: 'service', keywords: ['custom', 'software', 'development', 'florida'] },
   { title: 'Fullstack Development Florida', href: '/fullstack-development-company-florida', type: 'service', keywords: ['fullstack', 'full stack', 'development', 'web', 'backend', 'frontend'] },
   { title: 'Microservices Development Florida', href: '/microservices-development-company-in-florida', type: 'service', keywords: ['microservices', 'architecture', 'api', 'cloud'] },
   
   // Cloud Services
-  { title: 'Digital & Cloud Solutions', href: '/services/digital-cloud-solutions-in-Florida', type: 'service', keywords: ['cloud', 'digital', 'solutions', 'aws', 'azure'] },
-  { title: 'Cloud Services', href: '/services/cloud-services-in-Florida', type: 'service', keywords: ['cloud', 'aws', 'azure', 'gcp', 'hosting'] },
+  { title: 'Digital & Cloud Solutions', href: '/services/digital-cloud-solutions', type: 'service', keywords: ['cloud', 'digital', 'solutions', 'aws', 'azure'] },
+  { title: 'Cloud Services', href: '/services/cloud-services', type: 'service', keywords: ['cloud', 'aws', 'azure', 'gcp', 'hosting'] },
   { title: 'Cloud Development Company Florida', href: '/cloud-development-company-in-florida', type: 'service', keywords: ['cloud', 'development', 'florida', 'aws', 'azure'] },
   { title: 'DevOps Development Florida', href: '/devops-development-company-in-florida', type: 'service', keywords: ['devops', 'ci/cd', 'automation', 'deployment'] },
   
@@ -65,7 +65,7 @@ const searchData = [
   { title: 'Content Management Services Florida', href: '/content-management-services-florida', type: 'service', keywords: ['cms', 'content', 'management', 'website'] },
   
   // Other Services
-  { title: 'QA / Testing Services', href: '/services/testing-services-in-Florida', type: 'service', keywords: ['qa', 'testing', 'quality', 'assurance', 'automation'] },
+  { title: 'QA / Testing Services', href: '/services/testing-services', type: 'service', keywords: ['qa', 'testing', 'quality', 'assurance', 'automation'] },
   { title: 'Digital Marketing', href: DIGITAL_MARKETING_URL, type: 'service', keywords: ['marketing', 'digital', 'seo', 'branding', 'social media'] },
   { title: 'Digital Strategy Services Florida', href: '/digital-strategy-services-florida', type: 'service', keywords: ['strategy', 'digital', 'transformation', 'consulting'] },
   { title: 'IoT Development Services Florida', href: '/iot-development-services-florida', type: 'service', keywords: ['iot', 'internet of things', 'devices', 'sensors'] },

@@ -59,7 +59,9 @@ export default function DrupalDevelopmentClient() {
                   alt='Drupal Development Illustration'
                   title='Custom Drupal Development Company in Florida'
                   className='w-full max-w-3xl h-auto object-contain'
-                />
+                    width="1024"
+                    height="576"
+                  />
               </div>
 
               <div className='text-sm sm:text-base text-gray-500 leading-relaxed space-y-4'>
@@ -115,6 +117,8 @@ export default function DrupalDevelopmentClient() {
                       src={item.img}
                       alt={item.label}
                       title={item.label === 'e-Commerce' ? 'Drupal e-Commerce' : item.label === 'Migration' ? 'Drupal Migration' : item.label === 'Integration' ? 'Drupal Integration' : 'Discovery Drupal'}
+                      width={item.img.endsWith('images.jpg') ? 275 : item.img.includes('teamwork') ? 539 : 510}
+                      height={item.img.endsWith('images.jpg') ? 183 : 340}
                       className='w-full h-40 sm:h-full object-cover grayscale group-hover:grayscale-0 transition duration-500'
                     />
                     <div className='absolute inset-0 bg-black/30 group-hover:bg-black/50 transition duration-300 flex items-center justify-center'>

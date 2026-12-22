@@ -157,9 +157,9 @@ const Header = () => {
                             <div className='grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6'>
                               {servicesCategories.map((category, idx) => (
                                 <div key={idx}>
-                                  <h3 className='font-bold text-sm text-gray-900 uppercase tracking-wide pb-2 border-b border-gray-200'>
+                                  <p className='font-bold text-sm text-gray-900 uppercase tracking-wide pb-2 border-b border-gray-200'>
                                     {category.category}
-                                  </h3>
+                                  </p>
                                   <ul className='mt-3 space-y-2'>
                                     {category.items.map(service => (
                                       <li key={service.label}>
@@ -274,9 +274,9 @@ const Header = () => {
       <div className='mt-2 space-y-3'>
         {item.hasMegaMenu && servicesCategories.map((category, idx) => (
           <div key={idx} className='pl-4'>
-            <h4 className='text-xs font-bold text-gray-500 uppercase tracking-wide mb-2'>
+            <p className='text-xs font-bold text-gray-500 uppercase tracking-wide mb-2'>
               {category.category}
-            </h4>
+            </p>
             <div className='space-y-1'>
               {category.items.map(service => (
                 isExternalUrl(service.href) ? (

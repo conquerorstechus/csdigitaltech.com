@@ -64,7 +64,9 @@ export default function CloudServicesClient() {
               alt='Cloud Security'
               title='Cloud Development Services'
               className='w-full max-w-md rounded-lg shadow-md object-cover'
-            />
+                width="1380"
+                height="920"
+              />
           </div>
         </div>
       </section>

@@ -307,9 +307,9 @@ export function getSoftwareDevelopmentServicesFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/software-development-in-florida#service`,
+        "@id": `${domain}/services/software-development#service`,
         "name": "Software Development Services in Florida",
-        "url": `${domain}/services/software-development-in-florida`,
+        "url": `${domain}/services/software-development`,
         "description": "AI-powered custom software development services in Florida, including intelligent web and mobile app development, enterprise applications, UI/UX design, integrations, and full lifecycle support.",
         "serviceType": [
           "Custom Software Development",
@@ -400,9 +400,9 @@ export function getAITConsultingServicesFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/it-consulting-in-Florida#service`,
+        "@id": `${domain}/services/it-consulting#service`,
         "name": "AI & IT Consulting Services in Florida",
-        "url": `${domain}/services/it-consulting-in-Florida`,
+        "url": `${domain}/services/it-consulting`,
         "description": "AI & IT consulting services in Florida helping businesses integrate AI into enterprise systems, build custom LLMs, modernize legacy applications, implement automation, and optimize IT operations.",
         "serviceType": [
           "AI & IT Consulting",
@@ -543,7 +543,7 @@ export function getAIMLServicesFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/ai-ml-services-in-Florida/#service`,
+        "@id": `${domain}/services/ai-ml-services/#service`,
         "name": "AI & Machine Learning Services in Florida",
         "serviceType": "AI Development, Machine Learning, Predictive Analytics, NLP, Automation",
         "provider": {
@@ -610,7 +610,7 @@ export function getCustomLLMsFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/custom-llms-in-Florida/#service`,
+        "@id": `${domain}/services/custom-llms/#service`,
         "name": "Custom LLM Development Services in Florida",
         "serviceType": "Custom Large Language Models, Fine-Tuning, AI Model Training, Enterprise LLM Integration",
         "provider": {
@@ -676,7 +676,7 @@ export function getAILearningSolutionsFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/ai-learning-in-Florida/#service`,
+        "@id": `${domain}/services/ai-learning/#service`,
         "name": "AI Learning Solutions in Florida",
         "serviceType": "AI Learning, Machine Learning Training, Corporate AI Training, AI Education Programs",
         "provider": {
@@ -808,7 +808,7 @@ export function getDataAnalyticsBIFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/data-analytics-bi-in-Florida/#service`,
+        "@id": `${domain}/services/data-analytics-bi/#service`,
         "name": "Data Analytics & Business Intelligence Services in Florida",
         "serviceType": "Data Analytics, Business Intelligence, Data Visualization, Predictive Analytics, Data Warehousing",
         "provider": {
@@ -940,7 +940,7 @@ export function getDigitalCloudSolutionsFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/digital-cloud-solutions-in-Florida/#service`,
+        "@id": `${domain}/services/digital-cloud-solutions/#service`,
         "name": "Digital Cloud Solutions in Florida",
         "serviceType": "Cloud Migration, Cloud Modernization, Cloud Consulting, Cloud-Native Development, DevOps, Managed Cloud Services",
         "provider": {
@@ -1006,7 +1006,7 @@ export function getCloudServicesFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/cloud-services-in-Florida/#service`,
+        "@id": `${domain}/services/cloud-services/#service`,
         "name": "Cloud Services in Florida",
         "serviceType": "Cloud Consulting, Cloud Migration, Cloud Security, DevOps Services, Cloud Infrastructure Setup, Managed Cloud Services",
         "provider": {
@@ -1079,7 +1079,7 @@ export function getTestingServicesFloridaSchema() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": `${domain}/services/testing-services-in-Florida/#service`,
+        "@id": `${domain}/services/testing-services/#service`,
         "name": "Software Testing Services in Florida",
         "serviceType": "Manual Testing, Automation Testing, Security Testing, Performance Testing, Mobile App Testing, QA Consulting",
         "provider": {

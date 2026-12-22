@@ -21,10 +21,13 @@ export function AboutTeam() {
           <div className="order-1 lg:order-2">
             <div className="rounded-2xl overflow-hidden aspect-square">
               <img
-                src="/marketing/about-team-results.png"
+                src="/marketing/about-team-results.webp"
                 alt="Our team collaborating to deliver the best results"
                 className="w-full h-full object-cover"
-              />
+                  width="1376"
+                  height="768"
+                  title="Our team collaborating to deliver the best results"
+                />
             </div>
           </div>
         </div>

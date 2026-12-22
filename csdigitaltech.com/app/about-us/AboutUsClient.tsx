@@ -123,6 +123,7 @@ export default function AboutUsClient() {
           <Image
             src='/Digitalcloud/bg-art-5.webp'
             alt='Top Left Decoration'
+            title='Top Left Decoration'
             width={256}
             height={256}
             className='w-full h-auto'
@@ -134,6 +135,7 @@ export default function AboutUsClient() {
           <Image
             src='/Digitalcloud/bg-art-5.webp'
             alt='Bottom Right Decoration'
+            title='Bottom Right Decoration'
             width={256}
             height={256}
             className='w-full h-auto'
@@ -147,9 +149,10 @@ export default function AboutUsClient() {
               src='/Digitalcloud/image1-about.webp'
               alt='About Us Main'
               title= 'Cornerstone Digital Technologies'
-              fill
-              className='object-cover rounded-lg shadow-lg'
-            />
+              className='absolute inset-0 h-full w-full object-cover rounded-lg shadow-lg'
+            
+              width={665}
+              height={493}/>
           </div>
 
           {/* Right side content */}

@@ -5,7 +5,7 @@ import StructuredData from '@/components/ui/StructuredData'
 export const metadata = getComprehensiveMetadata(
   'AI Enterprise & Custom Software Florida',
   'Build intelligent AI-powered enterprise software in Florida with scalable, adaptive solutions by Cornerstone Digital Technologies. Automate workflows, personalize experiences, and drive smart decisions.',
-  '/services/ai-powered-enterprise-software-in-Florida',
+  '/services/ai-powered-enterprise-software',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [
     'ai-powered enterprise software',
@@ -56,7 +56,7 @@ export default function AIEnterpriseSoftware() {
   const structuredData = getStructuredData(
     'AI Enterprise & Custom Software Florida',
     'Build intelligent AI-powered enterprise software in Florida with scalable, adaptive solutions by Cornerstone Digital Technologies. Automate workflows, personalize experiences, and drive smart decisions.',
-    '/services/ai-powered-enterprise-software-in-Florida',
+    '/services/ai-powered-enterprise-software',
     'Service'
   )
 

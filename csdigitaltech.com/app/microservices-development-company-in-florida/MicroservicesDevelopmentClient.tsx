@@ -79,10 +79,13 @@ export default function MicroservicesDevelopmentClient() {
               {/* Left - Icons */}
               <div className='flex justify-center'>
                 <img
-                  src='/WebDevlopment/9 (2).jpg'
+                  src='/WebDevlopment/html-css-js-badges.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1024"
+                    height="576"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -143,7 +146,10 @@ export default function MicroservicesDevelopmentClient() {
                   src='/WebDevlopment/Screenshot-14.png'
                   alt='HTML CSS JS Badges'
                   className='w-full object-contain rounded-lg'
-                />
+                    width="816"
+                    height="550"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
             </div>
 

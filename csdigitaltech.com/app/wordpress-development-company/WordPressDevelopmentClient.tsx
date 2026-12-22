@@ -91,7 +91,7 @@ export default function WordPressDevelopmentClient() {
                     Web Development Services
                   </h3>
                   <div className='text-green-400 font-semibold inline-flex items-center gap-2'>
-                    <span className='text-xl'>→</span> LEARN MORE
+                    <span className='text-xl'>→</span> Explore web development services
                   </div>
                 </div>
               </div>

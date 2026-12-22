@@ -74,7 +74,9 @@ export default function CloudDevelopmentClient() {
                   alt='HTML CSS JS Badges'
                   title='Cloud Computing Services - Amazon Web Services (AWS)'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1024"
+                    height="576"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -184,12 +186,12 @@ export default function CloudDevelopmentClient() {
               </h2>
               <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 mt-8'>
                 {[
-                  { label: 'AWS', img: '/WebDevlopment/aws.png' },
-                  { label: 'Azure', img: '/WebDevlopment/azure.png' },
-                  { label: 'GCP', img: '/WebDevlopment/gcp.png' },
-                  { label: 'Docker', img: '/WebDevlopment/docker.png' },
-                  { label: 'Kubernetes', img: '/WebDevlopment/kubernetes.png' },
-                  { label: 'Terraform', img: '/WebDevlopment/terraform.png' }
+                  { label: 'AWS', img: '/WebDevlopment/aws.png', width: 3840, height: 2160 },
+                  { label: 'Azure', img: '/WebDevlopment/azure.png', width: 980, height: 560 },
+                  { label: 'GCP', img: '/WebDevlopment/gcp.png', width: 1200, height: 675 },
+                  { label: 'Docker', img: '/WebDevlopment/docker.png', width: 960, height: 794 },
+                  { label: 'Kubernetes', img: '/WebDevlopment/kubernetes.png', width: 240, height: 182 },
+                  { label: 'Terraform', img: '/WebDevlopment/terraform.png', width: 400, height: 423 }
                 ].map((item, i) => (
                   <div
                     key={i}
@@ -200,6 +202,8 @@ export default function CloudDevelopmentClient() {
                       src={item.img}
                       alt={item.label}
                       title={item.label === 'AWS' ? 'Cloud Computing Services - Amazon Web Services (AWS)' : item.label === 'Azure' ? 'Microsoft Azure' : item.label === 'GCP' ? 'Google Cloud Platform' : item.label}
+                      width={item.width}
+                      height={item.height}
                       className='w-full h-full sm:h-full grayscale-0 transition duration-500 object-fill'
                     />
                     <div className='absolute inset-0 bg-black/30 group-hover:bg-black/50 transition duration-300 flex items-center justify-center'>

@@ -64,6 +64,7 @@ export function ExamplesSection() {
                   <Image
                     src="/marketing/logo-cornerstone.png"
                     alt="Cornerstone Digital Technologies"
+                    title="Cornerstone Digital Technologies"
                     width={860}
                     height={290}
                     className="h-8 w-auto max-w-full object-contain object-left"
@@ -78,11 +79,13 @@ export function ExamplesSection() {
 
               {/* Image Container */}
               <div className="relative aspect-square bg-[#F9FAFB] overflow-hidden">
-                <Image
+                <img
                   src={example.image}
                   alt={example.title}
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-500"
+                  title={example.title}
+                  width={1080}
+                  height={1350}
+                  className="absolute inset-0 h-full w-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
               </div>

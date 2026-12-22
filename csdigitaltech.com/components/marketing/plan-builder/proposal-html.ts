@@ -22,7 +22,7 @@ const COMPANY = {
   address: '19046 Bruce B. Downs Blvd. #1376, Tampa, Florida 33647',
   phone: '+1 (813) 563-0060',
   email: 'info@csdigitaltech.com',
-  site: 'https://csdigitaltech.com',
+  site: 'https://www.csdigitaltech.com',
 }
 
 function escapeHtml(value: string): string {

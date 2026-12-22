@@ -21,7 +21,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const topicsPath = path.join(root, 'content', 'topics.json')
 const blogDir = path.join(root, 'content', 'blog')
 const publicBlogDir = path.join(root, 'public', 'blog')
-const siteUrl = 'https://csdigitaltech.com'
+const siteUrl = 'https://www.csdigitaltech.com'
 const author = 'Cornerstone Digital Technologies'
 const fallbackModels = ['gemini-3.8-flash', 'gemini-3.5-flash-lite']
 /** Waits before each of up to six retries after the first request. */

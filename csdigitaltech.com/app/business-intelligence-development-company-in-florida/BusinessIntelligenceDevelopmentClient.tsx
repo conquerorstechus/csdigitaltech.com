@@ -83,9 +83,10 @@ export default function BusinessIntelligenceDevelopmentClient() {
                     src='/WebDevlopment/6_1.jpg'
                     alt='Business Intelligence Development'
                     title='Business Intelligence Solutions and Data Analytics'
-                    fill
-                    className='object-contain rounded-lg'
-                  />
+                    className='absolute inset-0 h-full w-full object-contain rounded-lg'
+                  
+              width={1024}
+              height={576}/>
                 </div>
               </div>
 
@@ -145,8 +146,9 @@ export default function BusinessIntelligenceDevelopmentClient() {
                       src={item.img}
                       alt={item.label}
                       title={`${item.label} - Business Intelligence Service`}
-                      fill
-                      className='object-cover grayscale group-hover:grayscale-0 transition duration-500'
+                      width={item.img.endsWith('images.jpg') ? 275 : item.img.includes('teamwork') ? 539 : 510}
+                      height={item.img.endsWith('images.jpg') ? 183 : 340}
+                      className='absolute inset-0 h-full w-full object-cover grayscale group-hover:grayscale-0 transition duration-500'
                     />
                     <div className='absolute inset-0 bg-black/30 group-hover:bg-black/50 transition duration-300 flex items-center justify-center'>
                       <span className='text-white font-bold text-lg sm:text-xl'>

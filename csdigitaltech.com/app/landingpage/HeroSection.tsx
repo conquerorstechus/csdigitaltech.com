@@ -285,6 +285,7 @@ export default function HeroSection() {
   // ------------------------------
   return (
     <section className="relative w-full h-[75vh] overflow-hidden">
+      <h1 className="sr-only">{fullWelcomeText}</h1>
       {/* Text Animation Background (dark) */}
       <div
         className="absolute inset-0 transition-opacity duration-500 ease-in-out"
@@ -340,8 +341,10 @@ export default function HeroSection() {
                       <Image
                         src={item.image}
                         alt={`Cornerstone Digital Technologies Image ${item.id}`}
-                        fill
-                        className={`object-cover transition-all duration-500 ease-in-out ${
+                        title={`Cornerstone Digital Technologies Image ${item.id}`}
+                        width={item.image.width}
+                        height={item.image.height}
+                        className={`absolute inset-0 h-full w-full object-cover transition-all duration-500 ease-in-out ${
                           isHovered ? 'scale-105 brightness-110' : 'scale-100 brightness-100'
                         }`}
                       />
@@ -386,10 +389,10 @@ export default function HeroSection() {
           {/* Welcome text */}
           {(stage === 'welcome-typing' || stage === 'welcome-pause' || stage === 'welcome-deleting') && (
             <div className="text-center px-4 animate-fade-in">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white drop-shadow-2xl leading-tight">
+              <p className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white drop-shadow-2xl leading-tight">
                 {welcomeText}
                 {(stage === 'welcome-typing' || stage === 'welcome-pause') && <span className="animate-pulse text-blue-400 ml-1">|</span>}
-              </h1>
+              </p>
             </div>
           )}
 

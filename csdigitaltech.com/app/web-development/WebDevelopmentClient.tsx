@@ -88,7 +88,7 @@ export default function WebDevelopmentClient() {
                     Progressive Web Application Development
                   </h3>
                   <div className='text-green-400 font-semibold inline-flex items-center gap-2'>
-                    <span className='text-xl'>→</span> LEARN MORE
+                    <span className='text-xl'>→</span> Explore progressive web app development
                   </div>
                 </div>
               </div>

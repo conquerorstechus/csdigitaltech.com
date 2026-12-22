@@ -94,7 +94,10 @@ export default function DigitalStrategyServicesClient() {
                   src='/WebDevlopment/two-min.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1000"
+                    height="499"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -143,7 +146,10 @@ export default function DigitalStrategyServicesClient() {
                     src='/WebDevlopment/Screenshot-146576-min.png'
                     alt='HTML CSS JS Badges'
                     className='w-full lg:h-80 object-contain rounded-lg'
-                  />
+                      width="763"
+                      height="609"
+                      title="HTML CSS JS Badges"
+                    />
                 </div>
               </div>
             </div>

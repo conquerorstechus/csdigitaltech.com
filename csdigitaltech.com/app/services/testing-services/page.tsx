@@ -5,7 +5,7 @@ import StructuredData from "@/components/ui/StructuredData";
 export const metadata = getComprehensiveMetadata(
   "QA Testing Services in Florida",
   "Want flawless apps? Cornerstone Digital Technologies in Florida runs in-depth QA testing to catch bugs early, boost performance, and make sure your software runs exactly like you want.",
-  "/services/testing-services-in-Florida",
+  "/services/testing-services",
   "/Digitalcloud/testing-services.jpg",
   [
     "QA testing services",

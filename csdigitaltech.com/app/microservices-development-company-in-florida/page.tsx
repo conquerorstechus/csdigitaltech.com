@@ -6,7 +6,7 @@ export const metadata = getComprehensiveMetadata(
   "Microservices Development Firm Florida",
   "Streamline your architecture with Cornerstone Digital Technologies, a top Microservices Development Company in Florida offering scalable, flexible, and high-performance application solutions.",
   "/microservices-development-company-in-florida",
-  "/WebDevlopment/9 (2).jpg",
+  "/WebDevlopment/html-css-js-badges.jpg",
   [
     "Microservices development company",
     "Microservices development services",

@@ -22,7 +22,7 @@ const serviceCards = [
     title: 'AI-Powered Enterprise & Custom Software',
     icon: <MdDevices size={36} />,
     gradient: 'from-[#3A1C71] via-[#D76D77] to-[#FFAF7B]',
-    href: '/services/ai-powered-enterprise-software-in-Florida'
+    href: '/services/ai-powered-enterprise-software'
   },
   {
     title: 'Next-Gen AI Mobile Applications ',

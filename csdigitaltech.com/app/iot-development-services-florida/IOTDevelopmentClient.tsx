@@ -70,10 +70,13 @@ export default function IOTDevelopmentClient() {
               {/* Left - Icons */}
               <div className='flex justify-center'>
                 <img
-                  src='/WebDevlopment/9 (1).jpg'
+                  src='/WebDevlopment/html-css-js-badges.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="1024"
+                    height="576"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -167,6 +170,9 @@ export default function IOTDevelopmentClient() {
                     <img
                       src={item.img}
                       alt={item.label}
+                      title={item.label}
+                      width={item.img.endsWith('images.jpg') ? 275 : item.img.includes('teamwork') ? 539 : 510}
+                      height={item.img.endsWith('images.jpg') ? 183 : 340}
                       className='w-full h-40 sm:h-full object-cover grayscale group-hover:grayscale-0 transition duration-500'
                     />
                     <div className='absolute inset-0 bg-black/30 group-hover:bg-black/50 transition duration-300 flex items-center justify-center'>
@@ -203,7 +209,10 @@ export default function IOTDevelopmentClient() {
                   src='/WebDevlopment/Screenshot-143456-min.webp'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="993"
+                    height="515"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
             </div>
 

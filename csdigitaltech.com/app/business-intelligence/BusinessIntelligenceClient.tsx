@@ -106,9 +106,11 @@ export default function BusinessIntelligenceClient() {
             <Image
               src="/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp"
               alt="Business Intelligence Dashboard"
-              fill
-              className="object-cover opacity-20"
-            />
+              className="absolute inset-0 h-full w-full object-cover opacity-20"
+            
+              width={1060}
+              height={707}
+              title="Business Intelligence Dashboard"/>
           </div>
           <div className="relative max-w-6xl mx-auto px-4 text-center">
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
@@ -193,9 +195,11 @@ export default function BusinessIntelligenceClient() {
                   <Image
                     src="/Digitalcloud/Stacks.jpg"
                     alt="Data Visualization Dashboard"
-                    fill
-                    className="object-cover"
-                  />
+                    className="absolute inset-0 h-full w-full object-cover"
+                  
+              width={1080}
+              height={344}
+              title="Data Visualization Dashboard"/>
                 </div>
               </div>
             </div>
@@ -289,9 +293,11 @@ export default function BusinessIntelligenceClient() {
                   <Image
                     src="/Digitalcloud/hand-holding-cloud-system-with-data-protection_53876-124620.webp"
                     alt="Data Protection and Security"
-                    fill
-                    className="object-cover"
-                  />
+                    className="absolute inset-0 h-full w-full object-cover"
+                  
+              width={1380}
+              height={920}
+              title="Data Protection and Security"/>
                 </div>
               </div>
             </div>
@@ -326,9 +332,12 @@ export default function BusinessIntelligenceClient() {
             <Image
               src="/Digitalcloud/bg-art-5.webp"
               alt="Background Pattern"
-              fill
-              className="object-cover opacity-10"
-            />
+              title="Background Pattern"
+              className="absolute inset-0 h-full w-full object-cover opacity-10"
+            
+              width={321}
+              height={447}
+              title="Background Pattern"/>
           </div>
           <div className="relative max-w-4xl mx-auto px-4 text-center">
             <h2 className="text-4xl font-bold mb-6">

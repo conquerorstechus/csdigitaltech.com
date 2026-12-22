@@ -71,6 +71,9 @@ export function FlyerModal({ isOpen, onClose, flyer }: FlyerModalProps) {
               <img
                 src={flyer.image}
                 alt={flyer.title}
+                title={flyer.title}
+                width={1080}
+                height={1350}
                 className="max-w-full w-auto h-auto object-contain"
               />
             </div>
@@ -82,6 +85,7 @@ export function FlyerModal({ isOpen, onClose, flyer }: FlyerModalProps) {
                 <div className="flex items-center min-w-0 flex-1">
                   <Image
                     src="/marketing/logo-cornerstone.png"
+                    title="Cornerstone Digital Technologies"
                     alt="Cornerstone Digital Technologies"
                     width={860}
                     height={290}

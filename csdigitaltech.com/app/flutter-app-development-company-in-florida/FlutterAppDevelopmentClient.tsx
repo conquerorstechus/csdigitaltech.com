@@ -236,8 +236,9 @@ export default function FlutterAppDevelopmentClient() {
                         src={devservices.image}
                         alt={devservices.title}
                         title={devservices.tooltip}
-                        fill
-                        className='object-contain'
+                        width={200}
+                        height={200}
+                        className='absolute inset-0 h-full w-full object-contain'
                       />
                     </div>
                   </div>

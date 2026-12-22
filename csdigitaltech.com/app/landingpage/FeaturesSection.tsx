@@ -134,7 +134,7 @@ const FeaturesSection = () => {
                           variant="outline"
                           className="bg-transparent border-white group-hover:border-green-600 text-white group-hover:text-green-600 hover:bg-white hover:text-green-600 hover:border-green-600 transition-all duration-300 flex items-center gap-2"
                         >
-                          LEARN MORE
+                          Learn more about {service.title}
                           <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                         </Button>
                       </a>
@@ -144,7 +144,7 @@ const FeaturesSection = () => {
                           variant="outline"
                           className="bg-transparent border-white group-hover:border-green-600 text-white group-hover:text-green-600 hover:bg-white hover:text-green-600 hover:border-green-600 transition-all duration-300 flex items-center gap-2"
                         >
-                          LEARN MORE
+                          Learn more about {service.title}
                           <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                         </Button>
                       </Link>

@@ -41,6 +41,7 @@ export default function WebDesignClient() {
               <Image
                 src='/WebDevlopment/2-Web-Design.jpg'
                 alt='Web Development Illustration'
+                title='Web Design Services'
                 width={500}
                 height={400}
                 className='w-full max-w-sm sm:max-w-md md:max-w-full h-80 object-contain'
@@ -99,6 +100,7 @@ export default function WebDesignClient() {
               <Image
                 src='/WebDevlopment/11.jpg'
                 alt='Web Development Illustration'
+                title='Web Design Portfolio'
                 width={500}
                 height={400}
                 className='w-full max-w-sm sm:max-w-md md:max-w-full h-80 object-contain'

@@ -117,6 +117,7 @@ export default function MmragServicesClient() {
               <Image
                 src='/WebDevlopment/6_1.jpg'
                 alt='AI-Powered MMRAG Services Illustration'
+                title='AI-Powered MMRAG Services'
                 width={500}
                 height={400}
                 className='w-full lg:h-96 h-64 object-contain rounded-lg'

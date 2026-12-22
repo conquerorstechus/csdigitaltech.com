@@ -11,7 +11,7 @@ export default function CTASection () {
       <div
         className='relative min-h-[200px] bg-cover bg-center bg-no-repeat'
         style={{
-          backgroundImage: `url('/ctabg.jpg')`
+          backgroundImage: `url('/ctabg.webp')`
         }}
       >
         {/* Gradient Overlay */}

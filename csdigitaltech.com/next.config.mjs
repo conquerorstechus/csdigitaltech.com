@@ -18,7 +18,33 @@ const nextConfig = {
   },
 
   async headers() {
+    const securityHeaders = [
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      {
+        key: 'Content-Security-Policy',
+        value: [
+          "default-src 'self'",
+          "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://widgets.leadconnectorhq.com https://*.leadconnectorhq.com https://*.msgsndr.com https://www.googletagmanager.com https://www.google-analytics.com",
+          "style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com",
+          "font-src 'self' data: https://cdnjs.cloudflare.com",
+          "img-src 'self' data: blob: https:",
+          "connect-src 'self' https: wss:",
+          "frame-src https:",
+          "media-src 'self' blob: https:",
+          "frame-ancestors 'self'",
+          "base-uri 'self'",
+          "form-action 'self' https://*.leadconnectorhq.com https://*.msgsndr.com",
+        ].join('; '),
+      },
+    ]
+
     return [
+      {
+        source: '/:path*',
+        headers: securityHeaders,
+      },
       {
         source: '/uploads/careers/:path*',
         headers: [
@@ -32,100 +58,15 @@ const nextConfig = {
   },
 
   async redirects() {
-    return [
-      {
-        // The standalone demo page was replaced by the Google Calendar booking link.
-        source: '/marketing/schedule-demo',
-        destination: 'https://calendar.app.google/5WqZQDXD559r7Am1A',
-        permanent: false,
-      },
-      // Retired catalog pages. Pricing now lives on the marketing plan builder.
-      ...[
-        '/marketing/pricing',
-        '/marketing/services',
-        '/marketing/services/:path*',
-        '/marketing/seo',
-        '/marketing/meta-ads',
-        '/marketing/google-ads',
-        '/marketing/instagram-growth',
-        '/marketing/email-design',
-        '/marketing/videos',
-        '/marketing/static-ads',
-        '/marketing/video-ads',
-      ].map((source) => ({
-        source,
-        destination: '/marketing',
-        permanent: true,
-      })),
-      // Retired portfolio projects: send old links (and their search rankings) to the portfolio index.
-      ...[
-        'vehicle-booking',
-        'crm-saas',
-        'online-exam',
-        'graduates-portal',
-        'learn-eazy',
-        'stone-trading',
-      ].map((slug) => ({
-        source: `/portfolio/${slug}`,
-        destination: '/portfolio',
-        permanent: true,
-      })),
-    ]
+    // Redirects live in middleware so the responses include the security headers.
+    return []
   },
 
   async rewrites() {
     return [
       {
-        source: '/services/software-development-in-florida',
-        destination: '/services/software-development',
-      },
-      {
-        source: '/services/digital-cloud-solutions-in-Florida',
-        destination: '/services/digital-cloud-solutions',
-      },
-      {
-        source: '/services/it-consulting-in-Florida',
-        destination: '/services/it-consulting',
-      },
-      {
-        source: '/services/testing-services-in-Florida',
-        destination: '/services/testing-services',
-      },
-      {
-        source: '/services/cloud-services-in-Florida',
-        destination: '/services/cloud-services',
-      },
-      {
-        source: '/services/ai-powered-enterprise-software-in-Florida',
-        destination: '/services/ai-powered-enterprise-software',
-      },
-      {
-        source: '/services/ai-ml-services-in-Florida',
-        destination: '/services/ai-ml-services',
-      },
-      {
-        source: '/services/custom-llms-in-Florida',
-        destination: '/services/custom-llms',
-      },
-      {
-        source: '/services/ai-learning-in-Florida',
-        destination: '/services/ai-learning',
-      },
-      {
-        source: '/services/data-analytics-bi-in-Florida',
-        destination: '/services/data-analytics-bi',
-      },
-      {
         source: '/fullstack-development-company-florida',
         destination: '/fullstack-development-company-florida',
-      },
-      {
-        source: '/drupal-development-company-in-Florida',
-        destination: '/drupal-development-company-in-florida',
-      },
-      {
-        source: '/html5-development-company-in-Florida',
-        destination: '/html5-development-company-in-florida',
       },
     ]
   },

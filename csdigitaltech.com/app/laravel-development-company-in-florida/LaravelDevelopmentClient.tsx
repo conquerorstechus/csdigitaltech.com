@@ -92,7 +92,10 @@ export default function LaravelDevelopmentClient() {
                   src='/WebDevlopment/Laravel-banner.jpg'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="700"
+                    height="400"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}
@@ -152,7 +155,10 @@ export default function LaravelDevelopmentClient() {
                     src='/WebDevlopment/2020-02-24.jpg'
                     alt='HTML CSS JS Badges'
                     className='w-full lg:h-80 object-contain rounded-lg'
-                  />
+                      width="768"
+                      height="768"
+                      title="HTML CSS JS Badges"
+                    />
                 </div>
               </div>
             </div>

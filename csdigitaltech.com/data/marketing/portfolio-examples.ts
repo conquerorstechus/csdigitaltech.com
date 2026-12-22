@@ -15,7 +15,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 1,
     title: "Butterfly Pharmacy - Healthcare Services",
     description: "Social media campaign promoting care services",
-    image: "/marketing/examples/pharma-post.jpg",
+    image: "/marketing/examples/pharma-post.webp",
     category: "Posts",
     businessCategory: "Health & Wellness",
     caption:
@@ -25,7 +25,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 2,
     title: "Cornerstone Digital Technologies - Slow Site Performance Flyer",
     description: "Professional marketing flyer addressing website performance",
-    image: "/marketing/examples/conquerors-slow-site-flyer.jpg",
+    image: "/marketing/examples/conquerors-slow-site-flyer.webp",
     category: "Flyers",
     businessCategory: "SaaS & Tech",
     caption:
@@ -35,7 +35,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 3,
     title: "Rik Promo - Premium Hoodie Campaign",
     description: "Promotional flyer for custom printed hoodies",
-    image: "/marketing/examples/rikpromo-hoodie-flyer.jpg",
+    image: "/marketing/examples/rikpromo-hoodie-flyer.webp",
     category: "Flyers",
     businessCategory: "Products",
     caption:
@@ -45,7 +45,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 4,
     title: "Technology Services - Build Faster",
     description: "Comprehensive tech solutions showcase",
-    image: "/marketing/examples/dev-build-faster.jpg",
+    image: "/marketing/examples/dev-build-faster.webp",
     category: "Posts",
     businessCategory: "SaaS & Tech",
     caption:
@@ -55,7 +55,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 5,
     title: "Digital Growth Partner Campaign",
     description: "Complete digital growth solutions presentation",
-    image: "/marketing/examples/dev-growth-partner.jpg",
+    image: "/marketing/examples/dev-growth-partner.webp",
     category: "Posts",
     businessCategory: "Professional Services",
     caption:
@@ -65,7 +65,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 6,
     title: "Cornerstone Digital Technologies - Turn Digital Ideas Into Business Results",
     description: "Professional flyer showcasing digital transformation services",
-    image: "/marketing/examples/conquerors-turn-digital-ideas.jpg",
+    image: "/marketing/examples/conquerors-turn-digital-ideas.webp",
     category: "Flyers",
     businessCategory: "SaaS & Tech",
     caption:
@@ -75,7 +75,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 7,
     title: "Tampa Realty Pros - Monthly Income",
     description: "Investment property management flyer",
-    image: "/marketing/examples/tampa-realty-monthly-income.jpg",
+    image: "/marketing/examples/tampa-realty-monthly-income.webp",
     category: "Flyers",
     businessCategory: "Real Estate",
     caption:
@@ -85,7 +85,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 8,
     title: "Tampa Realty Pros - First-Time Buyer",
     description: "Real estate buyer education and support flyer",
-    image: "/marketing/examples/tampa-realty-first-time-buyer.jpg",
+    image: "/marketing/examples/tampa-realty-first-time-buyer.webp",
     category: "Flyers",
     businessCategory: "Real Estate",
     caption:
@@ -95,7 +95,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 9,
     title: "Tampa Realty Pros - Investment Property",
     description: "Real estate investment opportunity flyer",
-    image: "/marketing/examples/tampa-realty-investment-property.jpg",
+    image: "/marketing/examples/tampa-realty-investment-property.webp",
     category: "Flyers",
     businessCategory: "Real Estate",
     caption:
@@ -105,7 +105,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 10,
     title: "Cornerstone Digital Technologies - Turn Traffic Into Revenue",
     description: "Digital systems and mobile app flyer",
-    image: "/marketing/examples/conquerors-traffic-revenue.jpg",
+    image: "/marketing/examples/conquerors-traffic-revenue.webp",
     category: "Flyers",
     businessCategory: "SaaS & Tech",
     caption:
@@ -115,7 +115,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 11,
     title: "Cornerstone Digital Technologies - Website Should Bring You Leads",
     description: "Web design and conversion optimization flyer",
-    image: "/marketing/examples/conquerors-website-leads.jpg",
+    image: "/marketing/examples/conquerors-website-leads.webp",
     category: "Flyers",
     businessCategory: "SaaS & Tech",
     caption:
@@ -125,7 +125,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 12,
     title: "Butterfly Pharmacy - Customized Medications",
     description: "Personalized medication solutions flyer",
-    image: "/marketing/examples/butterfly-customized-medications.jpg",
+    image: "/marketing/examples/butterfly-customized-medications.webp",
     category: "Flyers",
     businessCategory: "Health & Wellness",
     caption:
@@ -136,7 +136,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 14,
     title: "Butterfly Pharmacy - Advanced Medical Equipment",
     description: "Durable medical equipment for home care",
-    image: "/marketing/examples/butterfly-medical-equipment.jpg",
+    image: "/marketing/examples/butterfly-medical-equipment.webp",
     category: "Flyers",
     businessCategory: "Health & Wellness",
     caption:
@@ -146,7 +146,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 15,
     title: "Butterfly Pharmacy - Care Service Process",
     description: "Patient care journey and service flow",
-    image: "/marketing/examples/butterfly-service-process.jpg",
+    image: "/marketing/examples/butterfly-service-process.webp",
     category: "Flyers",
     businessCategory: "Health & Wellness",
     caption:
@@ -176,7 +176,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 18,
     title: "Rik Promo - Custom Drawstring Bags",
     description: "Promotional drawstring bags for branding",
-    image: "/marketing/examples/rikpromo-drawstring-bags.png",
+    image: "/marketing/examples/rikpromo-drawstring-bags.webp",
     category: "Flyers",
     businessCategory: "Products",
     caption:
@@ -226,7 +226,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 23,
     title: "Butterfly Pharmacy - Questions About Medications",
     description: "24/7 pharmacist availability and support",
-    image: "/marketing/examples/butterfly-questions-medications.png",
+    image: "/marketing/examples/butterfly-questions-medications.webp",
     category: "Flyers",
     businessCategory: "Health & Wellness",
     caption:
@@ -236,7 +236,7 @@ export const portfolioExamples: PortfolioExample[] = [
     id: 24,
     title: "Rik Promo - Custom Cooling Towels",
     description: "Branded cooling towels for sports and outdoor events",
-    image: "/marketing/examples/rikpromo-cooling-towels.png",
+    image: "/marketing/examples/rikpromo-cooling-towels.webp",
     category: "Flyers",
     businessCategory: "Products",
     caption:

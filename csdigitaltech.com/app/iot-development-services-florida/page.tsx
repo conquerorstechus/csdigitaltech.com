@@ -6,7 +6,7 @@ export const metadata = getComprehensiveMetadata(
   "IoT Development Services in Florida",
   "Get advanced IoT solutions in Florida with Cornerstone Digital Technologies — custom device software, cloud connectivity, real-time monitoring, and IoT analytics.",
   "/iot-development-services-florida",
-  "/WebDevlopment/9 (1).jpg",
+  "/WebDevlopment/html-css-js-badges.jpg",
   [
     "Best IoT developers",
     "Custom IoT development company",

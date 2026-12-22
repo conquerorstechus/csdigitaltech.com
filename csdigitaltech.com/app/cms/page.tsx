@@ -106,9 +106,11 @@ export default function CMSPage() {
             <Image
               src="/3-CRM.jpg"
               alt="Content Management System"
-              fill
-              className="object-cover opacity-20"
-            />
+              className="absolute inset-0 h-full w-full object-cover opacity-20"
+            
+              width={1000}
+              height={800}
+              title="Content Management System"/>
           </div>
           <div className="relative max-w-6xl mx-auto px-4 text-center">
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
@@ -193,9 +195,11 @@ export default function CMSPage() {
                   <Image
                     src="/Digitalcloud/testing-services.jpg"
                     alt="Content Management Interface"
-                    fill
-                    className="object-cover"
-                  />
+                    className="absolute inset-0 h-full w-full object-cover"
+                  
+              width={406}
+              height={457}
+              title="Content Management Interface"/>
                 </div>
               </div>
             </div>
@@ -243,9 +247,11 @@ export default function CMSPage() {
                   <Image
                     src="/Digitalcloud/image1-about.webp"
                     alt="E-commerce CMS Integration"
-                    fill
-                    className="object-cover"
-                  />
+                    className="absolute inset-0 h-full w-full object-cover"
+                  
+              width={665}
+              height={493}
+              title="E-commerce CMS Integration"/>
                 </div>
               </div>
               <div>
@@ -335,9 +341,11 @@ export default function CMSPage() {
                   <Image
                     src="/Digitalcloud/Stacks.jpg"
                     alt="CMS Security and Performance"
-                    fill
-                    className="object-cover"
-                  />
+                    className="absolute inset-0 h-full w-full object-cover"
+                  
+              width={1080}
+              height={344}
+              title="CMS Security and Performance"/>
                 </div>
               </div>
             </div>
@@ -372,9 +380,12 @@ export default function CMSPage() {
             <Image
               src="/Digitalcloud/bg-art-5.webp"
               alt="Background Pattern"
-              fill
-              className="object-cover opacity-10"
-            />
+              title="Background Pattern"
+              className="absolute inset-0 h-full w-full object-cover opacity-10"
+            
+              width={321}
+              height={447}
+              title="Background Pattern"/>
           </div>
           <div className="relative max-w-4xl mx-auto px-4 text-center">
             <h2 className="text-4xl font-bold mb-6">

@@ -111,7 +111,10 @@ export default function ITConsultingClient() {
                 src='/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp'
                 alt='IT Consulting'
                 className='w-full max-w-md rounded-lg shadow-md object-cover'
-              />
+                  width="1060"
+                  height="707"
+                  title="IT Consulting"
+                />
             </div>
           </div>
         </section>
@@ -155,7 +158,7 @@ export default function ITConsultingClient() {
         </section>
 
         {/* CTA Section */}
-        <section className='relative py-16 px-4 bg-cover bg-center bg-no-repeat bg-[url("/ctabg.jpg")]'>
+        <section className='relative py-16 px-4 bg-cover bg-center bg-no-repeat bg-[url("/ctabg.webp")]'>
           {/* Overlay */}
           <div className='absolute inset-0 bg-[#75E71E] opacity-90'></div>
 

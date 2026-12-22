@@ -90,7 +90,10 @@ export default function CustomSoftwareDevelopmentClient() {
                   src='/WebDevlopment/1-min.webp'
                   alt='HTML CSS JS Badges'
                   className='w-full lg:h-80 object-contain rounded-lg'
-                />
+                    width="784"
+                    height="472"
+                    title="HTML CSS JS Badges"
+                  />
               </div>
 
               {/* Right - Text Content */}

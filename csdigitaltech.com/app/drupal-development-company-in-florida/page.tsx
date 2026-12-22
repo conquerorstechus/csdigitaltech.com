@@ -31,7 +31,7 @@ export default function DrupalDevelopment() {
   const structuredData = getStructuredData(
     "Drupal Development Company in Florida - Custom Drupal Website Development Services",
     "Cornerstone Digital Technologies is a leading Drupal development company in Florida offering custom Drupal website development, module development, theme customization, and Drupal maintenance services. Expert Drupal developers for enterprise solutions.",
-    "/drupal-development-company-in-Florida",
+    "/drupal-development-company-in-florida",
     "Service"
   );
 

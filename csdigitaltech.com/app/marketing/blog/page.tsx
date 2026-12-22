@@ -26,7 +26,7 @@ const blogPosts = [
     category: "Social Media Marketing",
     date: "March 2, 2026",
     readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e5a5e0e3?w=500&h=300&fit=crop"
+    image: "/marketing/thumbnails/digital-marketing-campaign.jpg"
   },
   {
     id: 3,
@@ -89,7 +89,7 @@ const blogPosts = [
     category: "Social Media Marketing",
     date: "February 28, 2026",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1460925895917-adf4e5a5e0e3?w=500&h=300&fit=crop"
+    image: "/marketing/thumbnails/digital-marketing-campaign.jpg"
   },
   {
     id: 10,

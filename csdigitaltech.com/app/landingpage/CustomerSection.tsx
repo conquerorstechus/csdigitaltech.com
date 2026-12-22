@@ -91,7 +91,8 @@ export default function CustomerSection() {
               <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mr-4 overflow-hidden">
                 <Image
                   src={testimonial.image}
-                  alt={`${testimonial.name} icon`}
+                  alt="Customer story icon"
+                  title="Customer story icon"
                   width={56}
                   height={56}
                   className="object-contain"
