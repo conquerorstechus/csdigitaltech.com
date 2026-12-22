@@ -48,7 +48,7 @@ export default function CustomerSection() {
   const [api, setApi] = useState<any>(null);
 
   return (
-    <section className="relative bg-[#16003A] py-24 overflow-hidden">
+    <section className="relative bg-[#001028] py-24 overflow-hidden">
       {/* Scroll to top button */}
       {/* <Button
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
@@ -85,7 +85,7 @@ export default function CustomerSection() {
           key={testimonial.id}
           className="pl-4 basis-full lg:basis-1/2 pb-6 overflow-visible"
         >
-          <div className="bg-[#322B5D] rounded-xl p-8 h-full border border-purple-700/30 hover:border-purple-600/50 transition-all duration-300 relative overflow-visible">
+          <div className="bg-[#0A2040] rounded-xl p-8 h-full border border-purple-700/30 hover:border-purple-600/50 transition-all duration-300 relative overflow-visible">
             {/* Avatar */}
             <div className="flex items-center mb-6">
               <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mr-4 overflow-hidden">
@@ -105,14 +105,20 @@ export default function CustomerSection() {
               <blockquote className="text-white text-lg leading-relaxed">
                 "{testimonial.quote}"
               </blockquote>
+              {(testimonial.name || testimonial.title) ? (
               <div className="pt-4">
-                <h4 className="text-white font-bold text-xl">{testimonial.name}</h4>
-                <p className="text-gray-300 text-sm">{testimonial.title}</p>
+                {testimonial.name ? (
+                  <h3 className="text-white font-bold text-xl">{testimonial.name}</h3>
+                ) : null}
+                {testimonial.title ? (
+                  <p className="text-gray-300 text-sm">{testimonial.title}</p>
+                ) : null}
               </div>
+              ) : null}
             </div>
 
             {/* Bottom Shadow Layer */}
-            <div className="absolute -bottom-3 left-4 right-4 h-4 bg-[#262152] rounded-b-xl z-[-1] shadow-lg shadow-black/20"></div>
+            <div className="absolute -bottom-3 left-4 right-4 h-4 bg-[#001028] rounded-b-xl z-[-1] shadow-lg shadow-black/20"></div>
           </div>
         </CarouselItem>
       ))}

@@ -94,7 +94,7 @@ export function FlyerModal({ isOpen, onClose, flyer }: FlyerModalProps) {
                   />
                 </div>
                 <Link href={SCHEDULE_APPOINTMENT_URL} target="_blank" rel="noopener noreferrer">
-                  <button className="px-4 py-2 bg-[#DC2626] text-white rounded-full text-sm font-semibold hover:bg-[#B91C1C] transition-colors">
+                  <button className="px-4 py-2 bg-[#F00084] text-white rounded-full text-sm font-semibold hover:bg-[#C4006C] transition-colors">
                     Schedule demo
                   </button>
                 </Link>

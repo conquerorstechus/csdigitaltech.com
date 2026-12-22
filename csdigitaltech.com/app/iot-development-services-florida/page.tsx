@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import IOTDevelopmentClient from "./IOTDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "IoT Development Services in Florida",
-  "Get advanced IoT solutions in Florida with Cornerstone Digital Technologies — custom device software, cloud connectivity, real-time monitoring, and IoT analytics.",
+  "IoT Development Florida",
+  "IoT development in Florida for device software, cloud connectivity, monitoring, and analytics.",
   "/iot-development-services-florida",
   "/WebDevlopment/html-css-js-badges.jpg",
   [

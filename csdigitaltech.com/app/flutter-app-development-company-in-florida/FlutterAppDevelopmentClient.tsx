@@ -87,8 +87,7 @@ export default function FlutterAppDevelopmentClient() {
             {/* Right Content */}
             <div className='w-full space-y-5  md:text-left'>
               <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900'>
-                Transform your digital presence with Cross-Platform Flutter App
-                Development Services..!
+                Cross-Platform Flutter App Development
               </h2>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify'>
@@ -121,7 +120,7 @@ export default function FlutterAppDevelopmentClient() {
           <div className='max-w-7xl mx-auto mt-12 px-4 sm:px-6 space-y-8'>
             <div>
               <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900'>
-                Why Choose Cornerstone Digital Technologies for Flutter App Development?
+                Why Choose Us for Flutter App Development
               </h2>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify mt-4'>
@@ -199,7 +198,7 @@ export default function FlutterAppDevelopmentClient() {
                   <a
                     href={service.link}
                     key={index}
-                    className='relative bg-[#211B50] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
+                    className='relative bg-[#001028] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
                   >
                     <h3 className='text-lg font-bold leading-snug mb-4'>
                       {service.title}

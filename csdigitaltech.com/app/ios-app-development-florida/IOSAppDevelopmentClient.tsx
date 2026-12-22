@@ -252,9 +252,9 @@ export default function IOSAppDevelopmentClient() {
                 the app development lifecycle, from initial concept to ongoing
                 maintenance and support.
               </p>
-              <h4 className='text-lg font-semibold text-gray-700 mt-4'>
+              <h3 className='text-lg font-semibold text-gray-700 mt-4'>
                 APPLICATION DESIGN & DEVELOPMENT:
-              </h4>
+              </h3>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify mt-4'>
                 With years of experience working with iOS, our team has created
@@ -263,9 +263,9 @@ export default function IOSAppDevelopmentClient() {
                 industry-standard programming, and environments free of crashes,
                 as well as leading architectural efforts.
               </p>
-              <h4 className='text-lg font-semibold text-gray-700 mt-4'>
+              <h3 className='text-lg font-semibold text-gray-700 mt-4'>
                 TESTING & MAINTENANCE:
-              </h4>
+              </h3>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify mt-4'>
                 In addition to being present while hosting, our team is also
@@ -273,9 +273,9 @@ export default function IOSAppDevelopmentClient() {
                 problems. We can do this by assisting you with performance
                 tuning, system monitoring, bug patching, and on-demand upgrades.
               </p>
-              <h4 className='text-lg font-semibold text-gray-700 mt-4'>
+              <h3 className='text-lg font-semibold text-gray-700 mt-4'>
                 TEAM AUGMENTATION:
-              </h4>
+              </h3>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify mt-4'>
                 We give your company the freedom to select from a variety of
@@ -327,7 +327,7 @@ export default function IOSAppDevelopmentClient() {
                   <a
                     href={service.link}
                     key={index}
-                    className='relative bg-[#211B50] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
+                    className='relative bg-[#001028] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
                   >
                     <h3 className='text-lg font-bold leading-snug mb-4'>
                       {service.title}

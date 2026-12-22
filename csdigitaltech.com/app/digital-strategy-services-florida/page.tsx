@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import DigitalStrategyServicesClient from "./DigitalStrategyServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Digital Strategy Services in Florida",
-  "Achieve digital success with Cornerstone Digital Technologies in Florida. We design smart, customized digital strategies that strengthen brand visibility and deliver real business impact.",
+  "Digital Strategy Florida",
+  "Digital strategy services in Florida that improve visibility and connect marketing to business goals.",
   "/digital-strategy-services-florida",
   "/WebDevlopment/two-min.jpg",
   [

@@ -57,7 +57,7 @@ function HeroOurWorkCardDesktop({ example }: { example: PortfolioExample }) {
         />
       </div>
       <div className="px-3 py-2 flex items-center gap-3">
-        <span className="text-red-500">
+        <span className="text-brand-magenta">
           <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden>
             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
           </svg>
@@ -115,7 +115,7 @@ function HeroOurWorkCardMobile({ example }: { example: PortfolioExample }) {
         />
       </div>
       <div className="px-2 py-1.5 flex items-center gap-2">
-        <span className="text-red-500">
+        <span className="text-brand-magenta">
           <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden>
             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
           </svg>
@@ -191,7 +191,7 @@ const [heroMob1, heroMob2] = splitIntoTwo(heroWorkItems)
 
 export function HeroSection() {
   return (
-    <section className="relative pt-14 pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#262152] via-[#3B3489] to-[#262152] text-white">
+    <section className="relative pt-14 pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#001028] via-[#0064F0] to-[#001028] text-white">
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8xXzEpIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzFfMSIgeDE9IjAiIHkxPSIwIiB4Mj0iNjAiIHkyPSI2MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMzRkE5RjUiIHN0b3Atb3BhY2l0eT0iMC4xIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMUU1QUE4IiBzdG9wLW9wYWNpdHk9IjAuMDUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4=')] opacity-20"></div>
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Top Section: Badge and Title */}
@@ -200,7 +200,7 @@ export function HeroSection() {
           <div className="flex flex-col justify-start pt-4">
             {/* Badge */}
             <div className="inline-flex w-fit mb-6">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-500/20 border border-red-300/50">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-magenta/20 border border-brand-magenta/40">
                 <div className="flex gap-1">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-[#FFBB1B] text-[#FFBB1B]" />
@@ -213,7 +213,7 @@ export function HeroSection() {
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-5xl font-bold text-white leading-tight mb-6 text-pretty">
               Expert social media management from{" "}
-              <span className="text-[#FFBB1B]">only $99/mo</span>
+              <span className="text-[#F00084]">only $99/mo</span>
             </h1>
 
             {/* Subheading and Description */}
@@ -223,22 +223,22 @@ export function HeroSection() {
 
             {/* What You Get Section */}
             <div className="mb-10">
-              <h3 className="text-xl font-bold text-white mb-4">What You Get</h3>
+              <h2 className="text-xl font-bold text-white mb-4">What You Get</h2>
               <div className="space-y-3">
                 <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-[#FFBB1B] flex-shrink-0 mt-0.5" />
+                  <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
                   <span className="text-gray-50">Done-for-you social media management</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-[#FFBB1B] flex-shrink-0 mt-0.5" />
+                  <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
                   <span className="text-gray-50">Professional designs & short-form videos</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-[#FFBB1B] flex-shrink-0 mt-0.5" />
+                  <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
                   <span className="text-gray-50">Fast delivery</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-[#FFBB1B] flex-shrink-0 mt-0.5" />
+                  <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
                   <span className="text-gray-50">Cancel anytime</span>
                 </div>
               </div>
@@ -249,12 +249,12 @@ export function HeroSection() {
             {/* CTA Button */}
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link href="#build-your-plan">
-                <Button size="lg" className="bg-[#FFBB1B] text-gray-900 hover:bg-white px-8 py-6 text-lg font-semibold">
+                <Button size="lg" className="bg-[#F00084] text-white hover:bg-white hover:text-gray-900 px-8 py-6 text-lg font-semibold">
                   Build your plan
                 </Button>
               </Link>
               <Link href={SCHEDULE_APPOINTMENT_URL} target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="bg-[#DC2626] text-white hover:bg-white hover:text-gray-900 px-8 py-6 text-lg font-semibold">
+                <Button size="lg" className="bg-[#F00084] text-white hover:bg-white hover:text-gray-900 px-8 py-6 text-lg font-semibold">
                   Schedule a Free Demo Call
                 </Button>
               </Link>
@@ -271,8 +271,8 @@ export function HeroSection() {
           {/* Right Side: Animated Carousel */}
           <div className="hidden lg:flex gap-6 h-screen overflow-hidden relative">
             {/* Gradient Overlays */}
-            <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[#262152] to-transparent z-20 pointer-events-none" />
-            <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[#262152] to-transparent z-20 pointer-events-none" />
+            <div className="absolute top-0 left-0 right-0 h-20 bg-gradient-to-b from-[#001028] to-transparent z-20 pointer-events-none" />
+            <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[#001028] to-transparent z-20 pointer-events-none" />
 
             {/* Column 1 */}
             <div className="flex-1 overflow-hidden min-w-0">
@@ -293,8 +293,8 @@ export function HeroSection() {
 
         {/* Mobile: auto-scrolling Our Work cards */}
         <div className="lg:hidden mt-12 relative h-[22rem] sm:h-[26rem] overflow-hidden">
-          <div className="absolute top-0 left-0 right-0 h-12 bg-gradient-to-b from-[#262152] to-transparent z-20 pointer-events-none" />
-          <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-[#262152] to-transparent z-20 pointer-events-none" />
+          <div className="absolute top-0 left-0 right-0 h-12 bg-gradient-to-b from-[#001028] to-transparent z-20 pointer-events-none" />
+          <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-[#001028] to-transparent z-20 pointer-events-none" />
           <div className="flex gap-4 h-full">
             <div className="flex-1 overflow-hidden min-w-0">
               <HeroWorkMarqueeMobile items={heroMob1} delay={0} speed="normal" />

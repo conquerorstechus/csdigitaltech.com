@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import MicroservicesDevelopmentClient from "./MicroservicesDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Microservices Development Firm Florida",
-  "Streamline your architecture with Cornerstone Digital Technologies, a top Microservices Development Company in Florida offering scalable, flexible, and high-performance application solutions.",
+  "Microservices Florida",
+  "Microservices development in Florida for flexible, scalable application architecture.",
   "/microservices-development-company-in-florida",
   "/WebDevlopment/html-css-js-badges.jpg",
   [

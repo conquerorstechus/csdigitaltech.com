@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import AIOptimisedEcommerceDevelopmentClient from "./AIOptimisedEcommerceDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "AI-ECommerce Development Firm Florida ",
-  "Transform your store with AI! Cornerstone Digital Technologies, Florida’s trusted eCommerce innovator, builds powerful, scalable, and high-conversion AI-optimised online platforms.",
+  "AI Ecommerce Development Florida",
+  "AI ecommerce development in Florida for faster stores, smarter search, and higher conversion.",
   "/ai-optimised-ecommerce-development",
   "/WebDevlopment/startup-594090__340-2.jpg",
   [

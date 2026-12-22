@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import MmragServicesClient from "./MmragServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "AI-Powered MMRAG Services Florida",
-  "Unlock smarter business insights with Cornerstone Digital Technologies' AI-powered Multimodal Retrieval-Augmented Generation (MMRAG) services in Florida. Context-rich AI for improved engagement.",
+  "MMRAG Services Florida",
+  "MMRAG services in Florida that search documents, images, and media to return useful answers.",
   "/ai-powered-mmrag-services-florida",
   "/WebDevlopment/6_1.jpg",
   [

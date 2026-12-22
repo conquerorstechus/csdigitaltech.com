@@ -74,7 +74,7 @@ export default async function AuditSuccessPage({
         <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             href="/"
-            className="rounded-lg bg-red-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-red-700"
+            className="rounded-lg bg-brand-magenta px-6 py-3 font-semibold text-white transition-colors hover:bg-brand-magenta-dark"
           >
             Back to home
           </Link>

@@ -29,6 +29,13 @@ export default function ContactUsClient() {
                   enquiries within 24 hours on business days. We will be happy
                   to answer your questions.
                 </p>
+                <p className='text-base text-gray-700 font-medium leading-8 mt-3'>
+                  Tell us about your software, website, mobile app, cloud, or IT
+                  consulting project. Share your goals, timeline, and current
+                  systems so our Tampa team can recommend a practical next step.
+                  We work with Florida businesses and remote clients, and we
+                  reply with a clear scope, questions, and meeting options.
+                </p>
               </div>
 
             </div>

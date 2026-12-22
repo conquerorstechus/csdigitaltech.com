@@ -24,13 +24,13 @@ export function MarketingSubNav() {
           </Link>
           <Link
             href="/website-audit"
-            className="rounded-full bg-[#262152] px-3 py-1 font-semibold text-white transition-colors hover:bg-[#3B3489]"
+            className="rounded-full bg-[#001028] px-3 py-1 font-semibold text-white transition-colors hover:bg-[#0064F0]"
           >
             $10 Website Audit
           </Link>
           <Link
             href="/marketing#build-your-plan"
-            className="rounded-lg bg-[#DC2626] px-4 py-1.5 font-semibold text-white transition-colors hover:bg-[#B91C1C]"
+            className="rounded-lg bg-[#F00084] px-4 py-1.5 font-semibold text-white transition-colors hover:bg-[#C4006C]"
           >
             Get Started
           </Link>

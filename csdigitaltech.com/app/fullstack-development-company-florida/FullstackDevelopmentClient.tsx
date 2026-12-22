@@ -155,9 +155,9 @@ export default function FullstackDevelopmentClient() {
             <div className='flex flex-wrap justify-center gap-4 pt-8'>
               {techButtons.map(({ label, href }, idx) => (
                 <Link key={idx} href={href} passHref>
-                  <div className='group px-6 py-3 bg-[#262152] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#262152]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
+                  <div className='group px-6 py-3 bg-[#001028] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#001028]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
                     <span className='relative z-10'>{label}</span>
-                    <span className='bg-white text-[#262152] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
+                    <span className='bg-white text-[#001028] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
                       <FaChevronRight />
                     </span>
                   </div>

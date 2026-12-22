@@ -80,7 +80,7 @@ export default function AIMLServicesClient() {
             {/* Left Text */}
             <div>
               <h2 className='text-3xl sm:text-4xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-6'>
-              Smarter Business Solutions with Artificial Intelligence & Machine Learning
+              AI and Machine Learning for Florida Businesses
               </h2>
               <p className='text-gray-700 text-lg leading-8 tracking-wide'>
               Cornerstone Digital Technologies USA helps businesses across Florida and nearby regions leverage the power of Artificial Intelligence (AI) and Machine Learning (ML) to improve efficiency, reduce costs, and deliver smarter customer experiences.

@@ -98,7 +98,7 @@ export function CheckoutPageContent() {
         <div className="mx-auto max-w-7xl">
           <Link
             href="/marketing#build-your-plan"
-            className="mb-8 inline-flex items-center gap-2 text-[#DC2626] transition-colors hover:text-[#B91C1C]"
+            className="mb-8 inline-flex items-center gap-2 text-[#F00084] transition-colors hover:text-[#C4006C]"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to your plan
@@ -122,14 +122,14 @@ export function CheckoutPageContent() {
                     key={line.id}
                     className={[
                       'rounded-2xl border bg-white p-5 shadow-sm',
-                      selected ? 'border-[#DC2626]' : 'border-gray-200',
+                      selected ? 'border-[#F00084]' : 'border-gray-200',
                     ].join(' ')}
                   >
                     <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                       <label className="flex min-w-0 flex-1 cursor-pointer gap-3">
                         <input
                           type="checkbox"
-                          className="mt-1 h-4 w-4 accent-[#DC2626]"
+                          className="mt-1 h-4 w-4 accent-brand-magenta"
                           checked={selected}
                           onChange={(event) => setQuantity(line.id, event.target.checked ? line.min : null)}
                         />
@@ -164,7 +164,7 @@ export function CheckoutPageContent() {
               <article
                 className={[
                   'rounded-2xl border bg-white p-5 shadow-sm',
-                  seoLevelId ? 'border-[#DC2626]' : 'border-gray-200',
+                  seoLevelId ? 'border-[#F00084]' : 'border-gray-200',
                 ].join(' ')}
               >
                 <div className="flex items-start justify-between gap-4">
@@ -175,7 +175,7 @@ export function CheckoutPageContent() {
                   {seoLevelId ? (
                     <button
                       type="button"
-                      className="text-sm font-medium text-[#DC2626] hover:underline"
+                      className="text-sm font-medium text-[#F00084] hover:underline"
                       onClick={() => setSeoLevelId(null)}
                     >
                       Remove
@@ -193,12 +193,12 @@ export function CheckoutPageContent() {
                         aria-pressed={selected}
                         className={[
                           'rounded-xl border p-4 text-left',
-                          selected ? 'border-[#DC2626] bg-[#DC2626]/5' : 'border-gray-200 hover:border-[#DC2626]/40',
+                          selected ? 'border-[#F00084] bg-[#F00084]/5' : 'border-gray-200 hover:border-[#F00084]/40',
                         ].join(' ')}
                       >
                         <span className="flex items-center justify-between gap-2">
                           <span className="font-semibold text-gray-900">{level.name}</span>
-                          {selected ? <Check className="h-4 w-4 text-[#DC2626]" /> : null}
+                          {selected ? <Check className="h-4 w-4 text-[#F00084]" /> : null}
                         </span>
                         <span className="mt-1 block text-sm text-[#6B7280]">{level.summary}</span>
                         <span className="mt-2 block text-lg font-bold text-gray-900">
@@ -213,7 +213,7 @@ export function CheckoutPageContent() {
                   <ul className="mt-4 space-y-2">
                     {selectedSeo.activities.map((activity) => (
                       <li key={activity} className="flex gap-2 text-sm text-[#374151]">
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#DC2626]" />
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#F00084]" />
                         <span>{activity}</span>
                       </li>
                     ))}
@@ -221,13 +221,13 @@ export function CheckoutPageContent() {
                 ) : null}
               </article>
 
-              <article className="rounded-2xl border border-[#262152]/20 bg-[#262152] p-5 text-white">
+              <article className="rounded-2xl border border-[#001028]/20 bg-[#001028] p-5 text-white">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h2 className="font-semibold">{PLAN_CRM.name}</h2>
                     <p className="mt-1 text-sm text-white/80">{PLAN_CRM.description}</p>
                   </div>
-                  <p className="shrink-0 text-sm font-semibold text-[#FFBB1B]">Included</p>
+                  <p className="shrink-0 text-sm font-semibold text-[#F00084]">Included</p>
                 </div>
               </article>
             </div>
@@ -245,7 +245,7 @@ export function CheckoutPageContent() {
         <button
           type="button"
           onClick={() => router.push('/marketing/checkout/review-payment')}
-          className="fixed bottom-0 left-0 right-0 z-40 flex items-center justify-between gap-4 bg-[#DC2626] px-4 py-3 text-white shadow-[0_-6px_20px_rgba(15,23,42,0.18)] lg:hidden"
+          className="fixed bottom-0 left-0 right-0 z-40 flex items-center justify-between gap-4 bg-[#F00084] px-4 py-3 text-white shadow-[0_-6px_20px_rgba(15,23,42,0.18)] lg:hidden"
         >
           <span className="text-lg font-bold">{formatMoney(paidTotal)}/mo</span>
           <span className="inline-flex items-center gap-2 font-semibold">

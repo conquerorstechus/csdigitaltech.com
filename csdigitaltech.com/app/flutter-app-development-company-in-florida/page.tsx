@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import FlutterAppDevelopmentClient from "./FlutterAppDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Flutter App Development Company in Florida",
-  "Cornerstone Digital Technologies is a leading Flutter app development company in Florida offering cross-platform Flutter development, mobile app development, and expert Flutter developers. Get high-quality Flutter apps built with latest technologies.",
+  "Flutter App Development Florida",
+  "Flutter app development in Florida for cross-platform mobile products with a native feel.",
   "/flutter-app-development-company-in-florida",
   "/WebDevlopment/Flutter-banner.jpg",
   [

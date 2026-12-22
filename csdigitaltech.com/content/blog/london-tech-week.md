@@ -1,7 +1,5 @@
 ---
-title: >-
-  London Tech Week 2026: What It Revealed About Enterprise Digital
-  Transformation
+title: 'London Tech Week 2026: Enterprise Digital Trends'
 description: >-
   Discover the key trends from London Tech Week 2026 and what they mean for
   enterprise AI, cloud, and digital transformation strategies in the UK.
@@ -11,6 +9,7 @@ updated: '2026-08-18T21:04:34.000Z'
 image: /blog/london-tech-week-cover.webp
 category: ''
 author: ''
+seoTitle: 'London Tech Week 2026 Business Takeaways'
 ---
 Every few years, a single event manages to cut through the noise and offer a genuine signal about where enterprise technology is truly headed. London Tech Week 2026 was exactly that kind of event.
 

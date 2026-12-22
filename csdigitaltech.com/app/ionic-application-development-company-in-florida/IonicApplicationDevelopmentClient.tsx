@@ -216,7 +216,7 @@ export default function IonicApplicationDevelopmentClient() {
 
             <div>
               <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900'>
-                About Ionic Framework Development with Cornerstone Digital Technologies
+                Ionic Framework Development in Florida
               </h2>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify mt-4'>
@@ -247,7 +247,7 @@ export default function IonicApplicationDevelopmentClient() {
                   <a
                     href={service.link}
                     key={index}
-                    className='relative bg-[#211B50] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
+                    className='relative bg-[#001028] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
                   >
                     <h3 className='text-lg font-bold leading-snug mb-4'>
                       {service.title}

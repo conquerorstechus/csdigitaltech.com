@@ -3,8 +3,8 @@ import DigitalCloudSolutionsClient from './DigitalCloudSolutionsClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'Digital & Cloud Solutions in Florida',
-  'Power your business with Cornerstone Digital Technologies—Florida’s top choice for secure, scalable, and high-performance digital and cloud solutions that drive real transformation.',
+  'Digital Cloud Solutions Florida',
+  'Secure digital and cloud solutions for Florida businesses modernizing systems and daily operations.',
   '/services/digital-cloud-solutions',
   '/Digitalcloud/cloud-computing-banner-background-smart-city_53876-108504.webp',
   [

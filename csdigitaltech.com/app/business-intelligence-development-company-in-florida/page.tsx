@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import BusinessIntelligenceDevelopmentClient from "./BusinessIntelligenceDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Business Intelligence Experts Florida",
-  "Empower data-driven decisions with Cornerstone Digital Technologies, a top Business Intelligence Company in Florida delivering smart BI solutions for improved insights and performance.",
+  "BI Development Florida",
+  "Business intelligence development in Florida for clearer insights and better operating decisions.",
   "/business-intelligence-development-company-in-florida",
   "/WebDevlopment/6_1.jpg",
   [

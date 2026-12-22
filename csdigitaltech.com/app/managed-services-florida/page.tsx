@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import ManagedServicesClient from "./ManagedServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Managed Services in Florida",
-  "Get reliable managed services in Florida from Cornerstone Digital Technologies. We handle your IT, cloud systems, monitoring, and support so your business stays efficient and growing.",
+  "Managed IT Services Florida",
+  "Managed IT services in Florida for monitoring, cloud support, and day-to-day system care.",
   "/managed-services-florida",
   "/WebDevlopment/9.jpg",
   [

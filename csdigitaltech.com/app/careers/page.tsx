@@ -3,8 +3,8 @@ import CareersClient from './CareersClient';
 import StructuredData from "@/components/ui/StructuredData";
 
 export const metadata = getComprehensiveMetadata(
-  "Careers - Join Cornerstone Digital Technologies",
-  "Explore careers at Cornerstone Digital Technologies in Tampa, Florida. View open roles in software engineering, AI, mobile apps, QA, design, and digital marketing, plus internships and how to apply.",
+  "Careers in Tampa Florida",
+  "View open roles in engineering, AI, mobile, QA, design, and marketing at our Tampa office.",
   "/careers",
   "/bg-pheader.jpg",
   [

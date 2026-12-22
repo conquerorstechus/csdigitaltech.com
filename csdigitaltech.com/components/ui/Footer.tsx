@@ -14,7 +14,7 @@ const Footer = () => {
   const { openSettings } = useCookieConsent()
 
   return (
-    <footer className='relative bg-[#262051] text-white pt-16 pb-8 overflow-hidden'>
+    <footer className='relative bg-[#001028] text-white pt-16 pb-8 overflow-hidden'>
       {/* Background Image */}
       <div className='absolute inset-0 opacity-50'>
         <Image
@@ -57,7 +57,7 @@ const Footer = () => {
             {/* Social Media Icons */}
             <div className='flex items-center space-x-3 md:space-x-4'>
               {[
-                { icon: <FaFacebookF />, href: 'https://www.facebook.com/people/Conquerors-Software-Technologies-US/61583952656144/', label: 'Facebook' },
+                { icon: <FaFacebookF />, href: 'https://www.facebook.com/people/Cornerstone-Digital-Technologies/61583952656144/', label: 'Facebook' },
                 { icon: <FaLinkedinIn />, href: 'https://www.linkedin.com/company/csdigitaltech/', label: 'LinkedIn' },
                 { icon: <FaInstagram />, href: 'https://www.instagram.com/cornerstonedigitaltech/', label: 'Instagram' }
               ].map((social, i) => {
@@ -111,7 +111,7 @@ const Footer = () => {
                 <li key={i}>
                   <Link
                     href={item.href}
-                    className='flex items-center space-x-3 md:space-x-6 text-white hover:text-blue-300 transition-colors'
+                    className='flex items-center space-x-3 md:space-x-6 text-white hover:text-brand-magenta transition-colors'
                   >
                     <svg
                       className='w-2 h-2 md:w-3 md:h-3 fill-white shrink-0'

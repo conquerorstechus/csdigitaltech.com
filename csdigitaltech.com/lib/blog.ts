@@ -10,6 +10,7 @@ export type BlogFaq = {
 
 export type BlogPost = {
   title: string
+  seoTitle: string
   description: string
   slug: string
   date: string
@@ -91,6 +92,7 @@ function readPostFile(filePath: string): BlogPost | null {
 
   return {
     title: asString(data.title),
+    seoTitle: asString(data.seoTitle) || asString(data.title),
     description: asString(data.description),
     slug,
     date: asString(data.date),

@@ -82,7 +82,7 @@ export default function CheckoutSuccessPage() {
                   <li key={`${item.name}-${i}`} className="text-sm">
                     <p className="font-semibold text-gray-900">
                       {item.name}
-                      <span className="text-[#DC2626] tabular-nums"> – ${item.price.toFixed(2)}</span>
+                      <span className="text-[#F00084] tabular-nums"> – ${item.price.toFixed(2)}</span>
                     </p>
                     {item.selectedPackage ? (
                       <p className="text-xs text-[#6B7280] mt-1">Selected package: {item.selectedPackage}</p>
@@ -95,7 +95,7 @@ export default function CheckoutSuccessPage() {
             <div className="border-t border-slate-100 pt-6">
               <div className="flex justify-between items-baseline gap-4">
                 <span className="text-base font-bold text-gray-900">Total Price</span>
-                <span className="text-xl font-bold text-[#DC2626] tabular-nums">${order.totalPrice.toFixed(2)}</span>
+                <span className="text-xl font-bold text-[#F00084] tabular-nums">${order.totalPrice.toFixed(2)}</span>
               </div>
               <p className="text-xs text-[#6B7280] mt-1">USD</p>
             </div>
@@ -112,7 +112,7 @@ export default function CheckoutSuccessPage() {
 
           <Link
             href="/marketing"
-            className="inline-flex mt-10 w-full sm:w-auto justify-center rounded-lg bg-[#DC2626] px-8 py-3 font-semibold text-white hover:bg-[#B91C1C] transition-colors shadow-sm"
+            className="inline-flex mt-10 w-full sm:w-auto justify-center rounded-lg bg-[#F00084] px-8 py-3 font-semibold text-white hover:bg-[#C4006C] transition-colors shadow-sm"
           >
             Return Home
           </Link>

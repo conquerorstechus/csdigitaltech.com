@@ -73,7 +73,7 @@ export default function AIEnabledInfrastructureSupportServicesClient() {
               AI-Enabled Infrastructure & Support Services
             </h1>
             <p className='lg:text-lg text-base font-bold drop-shadow-md tracking-wider mt-4'>
-              "Cornerstone Digital Technologies " Intelligent Infrastructure Management for Modern Businesses
+              Cornerstone Digital Technologies: intelligent infrastructure management for modern businesses
             </p>
           </div>
         </section>
@@ -85,10 +85,8 @@ export default function AIEnabledInfrastructureSupportServicesClient() {
               Best AI-Enabled Infrastructure & Support Services Company in Florida
             </h2>
             <p className='mt-4 text-gray-500  text-sm sm:text-lg lg:leading-8'>
-              At Cornerstone Digital Technologies, we leverage artificial intelligence to transform your IT infrastructure 
-              management and support services. Our AI-enabled infrastructure solutions provide intelligent 
-              monitoring, predictive maintenance, automated optimization, and proactive support to ensure 
-              your systems run efficiently, securely, and reliably around the clock.
+              We use AI to improve IT infrastructure management and support.
+              Our services cover monitoring, predictive maintenance, automated tuning, and proactive help so systems stay efficient, secure, and reliable.
             </p>
           </div>
         </section>
@@ -101,10 +99,8 @@ export default function AIEnabledInfrastructureSupportServicesClient() {
                   AI-Powered Infrastructure Management
                 </h2>
                 <p className='text-gray-500 lg:text-base text-sm font-medium lg:leading-8 mb-4'>
-                  Our AI-enabled infrastructure services use machine learning and advanced analytics to 
-                  monitor, manage, and optimize your IT infrastructure. We provide intelligent automation 
-                  that reduces manual effort, prevents issues before they occur, and ensures optimal 
-                  performance.
+                  We use machine learning and analytics to monitor, manage, and tune your IT infrastructure.
+                  Automation cuts manual work, catches issues early, and keeps performance steady.
                 </p>
                 <ul className='list-disc list-inside text-gray-500 lg:text-base text-sm font-medium lg:leading-8 space-y-2'>
                   {aiInfrastructure.map((item, index) => (

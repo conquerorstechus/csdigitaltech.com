@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import DevOpsDevelopmentClient from "./DevOpsDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "DevOps Development Company in Florida",
-  "Get cutting-edge DevOps services in Florida with Cornerstone Digital Technologies: we streamline your delivery pipeline, automate infrastructure, and boost deployment speed.",
+  "DevOps Services Florida",
+  "DevOps services in Florida that automate infrastructure, speed releases, and stabilize deployments.",
   "/devops-development-company-in-florida",
   "/WebDevlopment/1-min.webp",
   [

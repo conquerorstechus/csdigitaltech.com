@@ -12,8 +12,8 @@ import { getComprehensiveMetadata, getStructuredData } from '@/lib/seo-metadata'
 const blogCanonical = `${getSiteUrl()}/blog`
 
 export const metadata = getComprehensiveMetadata(
-  'Blog - Latest Tech Insight Articles',
-  'Stay updated with the latest insights, trends, and innovations in technology, software development, cloud computing, and digital transformation. Expert articles from Cornerstone Digital Technologies.',
+  'Software and Tech Blog',
+  'Read practical articles on software, cloud, AI, and digital transformation from our Florida team.',
   '/blog',
   '/technology.jpg',
   [

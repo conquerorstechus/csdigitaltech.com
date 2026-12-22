@@ -49,7 +49,7 @@ export function CategorySlider({ categories, activeCategory, onCategoryChange }:
             className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white rounded-full p-2 shadow-lg hover:shadow-xl transition-shadow hover:bg-gray-50"
             aria-label="Scroll categories left"
           >
-            <ChevronLeft className="w-5 h-5 text-[#DC2626]" />
+            <ChevronLeft className="w-5 h-5 text-[#F00084]" />
           </button>
         )}
 
@@ -66,8 +66,8 @@ export function CategorySlider({ categories, activeCategory, onCategoryChange }:
               onClick={() => onCategoryChange(category)}
               className={`px-6 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all flex-shrink-0 ${
                 activeCategory === category
-                  ? 'bg-[#DC2626] text-white shadow-lg'
-                  : 'bg-white text-[#6B7280] border border-gray-200 hover:border-[#DC2626] hover:text-gray-900'
+                  ? 'bg-[#F00084] text-white shadow-lg'
+                  : 'bg-white text-[#6B7280] border border-gray-200 hover:border-[#F00084] hover:text-gray-900'
               }`}
             >
               {category}
@@ -82,7 +82,7 @@ export function CategorySlider({ categories, activeCategory, onCategoryChange }:
             className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white rounded-full p-2 shadow-lg hover:shadow-xl transition-shadow hover:bg-gray-50"
             aria-label="Scroll categories right"
           >
-            <ChevronRight className="w-5 h-5 text-[#DC2626]" />
+            <ChevronRight className="w-5 h-5 text-[#F00084]" />
           </button>
         )}
       </div>

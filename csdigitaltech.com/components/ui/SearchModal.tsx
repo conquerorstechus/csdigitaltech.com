@@ -185,7 +185,7 @@ export default function SearchModal({ open, onClose }: SearchModalProps) {
   const getIcon = (type: string) => {
     switch (type) {
       case 'service':
-        return <Briefcase className="h-4 w-4 text-red-600" />
+        return <Briefcase className="h-4 w-4 text-brand-magenta" />
       case 'blog':
         return <FileText className="h-4 w-4 text-blue-600" />
       default:
@@ -220,10 +220,10 @@ export default function SearchModal({ open, onClose }: SearchModalProps) {
     <div className="fixed inset-x-0 top-0 z-[60]">
       <div className="w-full shadow-2xl border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/70">
         {/* Search Input Section with Gradient Background */}
-        <div className="bg-gradient-to-br from-red-50 via-orange-50 to-white px-4 sm:px-8 py-6">
+        <div className="bg-gradient-to-br from-brand-magenta-light via-brand-blue-light to-white px-4 sm:px-8 py-6">
           <div className="mb-4 flex items-center justify-between">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">Search</h2>
-            <button onClick={onClose} className="text-sm font-semibold text-gray-700 hover:text-red-600">Close ×</button>
+            <button onClick={onClose} className="text-sm font-semibold text-gray-700 hover:text-brand-magenta">Close ×</button>
           </div>
           
           <div className="relative">
@@ -277,7 +277,7 @@ export default function SearchModal({ open, onClose }: SearchModalProps) {
                   <button
                     key={index}
                     onClick={() => handleQuickSelect(item.title)}
-                    className="underline underline-offset-4 decoration-2 hover:text-red-600 font-semibold"
+                    className="underline underline-offset-4 decoration-2 hover:text-brand-magenta font-semibold"
                   >
                     {item.title}
                   </button>

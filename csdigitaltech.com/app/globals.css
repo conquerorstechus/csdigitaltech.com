@@ -5,6 +5,11 @@
 :root {
   --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
   --font-heading: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  --brand-navy: #001028;
+  --brand-magenta: #F00084;
+  --brand-magenta-dark: #C4006C;
+  --brand-blue: #0064F0;
+  --brand-taupe: #847868;
 }
 
 @layer base {
@@ -141,7 +146,7 @@
     left: 0;
     width: 100%;
     height: 2px;
-    background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%);
+    background: linear-gradient(90deg, #F00084 0%, #0064F0 100%);
     border-radius: 1px;
     transform: scaleX(0);
     transition: transform 0.3s ease;
@@ -337,24 +342,24 @@
     --card-foreground: 0 0% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
+    --primary: 327 100% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 216 40% 96%;
+    --secondary-foreground: 216 100% 8%;
+    --muted: 30 8% 96%;
+    --muted-foreground: 30 12% 40%;
+    --accent: 327 100% 97%;
+    --accent-foreground: 327 100% 40%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 89.8%;
     --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --ring: 327 100% 47%;
+    --chart-1: 327 100% 47%;
+    --chart-2: 215 100% 47%;
+    --chart-3: 216 100% 8%;
+    --chart-4: 30 12% 46%;
+    --chart-5: 327 80% 70%;
     --radius: 0.5rem;
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;

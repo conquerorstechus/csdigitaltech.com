@@ -3,8 +3,8 @@ import ContactUsClient from './ContactUsClient';
 import StructuredData from "@/components/ui/StructuredData";
 
 export const metadata = getComprehensiveMetadata(
-  "Contact Us - Software Company Florida",
-  "Get in touch with Cornerstone Digital Technologies - leading software development company in Florida. Contact us for custom software development, mobile apps, web development, and IT consulting services. Offices in Florida, New York, and Florida.",
+  "Contact Our Florida Team",
+  "Contact Cornerstone Digital Technologies in Tampa for software, apps, websites, and IT consulting.",
   "/contact-us",
   "/bg-pheader.jpg",
   [

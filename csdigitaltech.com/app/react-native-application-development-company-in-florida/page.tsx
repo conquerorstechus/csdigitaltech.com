@@ -3,8 +3,8 @@ import StructuredData from '@/components/ui/StructuredData'
 import ReactNativeApplicationClient from './ReactNativeApplicationClient'
 
 export const metadata = getComprehensiveMetadata(
-  'React Native Application Development Services in Florida ',
-  'Cornerstone Digital Technologies is a React Native application development company in Florida offering mobile app solutions and branding agency services to help businesses grow with smart, scalable digital tools.',
+  'React Native Apps Florida',
+  'React Native app development in Florida for scalable mobile products on iOS and Android.',
   '/react-native-application-development-company-in-florida',
   '/WebDevlopment/smartphone-with-open-pages-landing-page_52683-22969.jpg',
   [

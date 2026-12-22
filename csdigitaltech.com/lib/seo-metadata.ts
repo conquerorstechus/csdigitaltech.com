@@ -3,6 +3,20 @@ import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
 import { ogImage } from "@/lib/og";
 
+const SERP_BRAND_SUFFIX = " | Cornerstone Digital";
+
+/** Build a unique SERP title that stays within 60 characters when possible. */
+export function buildSerpTitle(pageTitle: string): string {
+  const cleaned = pageTitle
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/\s*\|\s*Cornerstone Digital Technologies(?:\s+Tech)?$/i, "")
+    .replace(/\s*\|\s*Cornerstone Digital$/i, "")
+    .trim();
+  const branded = `${cleaned}${SERP_BRAND_SUFFIX}`;
+  return branded.length <= 60 ? branded : cleaned;
+}
+
 export function getMetadata(
   pageTitle: string,
   pageDescription: string,
@@ -15,6 +29,7 @@ export function getMetadata(
   const fullUrl = `${domain}${pagePath}`;
   // Every page gets a branded, page-specific 1200x630 preview card (WhatsApp, Slack, LinkedIn, X...).
   // `imagePath` is kept for API compatibility but no longer drives the preview.
+  const serpTitle = buildSerpTitle(pageTitle);
   const card = ogImage(pageTitle, pageDescription);
   const fullImage = `${domain}${card.url}`;
 
@@ -22,12 +37,12 @@ export function getMetadata(
   const keywordsString = Array.isArray(keywords) ? keywords.join(", ") : keywords;
 
   return {
-    title: `${pageTitle} | Cornerstone Digital Technologies`,
+    title: serpTitle,
     description: pageDescription,
     keywords: keywordsString,
     metadataBase: new URL(domain),
     openGraph: {
-      title: `${pageTitle} | Cornerstone Digital Technologies`,
+      title: serpTitle,
       description: pageDescription,
       url: fullUrl,
       siteName: "Cornerstone Digital Technologies",
@@ -37,7 +52,7 @@ export function getMetadata(
     },
     twitter: {
       card: "summary_large_image",
-      title: `${pageTitle} | Cornerstone Digital Technologies`,
+      title: serpTitle,
       description: pageDescription,
       images: [fullImage],
       site: "@ConquerorsTech",
@@ -115,7 +130,7 @@ export function getStructuredData(
       "sameAs": [
         "https://www.linkedin.com/company/csdigitaltech/",
         "https://x.com/ConquerorsTech",
-        "https://www.facebook.com/ConquerorsSoftwareTechnologiesPvtLimited/",
+        "https://www.facebook.com/people/Cornerstone-Digital-Technologies/61583952656144/",
         "https://www.instagram.com/cornerstonedigitaltech/",
         "https://www.pinterest.com/conquerorstech/"
       ]

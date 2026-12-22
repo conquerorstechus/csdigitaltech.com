@@ -9,7 +9,7 @@ const MESSAGE =
   'We use cookies to improve your browsing experience, analyze website traffic, and support our marketing activities. You can accept or reject optional cookies at any time.'
 
 const buttonClass =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#262051] sm:w-auto'
+  'inline-flex min-h-11 w-full items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#001028] sm:w-auto'
 
 export default function CookieConsentBanner() {
   const { showBanner, acceptAll, rejectAll, openSettings } = useCookieConsent()
@@ -44,7 +44,7 @@ export default function CookieConsentBanner() {
       ref={bannerRef}
       id='cookie-consent-banner'
       aria-labelledby='cookie-consent-title'
-      className='fixed inset-x-0 bottom-0 z-[2147483000] border-t border-white/10 bg-[#262051] text-white shadow-[0_-12px_40px_rgba(38,32,81,0.28)] motion-reduce:transition-none'
+      className='fixed inset-x-0 bottom-0 z-[2147483000] border-t border-white/10 bg-[#001028] text-white shadow-[0_-12px_40px_rgba(0,16,40,0.28)] motion-reduce:transition-none'
     >
       <div className='mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 sm:px-6 lg:flex-row lg:items-center lg:gap-8 lg:px-8 lg:py-5'>
         <div className='min-w-0 flex-1'>
@@ -64,7 +64,7 @@ export default function CookieConsentBanner() {
         </div>
 
         <div className='grid grid-cols-1 gap-2 sm:flex sm:flex-wrap lg:shrink-0 lg:justify-end'>
-          <button type='button' id='cookie-consent-accept' className={`${buttonClass} bg-[#FF1212] text-white hover:bg-[#cc0e0e]`} onClick={acceptAll}>
+          <button type='button' id='cookie-consent-accept' className={`${buttonClass} bg-[#F00084] text-white hover:bg-[#C4006C]`} onClick={acceptAll}>
             Accept Cookies
           </button>
           <button
@@ -78,7 +78,7 @@ export default function CookieConsentBanner() {
           <button
             type='button'
             id='cookie-consent-settings'
-            className={`${buttonClass} bg-white text-[#262051] hover:bg-white/90`}
+            className={`${buttonClass} bg-white text-[#001028] hover:bg-white/90`}
             onClick={openSettings}
           >
             Cookie Settings

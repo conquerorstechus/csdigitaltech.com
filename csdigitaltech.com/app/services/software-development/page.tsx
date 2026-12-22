@@ -3,8 +3,8 @@ import SoftwareDevelopmentClient from './SoftwareDevelopmentClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'Leading Software Services in Florida',
-  'Get reliable Software Development Services in Florida with Cornerstone Digital Technologies, offering tailored, scalable, and high-performance solutions to drive your business growth.',
+  'Software Services Florida',
+  'Software development services in Florida for reliable, scalable products built around your goals.',
   '/services/software-development',
   '/softwaredevelopment1.jpg',
   [

@@ -101,7 +101,7 @@ export default function MmragServicesClient() {
             {/* Left Content */}
             <div className='w-full space-y-5 md:text-left'>
               <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900'>
-                AI-Powered Multimodal Retrieval-Augmented Generation (MMRAG) Services in Florida
+                MMRAG Services for Florida Businesses
               </h2>
 
               <p className='text-gray-500 font-medium text-base sm:text-lg lg:leading-8 leading-8 text-justify'>
@@ -259,7 +259,7 @@ export default function MmragServicesClient() {
                   <a
                     href={service.link}
                     key={index}
-                    className='relative bg-[#211B50] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
+                    className='relative bg-[#001028] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
                   >
                     <h3 className='text-lg font-bold leading-snug mb-4'>
                       {service.title}

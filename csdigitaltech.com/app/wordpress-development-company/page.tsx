@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import WordPressDevelopmentClient from "./WordPressDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "WordPress Web Development Services",
-  "Boost your online presence with custom WordPress development by Cornerstone Digital Technologies. Fast, secure, user-friendly websites built to grow your business.",
+  "WordPress Development Florida",
+  "WordPress development in Florida for fast, secure websites that are easy to update and grow.",
   "/wordpress-development-company",
   "/WebDevlopment/2020-08-05-3.jpg",
   [

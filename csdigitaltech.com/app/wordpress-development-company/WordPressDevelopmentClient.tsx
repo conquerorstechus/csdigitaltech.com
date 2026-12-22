@@ -25,7 +25,7 @@ export default function WordPressDevelopmentClient() {
       <main className='bg-gray-50'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
           {/* Red overlay */}
-          <div className='absolute inset-0 bg-[#FF1212] opacity-50'></div>
+          <div className='absolute inset-0 bg-[#F00084] opacity-50'></div>
           {/* Content */}
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
@@ -86,7 +86,7 @@ export default function WordPressDevelopmentClient() {
               className='w-full lg:w-1/2 block transform transition-all duration-300 hover:scale-105'
             >
               <div className='  rounde flex justify-center'>
-                <div className='bg-[#262152] text-white text-center px-6 py-4 rounded w-full max-w-md'>
+                <div className='bg-[#001028] text-white text-center px-6 py-4 rounded w-full max-w-md'>
                   <h3 className='text-lg sm:text-xl font-semibold mb-3'>
                     Web Development Services
                   </h3>
@@ -170,9 +170,9 @@ export default function WordPressDevelopmentClient() {
             <div className='flex flex-wrap justify-center gap-4 pt-8'>
               {techButtons.map(({ label, href }, idx) => (
                 <Link key={idx} href={href} passHref>
-                  <div className='group px-6 py-3 bg-[#262152] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#262152]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
+                  <div className='group px-6 py-3 bg-[#001028] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#001028]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
                     <span className='relative z-10'>{label}</span>
-                    <span className='bg-white text-[#262152] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
+                    <span className='bg-white text-[#001028] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
                       <FaChevronRight />
                     </span>
                   </div>

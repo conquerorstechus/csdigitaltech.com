@@ -4,8 +4,8 @@ import AboutUsClient from './AboutUsClient';
 import StructuredData from "@/components/ui/StructuredData";
 
 export const metadata = getComprehensiveMetadata(
-  "About Us -  Software  Company in Florida ",
-  "Discover Cornerstone Digital Technologies - a premier software development company in Florida. Learn about our journey, expertise in custom software development, mobile apps, and digital solutions. Trusted by 500+ clients worldwide.",
+  "About Our Florida Software Team",
+  "Learn about our Florida software company, our work in custom software, mobile apps, and digital products.",
   "/about-us",
   "/About/image-box1.jpg",
   [

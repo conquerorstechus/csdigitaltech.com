@@ -6,7 +6,7 @@ import AuditForm from './AuditForm'
 
 export const metadata = getComprehensiveMetadata(
   `${AUDIT_PRODUCT.priceLabel} Website Audit`,
-  `Get an expert audit of your website for just ${AUDIT_PRODUCT.priceLabel}: SEO, speed, mobile, security and conversion issues with prioritised fixes, delivered by email in ${AUDIT_PRODUCT.turnaround}.`,
+  `Get a ${AUDIT_PRODUCT.priceLabel} website audit covering SEO, speed, mobile, security, and conversion issues, with fixes by email.`,
   '/website-audit',
   '/bg-pheader.jpg',
   ['website audit', 'cheap website audit', 'SEO audit', 'website performance audit', 'website review'],
@@ -40,7 +40,7 @@ export default async function WebsiteAuditPage({
       <section className="bg-gradient-to-b from-gray-50 to-white">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-start lg:px-8 lg:py-20">
           <div>
-            <p className="mb-3 inline-block rounded-full bg-red-50 px-3 py-1 text-sm font-semibold text-red-600">
+            <p className="mb-3 inline-block rounded-full bg-brand-magenta-light px-3 py-1 text-sm font-semibold text-brand-magenta">
               {AUDIT_PRODUCT.priceLabel} · one-time · no subscription
             </p>
             <h1 className="mb-5 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
@@ -55,7 +55,7 @@ export default async function WebsiteAuditPage({
             <ul className="space-y-3">
               {['Plain-English findings, not jargon', 'Prioritised by impact', 'No sales call required'].map((item) => (
                 <li key={item} className="flex items-center gap-3 text-gray-800">
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-red-600" aria-hidden="true" />
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-brand-magenta" aria-hidden="true" />
                   {item}
                 </li>
               ))}
@@ -95,7 +95,7 @@ export default async function WebsiteAuditPage({
           <ol className="grid gap-8 md:grid-cols-3">
             {steps.map(({ icon: Icon, title, body }, index) => (
               <li key={title} className="text-center">
-                <span className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white">
+                <span className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-brand-magenta text-white">
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <h3 className="mb-1 text-lg font-semibold text-gray-900">

@@ -46,7 +46,7 @@ export default function DigitalCloudSolutionsClient() {
       <main className='bg-gray-50'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
           {/* Red overlay */}
-          <div className='absolute inset-0 bg-[#FFBB1B] opacity-70'></div>
+          <div className='absolute inset-0 bg-[#F00084] opacity-70'></div>
           {/* Content */}
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
@@ -59,7 +59,7 @@ export default function DigitalCloudSolutionsClient() {
           <div className='max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center'>
             {/* Left Text */}
             <div>
-              <h3 className='text-lg sm:text-3xl font-bold mb-3'>Smarter, AI-Driven Cloud & Digital Transformation Services</h3>
+              <h2 className='text-lg sm:text-3xl font-bold mb-3'>Smarter, AI-Driven Cloud and Digital Services</h2>
               <p className='text-gray-500 text-base leading-8 tracking-wide text-justify'>
                 Cornerstone Digital Technologies USA, helps businesses across Florida and nearby regions transform their operations with AI-powered digital and cloud solutions. Whether you’re modernising legacy systems, migrating to the cloud, or looking to integrate automation and AI into existing workflows, we deliver solutions that are secure, scalable, and built for better customer experiences (CX).
               </p>
@@ -131,7 +131,7 @@ export default function DigitalCloudSolutionsClient() {
 
             <div className='grid grid-cols-1 md:grid-cols-2 gap-4 max-w-5xl mx-auto mb-12'>
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Cloud Security & Compliance</h3>
                   <p className='text-gray-600 text-sm'>Protecting sensitive data with enterprise-grade security.</p>
@@ -139,7 +139,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Cloud Solution Implementation</h3>
                   <p className='text-gray-600 text-sm'>Migration and deployment on AWS, Azure, and Google Cloud.</p>
@@ -147,7 +147,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Microservices & API-Led Integrations</h3>
                   <p className='text-gray-600 text-sm'>Modernise apps with modular, secure integrations.</p>
@@ -155,7 +155,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Digital Engineering</h3>
                   <p className='text-gray-600 text-sm'>Build scalable digital platforms with agile delivery models.</p>
@@ -163,7 +163,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>IoT Middleware & Applications</h3>
                   <p className='text-gray-600 text-sm'>Enable communication between connected devices and business applications.</p>
@@ -171,7 +171,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Cloud Transformation</h3>
                   <p className='text-gray-600 text-sm'>Legacy migration, cloud-native architecture, and infrastructure support.</p>
@@ -179,7 +179,7 @@ export default function DigitalCloudSolutionsClient() {
               </div>
 
               <div className='flex items-start space-x-3 md:col-span-2'>
-                <span className='text-[#FFBB1B] text-xl font-bold mt-1'>•</span>
+                <span className='text-[#F00084] text-xl font-bold mt-1'>•</span>
                 <div>
                   <h3 className='font-semibold text-gray-800 mb-1'>Next-Gen Solutions</h3>
                   <p className='text-gray-600 text-sm'>Blockchain, AI, Big Data, and low-code/no-code development.</p>
@@ -193,23 +193,23 @@ export default function DigitalCloudSolutionsClient() {
               </h3>
               <ul className='space-y-3 max-w-3xl mx-auto'>
                 <li className='flex items-start space-x-3'>
-                  <span className='text-[#FFBB1B] text-lg font-bold mt-1'>✓</span>
+                  <span className='text-[#F00084] text-lg font-bold mt-1'>✓</span>
                   <span className='text-gray-700'><strong>Local focus:</strong> supporting businesses in Miami, Orlando, Tampa, Jacksonville, and surrounding regions.</span>
                 </li>
                 <li className='flex items-start space-x-3'>
-                  <span className='text-[#FFBB1B] text-lg font-bold mt-1'>✓</span>
+                  <span className='text-[#F00084] text-lg font-bold mt-1'>✓</span>
                   <span className='text-gray-700'>An <strong>AI-first approach</strong> to digital and cloud transformation.</span>
                 </li>
                 <li className='flex items-start space-x-3'>
-                  <span className='text-[#FFBB1B] text-lg font-bold mt-1'>✓</span>
+                  <span className='text-[#F00084] text-lg font-bold mt-1'>✓</span>
                   <span className='text-gray-700'>Skilled in <strong>AWS, Azure, Google Cloud, IoT, automation, and modern frameworks.</strong></span>
                 </li>
                 <li className='flex items-start space-x-3'>
-                  <span className='text-[#FFBB1B] text-lg font-bold mt-1'>✓</span>
+                  <span className='text-[#F00084] text-lg font-bold mt-1'>✓</span>
                   <span className='text-gray-700'>Proven expertise in <strong>workflow automation and AI-powered integration.</strong></span>
                 </li>
                 <li className='flex items-start space-x-3'>
-                  <span className='text-[#FFBB1B] text-lg font-bold mt-1'>✓</span>
+                  <span className='text-[#F00084] text-lg font-bold mt-1'>✓</span>
                   <span className='text-gray-700'><strong>Flexible engagement</strong>—whether you need a single project, migration, or full-scale digital transformation.</span>
                 </li>
               </ul>

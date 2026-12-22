@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import ProgressiveWebApplicationDevelopmentClient from "./ProgressiveWebApplicationDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Progressive Web App services Florida",
-  "Build fast, secure, and engaging PWAs with Cornerstone Digital Technologies, a leading Progressive Web Application Development Company in Florida delivering seamless cross-platform experiences.",
+  "Progressive Web Apps Florida",
+  "Progressive web app development in Florida for fast, installable, cross-platform experiences.",
   "/progressive-web-application-development-company-in-florida",
   "/WebDevlopment/2020-08-05-3.jpg",
   [

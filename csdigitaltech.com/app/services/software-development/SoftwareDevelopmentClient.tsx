@@ -84,7 +84,7 @@ const serviceCards = [
     <>
       <main className='bg-gray-50'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
-          <div className='absolute inset-0 bg-[#FF1212] opacity-50'></div>
+          <div className='absolute inset-0 bg-[#F00084] opacity-50'></div>
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
             Software Development Services in Florida
@@ -199,7 +199,7 @@ const serviceCards = [
               <h2 className='text-2xl sm:text-3xl font-bold text-gray-900 mb-4'>
                 The AI-First Delivery Framework
               </h2>
-              <p className='text-base sm:text-lg font-semibold text-[#FF1212] mb-4 uppercase tracking-wide'>
+              <p className='text-base sm:text-lg font-semibold text-[#F00084] mb-4 uppercase tracking-wide'>
                 Our Digital Engineering Journey
               </p>
               <p className='text-gray-700 text-base sm:text-lg leading-8 tracking-wide font-normal max-w-4xl mx-auto'>
@@ -211,7 +211,7 @@ const serviceCards = [
               {/* Step 1 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     1
                   </span>
                   <div>
@@ -228,7 +228,7 @@ const serviceCards = [
               {/* Step 2 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     2
                   </span>
                   <div>
@@ -245,7 +245,7 @@ const serviceCards = [
               {/* Step 3 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     3
                   </span>
                   <div>
@@ -262,7 +262,7 @@ const serviceCards = [
               {/* Step 4 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     4
                   </span>
                   <div>
@@ -279,7 +279,7 @@ const serviceCards = [
               {/* Step 5 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     5
                   </span>
                   <div>
@@ -296,7 +296,7 @@ const serviceCards = [
               {/* Step 6 */}
               <div className=' py-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     6
                   </span>
                   <div>
@@ -313,7 +313,7 @@ const serviceCards = [
               {/* Step 7 */}
               <div className=' py-2 md:col-span-2'>
                 <div className='flex items-start gap-4'>
-                  <span className='flex-shrink-0 w-10 h-10 bg-[#FF1212] text-white rounded-full flex items-center justify-center font-bold text-lg'>
+                  <span className='flex-shrink-0 w-10 h-10 bg-[#F00084] text-white rounded-full flex items-center justify-center font-bold text-lg'>
                     7
                   </span>
                   <div>

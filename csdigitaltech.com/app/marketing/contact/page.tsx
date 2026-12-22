@@ -52,6 +52,12 @@ export default function ContactPage() {
         <p className="text-center text-gray-600 text-lg">
           Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
         </p>
+        <p className="text-center text-gray-600 mt-4 max-w-2xl mx-auto">
+          Use this form to ask about social media management, content creation, SEO, or paid ads.
+          Tell us your business name, the channels you use today, and what you want to improve.
+          Our team reviews every message, follows up with package options, and can walk you through
+          pricing, posting cadence, and reporting before you choose a plan.
+        </p>
       </div>
 
       {/* Content Section */}
@@ -97,11 +103,11 @@ export default function ContactPage() {
                     onChange={handleChange}
                     placeholder="Tell us more about your inquiry..."
                     rows={5}
-                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
+                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-magenta"
                     required
                   />
                 </div>
-                <Button type="submit" className="bg-red-600 hover:bg-red-700 text-white w-full flex items-center justify-center gap-2">
+                <Button type="submit" className="bg-brand-magenta hover:bg-brand-magenta-dark text-white w-full flex items-center justify-center gap-2">
                   <Send className="w-4 h-4" />
                   Send Message
                 </Button>
@@ -114,7 +120,7 @@ export default function ContactPage() {
             <h2 className="text-2xl font-bold mb-6">Other ways to reach us</h2>
             <div className="space-y-6">
               <div className="flex gap-4">
-                <Mail className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
+                <Mail className="w-6 h-6 text-brand-magenta flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-semibold mb-1">Email</h3>
                   <p className="text-gray-600">contact@conquerorstech.us</p>
@@ -122,7 +128,7 @@ export default function ContactPage() {
                 </div>
               </div>
               <div className="flex gap-4">
-                <Phone className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
+                <Phone className="w-6 h-6 text-brand-magenta flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-semibold mb-1">Phone</h3>
                   <p className="text-gray-600">+1 813-797-6069</p>
@@ -130,7 +136,7 @@ export default function ContactPage() {
                 </div>
               </div>
               <div className="flex gap-4">
-                <MapPin className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
+                <MapPin className="w-6 h-6 text-brand-magenta flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-semibold mb-1">Office</h3>
                   <p className="text-gray-600">19046 Bruce B. Downs Blvd. #1376, Tampa, Florida 33647,</p>
@@ -151,7 +157,7 @@ export default function ContactPage() {
         </div>
 
         <div className="flex justify-center mt-12">
-          <Button asChild className="bg-red-600 hover:bg-red-700 text-white w-full sm:w-auto">
+          <Button asChild className="bg-brand-magenta hover:bg-brand-magenta-dark text-white w-full sm:w-auto">
             <Link href="/marketing#footer">← Back</Link>
           </Button>
         </div>

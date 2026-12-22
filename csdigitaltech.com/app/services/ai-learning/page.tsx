@@ -3,8 +3,8 @@ import AILearningClient from './AILearningClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'Top AI Learning Solutions in Florida',
-  'Transform education with AI-Powered Learning Solutions in Florida by Cornerstone Digital Technologies, offering personalized, smart, and scalable learning experiences for institutions.',
+  'AI Learning Solutions Florida',
+  'AI learning tools for Florida schools and teams, with personalized lessons and scalable course delivery.',
   '/services/ai-learning',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [

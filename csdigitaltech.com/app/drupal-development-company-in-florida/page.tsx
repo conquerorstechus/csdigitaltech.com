@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import DrupalDevelopmentClient from "./DrupalDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Drupal Development Company in Florida",
-  "Looking for Drupal web development in Florida? Cornerstone Digital Technologies delivers custom, secure, and scalable Drupal sites tailored to your goals.",
+  "Drupal Development Florida",
+  "Drupal development in Florida for secure, scalable websites tailored to your content and users.",
   "/drupal-development-company-in-florida",
   "/WebDevlopment/2020-08-05-3.jpg",
   [

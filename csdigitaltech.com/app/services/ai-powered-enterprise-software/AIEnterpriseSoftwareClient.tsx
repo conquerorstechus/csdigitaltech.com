@@ -172,7 +172,7 @@ export default function AIEnterpriseSoftwareClient() {
       <main className='bg-gray-50'>
         {/* Hero Section */}
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
-          <div className='absolute inset-0 bg-[#FF1212] opacity-50'></div>
+          <div className='absolute inset-0 bg-[#F00084] opacity-50'></div>
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider px-4'>
               AI-Powered Enterprise & Custom Software
@@ -271,7 +271,7 @@ export default function AIEnterpriseSoftwareClient() {
                 <h3 className='text-xl font-bold text-gray-900 mb-3'>Cloud & DevOps</h3>
                 <p className='text-gray-700'>AWS, Azure, GCP, Docker, Kubernetes, Jenkins</p>
               </div>
-              <div className='bg-gradient-to-br from-red-50 to-white p-6 rounded-lg shadow-md'>
+              <div className='bg-gradient-to-br from-brand-magenta-light to-white p-6 rounded-lg shadow-md'>
                 <h3 className='text-xl font-bold text-gray-900 mb-3'>Automation Tools</h3>
                 <p className='text-gray-700'>UiPath, Automation Anywhere, custom RPA integrations</p>
               </div>

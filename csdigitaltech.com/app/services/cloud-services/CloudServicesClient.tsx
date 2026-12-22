@@ -34,7 +34,7 @@ export default function CloudServicesClient() {
   return (
     <main className='bg-gray-50'>
       <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
-        <div className='absolute inset-0 bg-[#FFBB1B] opacity-70'></div>
+        <div className='absolute inset-0 bg-[#F00084] opacity-70'></div>
         <div className='relative z-10'>
           <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
             Cloud Services
@@ -73,7 +73,7 @@ export default function CloudServicesClient() {
 
       <section className='py-10 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto'>
         <h2 className='text-2xl sm:text-3xl font-bold text-center mb-10 sm:mb-12'>
-          Cloud Support & Services
+          Cloud Services We Deliver
         </h2>
 
         <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8'>

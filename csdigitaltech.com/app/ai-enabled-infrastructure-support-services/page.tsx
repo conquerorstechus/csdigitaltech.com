@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import AIEnabledInfrastructureSupportServicesClient from "./AIEnabledInfrastructureSupportServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "AI Infra & Support Services Florida",
-  "Enhance efficiency with AI-enabled infrastructure and support services from Cornerstone Digital Technologies, a trusted Florida company delivering smart, automated IT operations.",
+  "AI Infrastructure Florida",
+  "AI infrastructure and support services in Florida for automated monitoring and IT operations.",
   "/ai-enabled-infrastructure-support-services",
   "/WebDevlopment/1-min.webp",
   [

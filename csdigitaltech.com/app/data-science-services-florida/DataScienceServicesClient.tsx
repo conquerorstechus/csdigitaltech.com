@@ -189,7 +189,7 @@ export default function DataScienceServicesClient() {
 
                  <div className='mt-16 '>
               <h2 className='text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 '>
-               Managed Services & Support Offerings
+               Development Tools We Use
               </h2>
                <div className='flex justify-center'>
                 <img

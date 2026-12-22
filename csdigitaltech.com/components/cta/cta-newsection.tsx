@@ -6,7 +6,7 @@ import { FaChevronRight } from 'react-icons/fa'
 
 export default function CTANewSection() {
   return (
-    <section className='relative py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#FFBB1B] via-[#FFC947] to-[#FFBB1B] overflow-hidden'>
+    <section className='relative py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#F00084] via-[#C4006C] to-[#F00084] overflow-hidden'>
       {/* Decorative Background Elements */}
       <div className='absolute inset-0 opacity-10'>
         <div className='absolute top-0 left-0 w-64 h-64 bg-white rounded-full -translate-x-1/2 -translate-y-1/2'></div>

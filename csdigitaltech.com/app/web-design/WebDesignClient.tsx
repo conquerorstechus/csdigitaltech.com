@@ -25,7 +25,7 @@ export default function WebDesignClient() {
       <main className='bg-gray-50'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
           {/* Red overlay */}
-          <div className='absolute inset-0 bg-indigo-700 opacity-50'></div>
+          <div className='absolute inset-0 bg-brand-navy opacity-50'></div>
           {/* Content */}
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>

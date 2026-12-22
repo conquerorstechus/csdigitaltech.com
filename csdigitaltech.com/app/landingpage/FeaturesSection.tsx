@@ -100,10 +100,10 @@ const FeaturesSection = () => {
             return (
               <div
                 key={index}
-                className="relative p-8 rounded-lg bg-[#262051] text-white transition-all duration-300 group border border-transparent min-h-[312px] h-full flex flex-col transform-gpu overflow-hidden"
+                className="relative p-8 rounded-lg bg-[#001028] text-white transition-all duration-300 group border border-transparent min-h-[312px] h-full flex flex-col transform-gpu overflow-hidden"
               >
                 {/* Inner wrapper for color transition */}
-                <div className="absolute inset-0 bg-[#262051] group-hover:bg-white transition-colors duration-300 z-0" />
+                <div className="absolute inset-0 bg-[#001028] group-hover:bg-white transition-colors duration-300 z-0" />
 
                 {/* Content (keep above background) */}
                 <div className="relative z-10 flex-grow flex flex-col">
@@ -121,7 +121,7 @@ const FeaturesSection = () => {
                   <ul className="text-sm leading-relaxed mb-6 opacity-90 group-hover:text-gray-700 transition-colors duration-300 space-y-1">
                     {service.items.map((item) => (
                       <li key={item} className="flex items-start gap-2">
-                        <span className="mt-2 h-1.5 w-1.5 rounded-full bg-green-400 flex-shrink-0" />
+                        <span className="mt-2 h-1.5 w-1.5 rounded-full bg-brand-magenta flex-shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -132,7 +132,7 @@ const FeaturesSection = () => {
                       <a href={service.link}>
                         <Button
                           variant="outline"
-                          className="bg-transparent border-white group-hover:border-green-600 text-white group-hover:text-green-600 hover:bg-white hover:text-green-600 hover:border-green-600 transition-all duration-300 flex items-center gap-2"
+                          className="bg-transparent border-white group-hover:border-brand-magenta text-white group-hover:text-brand-magenta hover:bg-white hover:text-brand-magenta hover:border-brand-magenta transition-all duration-300 flex items-center gap-2"
                         >
                           Learn more about {service.title}
                           <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -142,7 +142,7 @@ const FeaturesSection = () => {
                       <Link href={service.link}>
                         <Button
                           variant="outline"
-                          className="bg-transparent border-white group-hover:border-green-600 text-white group-hover:text-green-600 hover:bg-white hover:text-green-600 hover:border-green-600 transition-all duration-300 flex items-center gap-2"
+                          className="bg-transparent border-white group-hover:border-brand-magenta text-white group-hover:text-brand-magenta hover:bg-white hover:text-brand-magenta hover:border-brand-magenta transition-all duration-300 flex items-center gap-2"
                         >
                           Learn more about {service.title}
                           <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -154,7 +154,7 @@ const FeaturesSection = () => {
 
                 {/* Icon at Bottom Right */}
                 <div className="absolute bottom-4 right-4 z-10">
-                  <div className="rounded-full p-3 bg-[#262051] group-hover:bg-green-500 transition-colors duration-300">
+                  <div className="rounded-full p-3 bg-[#001028] group-hover:bg-brand-magenta transition-colors duration-300">
                     <IconComponent className="h-8 w-8 text-white group-hover:text-white" />
                   </div>
                 </div>

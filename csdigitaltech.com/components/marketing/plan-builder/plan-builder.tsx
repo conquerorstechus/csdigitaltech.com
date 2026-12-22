@@ -134,7 +134,7 @@ export function PlanBuilder() {
     <section id="build-your-plan" className="scroll-mt-24 bg-[#F9FAFB] px-4 py-16 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-wide text-[#DC2626]">Build your plan</p>
+          <p className="text-sm font-semibold uppercase tracking-wide text-[#F00084]">Build your plan</p>
           <h2 className="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">Choose only what you need</h2>
           <p className="mt-3 text-lg text-[#6B7280]">
             Each service starts around $99 a month. Turn a line on, set the amount, and CRM is included with every plan.
@@ -152,14 +152,14 @@ export function PlanBuilder() {
                   key={line.id}
                   className={[
                     'rounded-2xl border bg-white p-5 shadow-sm',
-                    selected ? 'border-[#DC2626]' : 'border-gray-200',
+                    selected ? 'border-[#F00084]' : 'border-gray-200',
                   ].join(' ')}
                 >
                   <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                     <label className="flex min-w-0 flex-1 cursor-pointer gap-3">
                       <input
                         type="checkbox"
-                        className="mt-1 h-4 w-4 accent-[#DC2626]"
+                        className="mt-1 h-4 w-4 accent-brand-magenta"
                         checked={selected}
                         onChange={(event) => setQuantity(line.id, event.target.checked ? line.min : null)}
                       />
@@ -196,7 +196,7 @@ export function PlanBuilder() {
             <article
               className={[
                 'rounded-2xl border bg-white p-5 shadow-sm',
-                selectedSeo ? 'border-[#DC2626]' : 'border-gray-200',
+                selectedSeo ? 'border-[#F00084]' : 'border-gray-200',
               ].join(' ')}
             >
               <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
@@ -209,7 +209,7 @@ export function PlanBuilder() {
                 {selectedSeo ? (
                   <button
                     type="button"
-                    className="text-sm font-medium text-[#DC2626] hover:underline"
+                    className="text-sm font-medium text-[#F00084] hover:underline"
                     onClick={() => setSeoLevelId(null)}
                   >
                     Remove SEO
@@ -228,8 +228,8 @@ export function PlanBuilder() {
                       className={[
                         'flex h-full flex-col rounded-xl border p-4 text-left transition-colors',
                         selected
-                          ? 'border-[#DC2626] bg-[#DC2626]/5'
-                          : 'border-gray-200 bg-white hover:border-[#DC2626]/40',
+                          ? 'border-[#F00084] bg-[#F00084]/5'
+                          : 'border-gray-200 bg-white hover:border-[#F00084]/40',
                       ].join(' ')}
                     >
                       <span className="flex items-center justify-between gap-2">
@@ -237,7 +237,7 @@ export function PlanBuilder() {
                           {level.name}
                           <span className="ml-2 text-sm font-medium text-[#6B7280]">{level.summary}</span>
                         </span>
-                        {selected ? <Check className="h-4 w-4 text-[#DC2626]" /> : null}
+                        {selected ? <Check className="h-4 w-4 text-[#F00084]" /> : null}
                       </span>
                       <span className="mt-1 text-lg font-bold text-gray-900">
                         {formatMoney(level.price)}
@@ -246,7 +246,7 @@ export function PlanBuilder() {
                       <ul className="mt-3 space-y-2">
                         {level.activities.map((activity) => (
                           <li key={activity} className="flex gap-2 text-sm text-[#374151]">
-                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#DC2626]" />
+                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#F00084]" />
                             <span>{activity}</span>
                           </li>
                         ))}
@@ -257,13 +257,13 @@ export function PlanBuilder() {
               </div>
             </article>
 
-            <article className="rounded-2xl border border-[#262152]/20 bg-[#262152] p-5 text-white">
+            <article className="rounded-2xl border border-[#001028]/20 bg-[#001028] p-5 text-white">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <h3 className="font-semibold">{PLAN_CRM.name}</h3>
                   <p className="mt-1 text-sm text-white/80">{PLAN_CRM.description}</p>
                 </div>
-                <p className="shrink-0 text-sm font-semibold text-[#FFBB1B]">Included</p>
+                <p className="shrink-0 text-sm font-semibold text-[#F00084]">Included</p>
               </div>
             </article>
           </div>
@@ -329,7 +329,7 @@ export function PlanBuilder() {
               <Button
                 type="button"
                 size="lg"
-                className="mt-2 h-12 w-full bg-[#DC2626] text-base font-semibold text-white hover:bg-[#B91C1C]"
+                className="mt-2 h-12 w-full bg-[#F00084] text-base font-semibold text-white hover:bg-[#C4006C]"
                 disabled={paidLines.length === 0}
                 onClick={continueToCheckout}
               >

@@ -3,8 +3,8 @@ import StructuredData from '@/components/ui/StructuredData'
 import BrandingAgencyClient from './BrandingAgencyClient'
 
 export const metadata = getComprehensiveMetadata(
-  'Branding Marketing Agency in Florida',
-  'Discover expert branding agency services at Cornerstone Digital Technologies—offering brand strategy, identity design, and digital branding solutions to elevate your business presence and impact.',
+  'Branding Agency Florida',
+  'Brand strategy, identity design, and digital branding for Florida businesses that want a clearer market presence.',
   '/services/branding-agency',
   '/WebDevlopment/smartphone-with-open-pages-landing-page_52683-22969.jpg',
   [

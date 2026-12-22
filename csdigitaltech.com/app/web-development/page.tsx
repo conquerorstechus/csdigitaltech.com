@@ -3,8 +3,8 @@ import StructuredData from '@/components/ui/StructuredData'
 import WebDevelopmentClient from './WebDevelopmentClient'
 
 export const metadata = getComprehensiveMetadata(
-  'Custom Software Development Florida',
-  'Custom web app development in Florida for small and mid-size businesses. Reliable solutions that help you grow and engage customers.',
+  'Web App Development Florida',
+  'Custom web app development in Florida for small and mid-size businesses that need reliable software.',
   '/web-development',
   '/WebDevlopment/2020-08-05-3.jpg',
   [

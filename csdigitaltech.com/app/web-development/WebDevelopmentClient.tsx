@@ -25,7 +25,7 @@ export default function WebDevelopmentClient() {
       <main className='bg-gray-50'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
           {/* Red overlay */}
-          <div className='absolute inset-0 bg-[#FF1212] opacity-50'></div>
+          <div className='absolute inset-0 bg-[#F00084] opacity-50'></div>
           {/* Content */}
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
@@ -83,7 +83,7 @@ export default function WebDevelopmentClient() {
             >
               <div className='  rounde flex justify-center'>
 
-                <div className='bg-[#262152] text-white text-center px-6 py-4 rounded w-full max-w-md'>
+                <div className='bg-[#001028] text-white text-center px-6 py-4 rounded w-full max-w-md'>
                   <h3 className='text-lg sm:text-xl font-semibold mb-3'>
                     Progressive Web Application Development
                   </h3>
@@ -154,9 +154,9 @@ export default function WebDevelopmentClient() {
             <div className='flex flex-wrap justify-center gap-4 pt-8'>
               {techButtons.map(({ label, href }, idx) => (
                 <Link key={idx} href={href} passHref>
-                  <div className='group px-6 py-3 bg-[#262152] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#262152]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
+                  <div className='group px-6 py-3 bg-[#001028] text-white text-sm sm:text-base font-medium rounded-full flex items-center gap-3 hover:bg-[#001028]/80 hover:shadow-lg transition duration-300 cursor-pointer'>
                     <span className='relative z-10'>{label}</span>
-                    <span className='bg-white text-[#262152] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
+                    <span className='bg-white text-[#001028] w-7 h-7 rounded-full flex items-center justify-center transform group-hover:translate-x-1 transition duration-300'>
 
                       <FaChevronRight />
                     </span>
@@ -171,7 +171,7 @@ export default function WebDevelopmentClient() {
               </h3>
               <div className='grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-8 md:gap-y-10 mt-8'>
                 <div className='flex items-start gap-4 group'>
-                  <div className='flex-shrink-0 w-3 h-3 bg-[#FF1212] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
+                  <div className='flex-shrink-0 w-3 h-3 bg-[#F00084] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
                   <div>
                     <h4 className='text-lg md:text-xl font-bold text-gray-900 mb-2'>Local Focus</h4>
                     <p className='text-gray-700 text-sm md:text-base leading-relaxed'>
@@ -180,7 +180,7 @@ export default function WebDevelopmentClient() {
                   </div>
                 </div>
                 <div className='flex items-start gap-4 group'>
-                  <div className='flex-shrink-0 w-3 h-3 bg-[#FF1212] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
+                  <div className='flex-shrink-0 w-3 h-3 bg-[#F00084] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
                   <div>
                     <h4 className='text-lg md:text-xl font-bold text-gray-900 mb-2'>AI-Centric Approach</h4>
                     <p className='text-gray-700 text-sm md:text-base leading-relaxed'>
@@ -189,7 +189,7 @@ export default function WebDevelopmentClient() {
                   </div>
                 </div>
                 <div className='flex items-start gap-4 group'>
-                  <div className='flex-shrink-0 w-3 h-3 bg-[#FF1212] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
+                  <div className='flex-shrink-0 w-3 h-3 bg-[#F00084] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
                   <div>
                     <h4 className='text-lg md:text-xl font-bold text-gray-900 mb-2'>Proven Expertise</h4>
                     <p className='text-gray-700 text-sm md:text-base leading-relaxed'>
@@ -198,7 +198,7 @@ export default function WebDevelopmentClient() {
                   </div>
                 </div>
                 <div className='flex items-start gap-4 group'>
-                  <div className='flex-shrink-0 w-3 h-3 bg-[#FF1212] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
+                  <div className='flex-shrink-0 w-3 h-3 bg-[#F00084] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
                   <div>
                     <h4 className='text-lg md:text-xl font-bold text-gray-900 mb-2'>Future-Ready</h4>
                     <p className='text-gray-700 text-sm md:text-base leading-relaxed'>
@@ -207,7 +207,7 @@ export default function WebDevelopmentClient() {
                   </div>
                 </div>
                 <div className='flex items-start gap-4 md:col-span-2 group'>
-                  <div className='flex-shrink-0 w-3 h-3 bg-[#FF1212] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
+                  <div className='flex-shrink-0 w-3 h-3 bg-[#F00084] rounded-full mt-2 group-hover:scale-125 transition-transform duration-300'></div>
                   <div>
                     <h4 className='text-lg md:text-xl font-bold text-gray-900 mb-2'>End-to-End Delivery</h4>
                     <p className='text-gray-700 text-sm md:text-base leading-relaxed'>
@@ -219,7 +219,7 @@ export default function WebDevelopmentClient() {
             </div>
 
             {/* Let's Build Smarter Together */}
-            <div className='mt-12 bg-gradient-to-r from-[#262152] to-[#3d3370] rounded-2xl p-6 md:p-12 text-white text-center sm:text-left relative overflow-hidden'>
+            <div className='mt-12 bg-gradient-to-r from-[#001028] to-[#0A2A5C] rounded-2xl p-6 md:p-12 text-white text-center sm:text-left relative overflow-hidden'>
               {/* Decorative background element */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-16 -mt-16 blur-2xl"></div>
 
@@ -234,14 +234,14 @@ export default function WebDevelopmentClient() {
                 <div className='flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center items-center'>
                   <Link
                     href='/contact-us'
-                    className='w-full sm:w-auto flex items-center justify-center gap-3 bg-[#FF1212] hover:bg-[#cc0e0e] text-white font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl'
+                    className='w-full sm:w-auto flex items-center justify-center gap-3 bg-[#F00084] hover:bg-[#C4006C] text-white font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl'
                   >
                     <FaPhoneAlt className="text-sm" />
                     <span>Talk to Our Florida Web Experts</span>
                   </Link>
                   <Link
                     href='/contact-us'
-                    className='w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-[#262152] hover:bg-gray-100 font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl'
+                    className='w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-[#001028] hover:bg-gray-100 font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl'
                   >
                     <span>Free Consultation</span>
                     <FaArrowRight className="text-sm" />

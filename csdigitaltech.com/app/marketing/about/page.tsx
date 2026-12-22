@@ -6,9 +6,9 @@ import { AboutCta } from '@/components/marketing/about/about-cta'
 import { marketingMeta } from '@/lib/marketing-metadata'
 
 export const metadata = marketingMeta('/marketing/about', {
-  title: 'About Cornerstone Digital Technologies | Affordable Social Media Management',
+  title: 'About Our Social Media Team | Cornerstone Digital',
   description:
-    'Learn about Cornerstone Digital Technologies, our mission, team, and values. We make professional social media management affordable for all businesses.',
+    'Learn about our mission, team, and values, and how we make social media management affordable for growing businesses.',
 })
 
 export default function AboutPage() {

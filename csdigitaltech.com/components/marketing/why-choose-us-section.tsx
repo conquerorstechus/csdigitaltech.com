@@ -25,7 +25,7 @@ export function WhyChooseUsSection() {
               <AlertCircle className="w-8 h-8 text-red-600" />
             </div>
 
-            <h3 className="text-sm font-bold tracking-widest text-[#DC2626] mb-3 uppercase">
+            <h3 className="text-sm font-bold tracking-widest text-[#F00084] mb-3 uppercase">
               THE PROBLEM
             </h3>
             <h4 className="text-2xl font-bold text-gray-900 mb-8 leading-tight">
@@ -36,19 +36,19 @@ export function WhyChooseUsSection() {
               <p className="font-semibold text-gray-900 text-sm">Most businesses struggle with:</p>
               <ul className="space-y-3">
                 <li className="flex items-start gap-3">
-                  <span className="text-[#DC2626] font-bold text-lg mt-0.5">•</span>
+                  <span className="text-[#F00084] font-bold text-lg mt-0.5">•</span>
                   <span className="text-[#6B7280]">Posting consistently</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#DC2626] font-bold text-lg mt-0.5">•</span>
+                  <span className="text-[#F00084] font-bold text-lg mt-0.5">•</span>
                   <span className="text-[#6B7280]">Creating engaging designs</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#DC2626] font-bold text-lg mt-0.5">•</span>
+                  <span className="text-[#F00084] font-bold text-lg mt-0.5">•</span>
                   <span className="text-[#6B7280]">Writing captions that convert</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#DC2626] font-bold text-lg mt-0.5">•</span>
+                  <span className="text-[#F00084] font-bold text-lg mt-0.5">•</span>
                   <span className="text-[#6B7280]">Keeping up with trends and algorithms</span>
                 </li>
               </ul>
@@ -69,7 +69,7 @@ export function WhyChooseUsSection() {
               <Lightbulb className="w-8 h-8 text-emerald-600" />
             </div>
 
-            <h3 className="text-sm font-bold tracking-widest text-[#DC2626] mb-3 uppercase">
+            <h3 className="text-sm font-bold tracking-widest text-[#F00084] mb-3 uppercase">
               THE SOLUTION
             </h3>
             <h4 className="text-2xl font-bold text-gray-900 mb-6 leading-tight">
@@ -108,10 +108,10 @@ export function WhyChooseUsSection() {
           <div className="group bg-white rounded-3xl shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 p-10 border border-slate-100">
             {/* Icon */}
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-gray-50 to-indigo-50 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
-              <Workflow className="w-8 h-8 text-red-600" />
+              <Workflow className="w-8 h-8 text-brand-magenta" />
             </div>
 
-            <h3 className="text-sm font-bold tracking-widest text-[#DC2626] mb-3 uppercase">
+            <h3 className="text-sm font-bold tracking-widest text-[#F00084] mb-3 uppercase">
               HOW IT WORKS
             </h3>
             <h4 className="text-2xl font-bold text-gray-900 mb-10 leading-tight">
@@ -122,7 +122,7 @@ export function WhyChooseUsSection() {
               {/* Step 1 */}
               <div className="relative">
                 <div className="flex items-start gap-5">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-red-500 to-indigo-600 flex items-center justify-center text-white font-bold text-lg">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-brand-magenta to-brand-blue flex items-center justify-center text-white font-bold text-lg">
                     1
                   </div>
                   <div className="flex-1 pt-1">
@@ -139,7 +139,7 @@ export function WhyChooseUsSection() {
               {/* Step 2 */}
               <div className="relative">
                 <div className="flex items-start gap-5">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-red-500 to-indigo-600 flex items-center justify-center text-white font-bold text-lg">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-brand-magenta to-brand-blue flex items-center justify-center text-white font-bold text-lg">
                     2
                   </div>
                   <div className="flex-1 pt-1">
@@ -156,7 +156,7 @@ export function WhyChooseUsSection() {
               {/* Step 3 */}
               <div className="relative">
                 <div className="flex items-start gap-5">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-red-500 to-indigo-600 flex items-center justify-center text-white font-bold text-lg">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-brand-magenta to-brand-blue flex items-center justify-center text-white font-bold text-lg">
                     3
                   </div>
                   <div className="flex-1 pt-1">

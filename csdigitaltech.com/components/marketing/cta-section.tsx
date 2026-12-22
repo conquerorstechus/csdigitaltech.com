@@ -5,15 +5,15 @@ import Link from "next/link"
 
 export function CTASection() {
   return (
-    <section className="py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#262152] via-[#3B3489] to-[#262152] relative overflow-hidden">
+    <section className="py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#001028] via-[#0064F0] to-[#001028] relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-[#DC2626] rounded-full opacity-10 blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#DC2626] rounded-full opacity-10 blur-3xl translate-x-1/2 translate-y-1/2"></div>
+      <div className="absolute top-0 left-0 w-96 h-96 bg-[#F00084] rounded-full opacity-10 blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+      <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#F00084] rounded-full opacity-10 blur-3xl translate-x-1/2 translate-y-1/2"></div>
 
       <div className="max-w-5xl mx-auto text-center relative z-10">
         {/* Badge */}
         <div className="inline-flex items-center gap-2 mb-8 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full">
-          <Sparkles className="w-4 h-4 text-[#FFBB1B]" />
+          <Sparkles className="w-4 h-4 text-[#F00084]" />
           <span className="text-sm font-semibold text-white">Limited Time Offer</span>
         </div>
 
@@ -29,7 +29,7 @@ export function CTASection() {
           </p>
           <div className="inline-block px-6 py-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full">
             <p className="text-lg sm:text-xl font-bold text-white">
-              Start Today For Just <span className="text-[#FFBB1B] text-3xl">$99</span><span className="text-gray-200">/month</span>
+              Start Today For Just <span className="text-[#F00084] text-3xl">$99</span><span className="text-gray-200">/month</span>
             </p>
           </div>
         </div>

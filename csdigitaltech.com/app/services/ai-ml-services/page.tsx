@@ -3,8 +3,8 @@ import AIMLServicesClient from './AIMLServicesClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'AI & ML Services in Florida ',
-  'Drive business growth in Florida with Cornerstone Digital Technologies’ AI & ML expertise, providing smart automation, cost reduction, and improved customer interactions. Explore tailored solutions today.',
+  'AI and ML Services Florida',
+  'AI and machine learning services in Florida that automate work, cut costs, and improve customer support.',
   '/services/ai-ml-services',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [

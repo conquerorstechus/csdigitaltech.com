@@ -157,16 +157,16 @@ const portfolioItems = [
 
 // Meta title mapping for portfolio items
 const metaTitles: Record<string, string> = {
-  'coworks-crm': 'Coworks CRM & Booking Development FL ',
-  'ecommerce': 'Best E-commerce App Development Florida ',
-  'learning-management': 'LMS App Development in Florida ',
+  'coworks-crm': 'Coworks CRM Booking Project',
+  'ecommerce': 'Ecommerce App Project Florida',
+  'learning-management': 'LMS App Development Florida',
 }
 
 // Meta description mapping for portfolio items
 const metaDescriptions: Record<string, string> = {
-  'coworks-crm': 'Coworks CRM and booking system development in Florida. Streamline office space booking with flexible workspace options including private offices, dedicated desks, meeting rooms, and virtual offices.',
-  'ecommerce': 'Leading e-commerce app development services in Florida. Custom B2B & B2C e-commerce solutions with SEO-friendly platforms, customized shopping carts, payment gateways, and order management systems.',
-  'learning-management': 'An LMS dashboard is an e-learning system with admin, tracking, reporting, and delivery tools—used by 58% of global institutes to manage branches and deliver online training.',
+  'coworks-crm': 'Coworks CRM and booking software for offices, desks, meeting rooms, and virtual workspace reservations.',
+  'ecommerce': 'Ecommerce app development for B2B and B2C stores, including carts, payments, SEO pages, and order management.',
+  'learning-management': 'LMS dashboard software for course delivery, admin tracking, reporting, and online training across branches.',
 }
 
 // Meta keywords mapping for portfolio items
@@ -402,7 +402,7 @@ export default async function PortfolioDetailPage({
                   key={index}
                   className='text-center flex lg:flex-row flex-col gap-8 items-center'
                 >
-                  <div className='w-10 h-10 md:w-12 md:h-12 bg-red-500 rounded-full flex items-center justify-center  '>
+                  <div className='w-10 h-10 md:w-12 md:h-12 bg-brand-magenta rounded-full flex items-center justify-center  '>
                     <i
                       className={`fa ${index === 0
                         ? 'fa-globe'

@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import IonicApplicationDevelopmentClient from "./IonicApplicationDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Ionic Application Development Company in Florida",
-  "Cornerstone Digital Technologies is a leading Ionic application development company in Florida offering custom Ionic development, cross-platform mobile apps, and expert Ionic developers. Get high-quality Ionic apps built with web technologies.",
+  "Ionic App Development Florida",
+  "Ionic app development in Florida for cross-platform mobile apps built with web technologies.",
   "/ionic-application-development-company-in-florida",
   "/WebDevlopment/ionicrightimage.png",
   [

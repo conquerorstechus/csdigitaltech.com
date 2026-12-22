@@ -66,7 +66,7 @@ export function AboutValues() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {values.map((value, index) => (
             <div key={index} className="bg-white rounded-xl p-8 border border-gray-200 hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-gray-50 flex items-center justify-center mb-4 text-[#DC2626]">
+              <div className="w-12 h-12 rounded-lg bg-gray-50 flex items-center justify-center mb-4 text-[#F00084]">
                 {getIcon(value.icon)}
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{value.title}</h3>

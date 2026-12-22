@@ -55,7 +55,7 @@ export function ExamplesSection() {
           filteredExamples.map((example) => (
             <div
               key={example.id}
-              className="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:border-[#DC2626] transition-all hover:shadow-xl group cursor-pointer"
+              className="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:border-[#F00084] transition-all hover:shadow-xl group cursor-pointer"
               onClick={() => setSelectedFlyerId(example.id)}
             >
               {/* Card Header with Logo */}
@@ -92,7 +92,7 @@ export function ExamplesSection() {
 
               {/* Card Footer with Engagement Icons */}
               <div className="px-4 py-3 flex items-center gap-4">
-                <button className="text-red-500 hover:text-red-600 transition-colors">
+                <button className="text-brand-magenta hover:text-brand-magenta transition-colors">
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
                   </svg>
@@ -119,7 +119,7 @@ export function ExamplesSection() {
           ))
           ) : (
             <div className="col-span-full py-16 text-center">
-              <p className="text-lg font-semibold bg-gradient-to-r from-pink-500 via-purple-500 to-red-500 bg-clip-text text-transparent">
+              <p className="text-lg font-semibold bg-gradient-to-r from-pink-500 via-purple-500 to-brand-magenta bg-clip-text text-transparent">
   🚀 Coming Soon
 </p>
             </div>

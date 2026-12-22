@@ -3,8 +3,8 @@ import DataAnalyticsBIClient from './DataAnalyticsBIClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'AI Data & BI Solutions in Florida',
-  'Unlock valuable insights with AI Data Analytics & BI experts in Florida. Cornerstone Digital Technologies delivers smart, scalable, data-driven solutions to power your business growth.',
+  'AI Data and BI Florida',
+  'AI data analytics and BI for Florida teams that need clear dashboards and faster business decisions.',
   '/services/data-analytics-bi',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [

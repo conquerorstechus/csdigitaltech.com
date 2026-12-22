@@ -28,7 +28,7 @@ export function TrustSection() {
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
-                      className="w-4 h-4 fill-[#DC2626] text-[#DC2626]"
+                      className="w-4 h-4 fill-[#F00084] text-[#F00084]"
                     />
                   ))}
                 </div>
@@ -43,7 +43,7 @@ export function TrustSection() {
               {[...brands, ...brands].map((brand, index) => (
                 <div
                   key={`${brand}-${index}`}
-                  className="text-xl md:text-2xl font-bold text-[#6B7280]/60 hover:text-[#DC2626] transition-colors whitespace-nowrap py-2"
+                  className="text-xl md:text-2xl font-bold text-[#6B7280]/60 hover:text-[#F00084] transition-colors whitespace-nowrap py-2"
                 >
                   {brand}
                 </div>

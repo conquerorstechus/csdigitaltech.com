@@ -163,7 +163,7 @@ export default function ProgressiveWebApplicationDevelopmentClient() {
                   <a
                     href={service.link}
                     key={index}
-                    className='relative bg-[#211B50] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
+                    className='relative bg-[#001028] text-white rounded-md px-6 py-8 overflow-hidden hover:shadow-lg transition-all group'
                   >
                     <h3 className='text-lg font-bold leading-snug mb-4'>
                       {service.title}

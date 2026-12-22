@@ -89,7 +89,7 @@ function JobCard({
     <article className='bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow'>
       <div className='flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-3'>
         <div>
-          <p className='text-xs font-semibold uppercase tracking-wide text-red-600 mb-1'>{job.team}</p>
+          <p className='text-xs font-semibold uppercase tracking-wide text-brand-magenta mb-1'>{job.team}</p>
           <h3 className='text-xl font-bold text-gray-900'>{job.title}</h3>
         </div>
         <span className='inline-flex self-start rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-700'>
@@ -99,11 +99,11 @@ function JobCard({
       <p className='text-gray-600 mb-4'>{job.summary}</p>
       <div className='flex flex-wrap gap-4 text-sm text-gray-600 mb-4'>
         <span className='inline-flex items-center gap-1.5'>
-          <MapPin className='h-4 w-4 text-red-600' />
+          <MapPin className='h-4 w-4 text-brand-magenta' />
           {job.location}
         </span>
         <span className='inline-flex items-center gap-1.5'>
-          <Clock className='h-4 w-4 text-red-600' />
+          <Clock className='h-4 w-4 text-brand-magenta' />
           Rolling applications
         </span>
       </div>
@@ -115,7 +115,7 @@ function JobCard({
       <button
         type='button'
         onClick={() => onApply(job)}
-        className='inline-flex items-center justify-center rounded-md bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700 transition-colors'
+        className='inline-flex items-center justify-center rounded-md bg-brand-magenta px-4 py-2 text-sm font-semibold text-white hover:bg-brand-magenta-dark transition-colors'
       >
         Apply for this role
       </button>
@@ -129,7 +129,7 @@ export default function CareersClient() {
   return (
     <main className='bg-gray-50'>
       <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
-        <div className='absolute inset-0 bg-[#FF1212] opacity-50' />
+        <div className='absolute inset-0 bg-[#F00084] opacity-50' />
         <div className='relative z-10 px-4'>
           <p className='text-sm uppercase tracking-widest mb-3'>Join the team</p>
           <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>

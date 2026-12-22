@@ -3,8 +3,8 @@ import CustomLLMsClient from './CustomLLMsClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'AI Custom LLMs for Enterprises Florida ',
-  'AI-driven custom LLM integration boosts Florida enterprises efficiency and customer engagement, powered by Cornerstone Digital Technologies expertise in intelligent automation and real-time insights',
+  'Custom LLM Development Florida',
+  'Custom LLM integration for Florida companies that need private AI, automation, and real-time insights.',
   '/services/custom-llms',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [

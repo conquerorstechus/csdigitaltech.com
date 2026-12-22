@@ -86,7 +86,7 @@ export function OrderSummary({ selectedServices, onRemoveService }: OrderSummary
       <div className="border-t border-slate-200 pt-4 mb-4">
         <div className="flex justify-between items-center gap-4">
           <span className="font-semibold text-gray-900">Total</span>
-          <span className="text-2xl font-bold text-[#DC2626] tabular-nums">${computedTotal.toFixed(2)}</span>
+          <span className="text-2xl font-bold text-[#F00084] tabular-nums">${computedTotal.toFixed(2)}</span>
         </div>
         <p className="text-xs text-[#6B7280] mt-1">USD</p>
       </div>
@@ -99,7 +99,7 @@ export function OrderSummary({ selectedServices, onRemoveService }: OrderSummary
           'w-full flex items-center justify-center gap-2 rounded-xl py-3 px-4 text-sm font-semibold transition-all',
           selectedServices.length === 0
             ? 'bg-slate-100 text-slate-400 cursor-not-allowed'
-            : 'bg-[#DC2626] hover:bg-[#B91C1C] text-white shadow-sm hover:shadow-md',
+            : 'bg-[#F00084] hover:bg-[#C4006C] text-white shadow-sm hover:shadow-md',
         ].join(' ')}
       >
         Continue

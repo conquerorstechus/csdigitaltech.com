@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import LaravelDevelopmentClient from "./LaravelDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Laravel Development Company in Florida",
-  "Build powerful web apps with Laravel development services from Cornerstone Digital Technologies in Florida — clean code, high performance, and long-term scalability.",
+  "Laravel Development Florida",
+  "Laravel development in Florida for clean, fast web apps that can scale with your business.",
   "/laravel-development-company-in-florida",
   "/WebDevlopment/Laravel-banner.jpg",
   [

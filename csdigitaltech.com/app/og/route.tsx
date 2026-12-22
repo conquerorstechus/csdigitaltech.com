@@ -48,14 +48,14 @@ export async function GET(request: Request) {
           flexDirection: 'column',
           justifyContent: 'space-between',
           padding: '48px 72px',
-          background: 'linear-gradient(135deg, #262152 0%, #1a1a2e 70%, #12121f 100%)',
+          background: 'linear-gradient(135deg, #001028 0%, #001028 70%, #000814 100%)',
           fontFamily: 'Inter',
           color: '#ffffff',
           position: 'relative',
         }}
       >
         {/* accents */}
-        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 18, background: '#dc2626', display: 'flex' }} />
+        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 18, background: '#F00084', display: 'flex' }} />
         <div
           style={{
             position: 'absolute',
@@ -64,7 +64,7 @@ export async function GET(request: Request) {
             width: 520,
             height: 520,
             borderRadius: 9999,
-            background: 'rgba(220,38,38,0.22)',
+            background: 'rgba(240,0,132,0.22)',
             display: 'flex',
           }}
         />
@@ -76,7 +76,7 @@ export async function GET(request: Request) {
             width: 420,
             height: 420,
             borderRadius: 9999,
-            background: 'rgba(255,187,27,0.10)',
+            background: 'rgba(0,100,240,0.18)',
             display: 'flex',
           }}
         />
@@ -110,7 +110,7 @@ export async function GET(request: Request) {
           >
             {title}
           </div>
-          <div style={{ display: 'flex', width: 110, height: 8, background: '#FFBB1B', borderRadius: 4, margin: '24px 0 20px' }} />
+          <div style={{ display: 'flex', width: 110, height: 8, background: '#0064F0', borderRadius: 4, margin: '24px 0 20px' }} />
           <div style={{ display: 'flex', fontSize: 30, fontWeight: 500, lineHeight: 1.35, color: '#d9d6ef' }}>{desc}</div>
         </div>
 
@@ -134,7 +134,7 @@ export async function GET(request: Request) {
               </div>
             ))}
           </div>
-          <div style={{ display: 'flex', fontSize: 28, fontWeight: 800, color: '#FFBB1B' }}>csdigitaltech.com</div>
+          <div style={{ display: 'flex', fontSize: 28, fontWeight: 800, color: '#F00084' }}>csdigitaltech.com</div>
         </div>
       </div>
     ),

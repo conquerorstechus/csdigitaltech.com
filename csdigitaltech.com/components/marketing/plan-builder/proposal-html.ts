@@ -117,7 +117,7 @@ export function buildProposalHtml(input: ProposalInput): string {
       overflow: hidden;
     }
     header {
-      background: #262152;
+      background: #001028;
       color: #fff;
       padding: 36px 40px 28px;
     }
@@ -126,7 +126,7 @@ export function buildProposalHtml(input: ProposalInput): string {
       letter-spacing: 0.16em;
       text-transform: uppercase;
       font-size: 12px;
-      color: #ffbb1b;
+      color: #F00084;
       font-weight: 700;
     }
     h1 { margin: 8px 0 0; font-size: 32px; line-height: 1.2; }
@@ -134,7 +134,7 @@ export function buildProposalHtml(input: ProposalInput): string {
     .meta-row { display: flex; gap: 28px; margin-top: 22px; font-size: 14px; }
     .meta-row span { display: block; color: rgba(255,255,255,0.65); font-size: 12px; }
     main { padding: 32px 40px 40px; }
-    h2 { margin: 28px 0 12px; font-size: 18px; color: #262152; }
+    h2 { margin: 28px 0 12px; font-size: 18px; color: #001028; }
     p { margin: 0 0 12px; }
     table { width: 100%; border-collapse: collapse; }
     th, td { text-align: left; padding: 12px 0; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
@@ -156,7 +156,7 @@ export function buildProposalHtml(input: ProposalInput): string {
       color: #4b5563;
       font-size: 14px;
     }
-    a { color: #262152; }
+    a { color: #001028; }
     @media print {
       body { background: #fff; }
       .sheet { margin: 0; border: 0; border-radius: 0; }

@@ -4,8 +4,8 @@ import ServicesClient from './ServicesClient';
 import StructuredData from "@/components/ui/StructuredData";
 
 export const metadata = getComprehensiveMetadata(
-  "Our Services-Software Company Florida",
-  "Explore Cornerstone Digital Technologies' expert IT services—from web development to digital marketing—designed to accelerate your business growth with innovative, scalable solutions.",
+  "Our IT Services Florida",
+  "Explore web, mobile, AI, cloud, and digital marketing services from our Florida software team.",
   "/services",
   "/bg-pheader.jpg",
   [

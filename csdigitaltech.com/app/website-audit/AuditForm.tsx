@@ -5,7 +5,7 @@ import { Loader2, Lock } from 'lucide-react'
 import { AUDIT_PRODUCT } from '@/lib/audit'
 
 const inputClass =
-  'w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder:text-gray-400 focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-600/20'
+  'w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 placeholder:text-gray-400 focus:border-brand-magenta focus:outline-none focus:ring-2 focus:ring-brand-magenta/20'
 
 export default function AuditForm() {
   const [submitting, setSubmitting] = useState(false)
@@ -109,7 +109,7 @@ export default function AuditForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="flex w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-70"
+        className="flex w-full items-center justify-center gap-2 rounded-lg bg-brand-magenta px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-brand-magenta-dark disabled:cursor-not-allowed disabled:opacity-70"
       >
         {submitting ? (
           <>

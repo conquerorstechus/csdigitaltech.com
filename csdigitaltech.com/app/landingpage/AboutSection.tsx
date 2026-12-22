@@ -43,16 +43,16 @@ const ServiceCards = () => {
                   >
                     <div className="absolute inset-0 bg-black/40" />
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <h3 className="text-3xl font-bold text-white font-poppins text-center px-4">
+                      <h2 className="text-3xl font-bold text-white font-poppins text-center px-4">
                         {service.title}
-                      </h3>
+                      </h2>
                     </div>
                   </div>
                 </div>
 
                 {/* Back Side */}
                 <div className="absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] rounded-lg overflow-hidden shadow-lg">
-                  <div className="w-full h-full flex items-center justify-center p-6 bg-[#262051] text-white text-center">
+                  <div className="w-full h-full flex items-center justify-center p-6 bg-[#001028] text-white text-center">
                     <p className="text-lg leading-relaxed">{service.description}</p>
                   </div>
                 </div>

@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import ContentManagementServicesClient from "./ContentManagementServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Content Management Services in Florida",
-  "Streamline and scale your content with Cornerstone Digital Technologies’ content management services in Florida — from CMS setup to content governance and publishing.",
+  "CMS Services Florida",
+  "Content management services in Florida, from CMS setup to governance and publishing workflows.",
   "/content-management-services-florida",
   "/WebDevlopment/10-2-min.jpg",
   [

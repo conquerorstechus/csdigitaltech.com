@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import BusinessIntelligenceClient from "./BusinessIntelligenceClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Business Intelligence Services | Cornerstone Digital Technologies Tech",
-  "Cornerstone Digital Technologies is a leading business intelligence services company offering comprehensive BI solutions, data analytics, dashboards, and enterprise BI consulting. Get expert business intelligence services for data-driven decision making.",
+  "Business Intelligence Services",
+  "Business intelligence services with dashboards, analytics, and reporting for data-driven decisions.",
   "/business-intelligence",
   "/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp",
   [

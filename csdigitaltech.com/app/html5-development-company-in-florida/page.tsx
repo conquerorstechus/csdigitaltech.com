@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import HTML5DevelopmentClient from "./HTML5DevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "HTML5 Development Company in Florida",
-  "Elevate your web presence with Cornerstone Digital Technologies — Florida’s expert HTML5 development company delivering interactive, high-performance, user-friendly web applications.",
+  "HTML5 Development Florida",
+  "HTML5 development in Florida for interactive, fast, and easy-to-use web applications.",
   "/html5-development-company-in-florida",
   "/WebDevlopment/2020-08-05-3.jpg",
   [

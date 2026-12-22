@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import WebDesignClient from "./WebDesignClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Web design | Cornerstone Digital Technologies",
-  "Cornerstone Digital Technologies is a leading web design company in Florida offering custom web design, graphic design, corporate identity, and logo design services. Get creative web solutions that cater to your marketing and design needs.",
+  "Web Design Florida",
+  "Web design in Florida for custom sites, brand identity, and marketing pages that support growth.",
   "/web-design",
   "/WebDevlopment/2-Web-Design.jpg",
   [

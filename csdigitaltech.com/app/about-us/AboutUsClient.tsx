@@ -117,7 +117,7 @@ export default function AboutUsClient() {
 
   return (
     <main className='bg-gray-50 overflow-x-hidden font-[family-name:var(--font-sans)]'>
-      <section className='relative bg-[#211f3b] py-10 md:py-20 overflow-hidden '>
+      <section className='relative bg-[#001028] py-10 md:py-20 overflow-hidden '>
         {/* Top-left decorative image */}
         <div className='absolute top-0 left-0 w-32 md:w-48 lg:w-64 opacity-70'>
           <Image
@@ -227,7 +227,7 @@ export default function AboutUsClient() {
             WE CATER OUR SERVICES ACROSS
           </h2>
 
-          <div className='relative bg-[#142359] lg:rounded-tl-full lg:rounded-bl-full rounded-md p-8 overflow-hidden'>
+          <div className='relative bg-[#001028] lg:rounded-tl-full lg:rounded-bl-full rounded-md p-8 overflow-hidden'>
             <div className='w-full py-10 px-6 md:px-12 flex flex-col justify-center gap-6'>
               {services.map((service, index) => (
                 <div key={index} className='flex items-start gap-4 lg:my-3'>
@@ -245,21 +245,21 @@ export default function AboutUsClient() {
 
             <div className='space-y-8 text-left'>
               <div className='flex items-start gap-4'>
-                <div className='bg-red-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                <div className='bg-brand-magenta w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                 <p className='lg:text-2xl text-lg font-medium text-gray-500'>
                   Exceeding the clients expectations by delightful platter of
                   technological quality services.
                 </p>
               </div>
               <div className='flex items-start gap-4'>
-                <div className='bg-green-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                <div className='bg-brand-blue w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                 <p className='lg:text-2xl text-lg font-medium text-gray-500'>
                   Continuous focus on upgrading our technological capabilities
                   to deliver our promises.
                 </p>
               </div>
               <div className='flex items-start gap-4'>
-                <div className='bg-yellow-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                <div className='bg-brand-navy w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                 <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                   Building trusted relationship with our clients, business
                   partners & stakeholders.
@@ -276,7 +276,7 @@ export default function AboutUsClient() {
                   Our Vision
                 </h2>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-red-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-taupe w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500 !leading-relaxed md:!leading-10'>
                     Leading player in digital space providing feasible solutions
                     to tomorrow’s explicit global needs through advanced
@@ -291,31 +291,31 @@ export default function AboutUsClient() {
                 </h2>
                 <div className='space-y-6 md:space-y-8'>
                   <div className='flex items-start gap-4'>
-                    <div className='bg-red-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                    <div className='bg-brand-magenta w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                     <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                       Respect Relationships
                     </p>
                   </div>
                   <div className='flex items-start gap-4'>
-                    <div className='bg-yellow-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                    <div className='bg-brand-blue w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                     <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                       Leadership Excellence
                     </p>
                   </div>
                   <div className='flex items-start gap-4'>
-                    <div className='bg-green-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                    <div className='bg-brand-navy w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                     <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                       Ownership Accountability
                     </p>
                   </div>
                   <div className='flex items-start gap-4'>
-                    <div className='bg-sky-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                    <div className='bg-brand-taupe w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                     <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                       Agility
                     </p>
                   </div>
                   <div className='flex items-start gap-4'>
-                    <div className='bg-blue-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                    <div className='bg-brand-magenta w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                     <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                       Integrity in everything we do
                     </p>
@@ -330,49 +330,49 @@ export default function AboutUsClient() {
               </h2>
               <div className='space-y-6 md:space-y-8'>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-red-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-blue w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     We Believe in Our ‘Calling of Serving People and Nations’.
                     Hence, Empathy Works better for us.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-yellow-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-navy w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     We found a Purpose and Passion to Come Together and Win
                     Together. We Collaborate & Work.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-green-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-taupe w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     Culture of Continuous Learning & Development to Hack the
                     Growth of our Organization.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-sky-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-magenta w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     Capable Leadership Working Linear with Teams to Drive the
                     Performance of Organization.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-blue-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-blue w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     We are Glued together strongly with our Spiritual Ethical
                     Values & Beliefs.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-blue-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-navy w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     Freedom to Explore, Learn, Experiment and Experience Latest
                     Technologies.
                   </p>
                 </div>
                 <div className='flex items-start gap-4'>
-                  <div className='bg-blue-400 w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
+                  <div className='bg-brand-taupe w-8 h-8 md:w-10 md:h-10 rounded-full shrink-0 mt-1'></div>
                   <p className='text-base md:text-lg lg:text-2xl font-medium text-gray-500'>
                     We Rejoice in Our Group Success.
                   </p>

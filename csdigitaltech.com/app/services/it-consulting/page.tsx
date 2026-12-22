@@ -3,8 +3,8 @@ import ITConsultingClient from './ITConsultingClient'
 import StructuredData from '@/components/ui/StructuredData'
 
 export const metadata = getComprehensiveMetadata(
-  'IT Consulting Services in Florida',
-  'Unlock AI-powered IT consulting in Florida with Cornerstone Digital Technologies. Custom solutions from automation to ERP. Boost efficiency today with a free consult!',
+  'IT Consulting Florida',
+  'IT consulting in Florida for automation, ERP, and practical technology plans. Book a consult.',
   '/services/it-consulting',
   '/Digitalcloud/business-brainstorming-graph-chart-report-data-concept_53876-31213.webp',
   [

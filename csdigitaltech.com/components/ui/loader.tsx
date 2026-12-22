@@ -26,10 +26,10 @@ const Loader = () => {
         <div
           className='absolute inset-0 border-4 border-transparent rounded-full animate-spin-slow'
           style={{
-            borderTopColor: '#e53935',
-            borderRightColor: '#fdd835',
-            borderBottomColor: '#43a047',
-            borderLeftColor: '#1e88e5'
+            borderTopColor: '#F00084',
+            borderRightColor: '#0064F0',
+            borderBottomColor: '#001028',
+            borderLeftColor: '#847868'
           }}
         ></div>
 
@@ -37,10 +37,10 @@ const Loader = () => {
         <div
           className='absolute inset-3 border-4 border-transparent rounded-full animate-spin'
           style={{
-            borderTopColor: '#fdd835',
-            borderRightColor: '#43a047',
-            borderBottomColor: '#1e88e5',
-            borderLeftColor: '#e53935'
+            borderTopColor: '#0064F0',
+            borderRightColor: '#001028',
+            borderBottomColor: '#847868',
+            borderLeftColor: '#F00084'
           }}
         ></div>
 
@@ -48,10 +48,10 @@ const Loader = () => {
         <div
           className='absolute inset-6 border-4 border-transparent rounded-full animate-spin-fast'
           style={{
-            borderTopColor: '#43a047',
-            borderRightColor: '#1e88e5',
-            borderBottomColor: '#e53935',
-            borderLeftColor: '#fdd835'
+            borderTopColor: '#001028',
+            borderRightColor: '#847868',
+            borderBottomColor: '#F00084',
+            borderLeftColor: '#0064F0'
           }}
         ></div>
       </div>

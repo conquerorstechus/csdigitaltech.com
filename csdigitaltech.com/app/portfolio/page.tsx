@@ -5,8 +5,8 @@ import Link from 'next/link'
 import ClientSection from '../landingpage/ClientSection'
 
 export const metadata = getComprehensiveMetadata(
-  "Portfolio-Projects & Success Stories",
-  "Explore Cornerstone Digital Technologies' impressive portfolio of software development projects including e-commerce applications, CRM systems, learning management platforms, and custom business solutions. View our success stories and client projects.",
+  "Software Project Portfolio",
+  "See software projects we built for growing businesses, including ecommerce, CRM, and learning platforms.",
   "/portfolio",
   "/1-E-Commerce.jpg",
   [
@@ -85,7 +85,7 @@ export default function PortfolioPage() {
       <StructuredData data={structuredData} />
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
-        <section className="bg-[#1a1a2e] py-16 md:py-24 lg:py-32 relative overflow-hidden">
+        <section className="bg-[#001028] py-16 md:py-24 lg:py-32 relative overflow-hidden">
           {/* Background pattern */}
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-10 left-10 w-20 h-20 border border-blue-400 rounded-full animate-pulse"></div>
@@ -107,6 +107,9 @@ export default function PortfolioPage() {
         {/* Portfolio Grid Section */}
         <section className="py-16 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#001028] mb-10 text-center">
+              Featured Software Projects
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
               {portfolioItems.map((item) => (
                 <Link key={item.id} href={item.href ?? `/portfolio/${item.slug}`} className="group h-full">
@@ -123,7 +126,7 @@ export default function PortfolioPage() {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                     </div>
                     <div className="p-6 md:p-8 flex flex-col flex-1">
-                      <h3 className="text-xl md:text-2xl font-bold text-[#1a1a2e] mb-4 group-hover:text-blue-600 transition-colors duration-300 line-clamp-2">
+                      <h3 className="text-xl md:text-2xl font-bold text-[#001028] mb-4 group-hover:text-blue-600 transition-colors duration-300 line-clamp-2">
                         {item.title}
                       </h3>
                       <p className="text-gray-600 leading-relaxed text-base mb-6 line-clamp-3">
@@ -147,7 +150,7 @@ export default function PortfolioPage() {
         <div className="pt-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-0">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#1a1a2e] mb-4">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#001028] mb-4">
                 Over a Decade of Business Excellence and Triumphs
               </h2>
               <div className="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>

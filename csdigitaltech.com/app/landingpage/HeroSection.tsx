@@ -248,11 +248,11 @@ export default function HeroSection() {
       const cleanWord = word.toLowerCase().replace(/[.,!?]/g, '');
       let colorClass = 'text-white';
       if (cleanWord === 'web' || cleanWord === 'mobile' || cleanWord === 'solutions') {
-        colorClass = 'text-blue-400 font-bold';
+        colorClass = 'text-brand-blue font-bold';
       } else if (cleanWord === 'innovation' || cleanWord === 'scalability') {
-        colorClass = 'text-orange-400 font-bold';
+        colorClass = 'text-brand-magenta font-bold';
       } else if (word.toLowerCase().includes('digital') || word.toLowerCase().includes('growth')) {
-        colorClass = 'text-orange-400 font-bold';
+        colorClass = 'text-brand-magenta font-bold';
       }
       return (
         <span key={index} className={colorClass}>
@@ -291,32 +291,32 @@ export default function HeroSection() {
         className="absolute inset-0 transition-opacity duration-500 ease-in-out"
         style={{ opacity: textBackgroundOpacity }}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800">
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-navy via-[#062044] to-brand-navy">
           {/* subtle pattern */}
           <div
             className="absolute inset-0 opacity-18"
             style={{
               backgroundImage: `
-                linear-gradient(rgba(59,130,246,0.06) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59,130,246,0.06) 1px, transparent 1px)
+                linear-gradient(rgba(0,100,240,0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(240,0,132,0.06) 1px, transparent 1px)
               `,
               backgroundSize: '60px 60px',
             }}
           />
           {/* floating particles */}
           <div className="absolute inset-0">
-            <div className="absolute top-16 left-20 w-2 h-2 bg-blue-400 rounded-full opacity-60 animate-pulse" />
-            <div className="absolute top-40 right-32 w-1 h-1 bg-blue-300 rounded-full opacity-40 animate-pulse" />
-            <div className="absolute bottom-32 left-1/4 w-1.5 h-1.5 bg-cyan-400 rounded-full opacity-50 animate-pulse" />
-            <div className="absolute bottom-20 right-20 w-2 h-2 bg-blue-500 rounded-full opacity-70 animate-pulse" />
-            <div className="absolute top-1/2 left-1/3 w-1 h-1 bg-cyan-300 rounded-full opacity-40 animate-pulse" />
+            <div className="absolute top-16 left-20 w-2 h-2 bg-brand-blue rounded-full opacity-60 animate-pulse" />
+            <div className="absolute top-40 right-32 w-1 h-1 bg-brand-magenta rounded-full opacity-40 animate-pulse" />
+            <div className="absolute bottom-32 left-1/4 w-1.5 h-1.5 bg-brand-blue rounded-full opacity-50 animate-pulse" />
+            <div className="absolute bottom-20 right-20 w-2 h-2 bg-brand-magenta rounded-full opacity-70 animate-pulse" />
+            <div className="absolute top-1/2 left-1/3 w-1 h-1 bg-brand-taupe rounded-full opacity-40 animate-pulse" />
           </div>
         </div>
       </div>
 
       {/* Neutral dark background for image transition (replaces white flash) */}
       <div
-        className="absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 transition-opacity duration-500 ease-in-out"
+        className="absolute inset-0 bg-gradient-to-br from-brand-navy via-[#062044] to-brand-navy transition-opacity duration-500 ease-in-out"
         style={{ opacity: backgroundOpacity }}
       />
 
@@ -356,16 +356,16 @@ export default function HeroSection() {
                       />
                       {/* smooth glow effect - only inside card */}
                       <div className={`absolute inset-0 transition-all duration-500 ease-in-out ${
-                        isHovered ? 'bg-blue-500/15' : 'bg-blue-500/0'
+                        isHovered ? 'bg-brand-blue/15' : 'bg-brand-blue/0'
                       }`} />
                       {/* centered text - smooth reveal */}
                       <div className={`absolute inset-0 flex items-center justify-center p-6 transition-all duration-500 ease-in-out ${
                         isHovered ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
                       }`}>
                         <div className="text-center">
-                          <h3 className="text-xl md:text-2xl lg:text-3xl font-bold text-white drop-shadow-2xl leading-tight">
+                          <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-white drop-shadow-2xl leading-tight">
                             {item.text}
-                          </h3>
+                          </h2>
                         </div>
                       </div>
                     </div>
@@ -391,7 +391,7 @@ export default function HeroSection() {
             <div className="text-center px-4 animate-fade-in">
               <p className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white drop-shadow-2xl leading-tight">
                 {welcomeText}
-                {(stage === 'welcome-typing' || stage === 'welcome-pause') && <span className="animate-pulse text-blue-400 ml-1">|</span>}
+                {(stage === 'welcome-typing' || stage === 'welcome-pause') && <span className="animate-pulse text-brand-magenta ml-1">|</span>}
               </p>
             </div>
           )}
@@ -404,7 +404,7 @@ export default function HeroSection() {
             >
               <p className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-medium leading-relaxed md:leading-relaxed text-white drop-shadow-lg font-mono">
                 {renderParagraphWithHighlights(paragraphText)}
-                {(stage === 'paragraph-typing' || stage === 'paragraph-pause') && paragraphText.length > 0 && <span className="animate-pulse text-blue-400 ml-1">|</span>}
+                {(stage === 'paragraph-typing' || stage === 'paragraph-pause') && paragraphText.length > 0 && <span className="animate-pulse text-brand-magenta ml-1">|</span>}
               </p>
             </div>
           )}

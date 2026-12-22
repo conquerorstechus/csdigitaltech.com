@@ -15,7 +15,7 @@ export default function CTASection () {
         }}
       >
         {/* Gradient Overlay */}
-        <div className='absolute inset-0 bg-gradient-to-r from-yellow-400/20 via-orange-300/20 to-blue-200/20'></div>
+        <div className='absolute inset-0 bg-gradient-to-r from-brand-magenta/15 via-brand-navy/10 to-brand-blue/15'></div>
 
         {/* Content */}
         <div className='relative z-10 container mx-auto px-4 py-16'>
@@ -34,7 +34,7 @@ export default function CTASection () {
   <div className='flex justify-center lg:justify-end w-full lg:w-auto'>
     <Link
       href='/contact-us'
-      className='bg-blue-400 hover:bg-blue-500 h-auto text-white px-8 py-4 text-lg font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105'
+      className='bg-brand-magenta hover:bg-brand-magenta-dark h-auto text-white px-8 py-4 text-lg font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105'
     >
       CONTACT US
     </Link>

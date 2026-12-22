@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import AndroidAppDevelopmentClient from "./AndroidAppDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Android App Development Company in Florida",
-  "Cornerstone Digital Technologies is a leading Android app development company in Florida offering native Android application development, custom mobile app solutions, and expert Android developers. Get high-performance Android apps built with latest technologies.",
+  "Android App Development Florida",
+  "Native Android app development in Florida for fast, reliable mobile products.",
   "/android-app-development-florida",
   "/WebDevlopment/androidappright.png",
   [

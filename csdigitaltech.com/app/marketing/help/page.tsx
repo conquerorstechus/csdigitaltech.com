@@ -153,7 +153,7 @@ export default function HelpCenter() {
                     >
                       <h3 className="text-lg font-semibold text-left text-gray-900">{faq.question}</h3>
                       {isOpen ? (
-                        <ChevronUp className="w-5 h-5 text-red-500 flex-shrink-0" />
+                        <ChevronUp className="w-5 h-5 text-brand-magenta flex-shrink-0" />
                       ) : (
                         <ChevronDown className="w-5 h-5 text-gray-400 flex-shrink-0" />
                       )}
@@ -181,7 +181,7 @@ export default function HelpCenter() {
           <p className="text-gray-600 mb-4">
             Build a plan, or read the policies before you start.
           </p>
-          <ul className="grid gap-2 sm:grid-cols-2 text-red-600">
+          <ul className="grid gap-2 sm:grid-cols-2 text-brand-magenta">
             <li><Link href="/marketing#build-your-plan" className="hover:underline">Build your plan</Link></li>
             <li><Link href="/marketing/contact" className="hover:underline">Contact</Link></li>
             <li><Link href="/marketing/terms" className="hover:underline">Terms of Service</Link></li>
@@ -193,13 +193,13 @@ export default function HelpCenter() {
         <div className="mt-16 bg-gray-50 rounded-lg p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Didn't find what you're looking for?</h2>
           <p className="text-gray-600 mb-6">Our support team is here to help. Reach out to us anytime.</p>
-          <Button asChild className="bg-red-600 hover:bg-red-700 text-white">
+          <Button asChild className="bg-brand-magenta hover:bg-brand-magenta-dark text-white">
             <Link href="/marketing/contact">Contact Support</Link>
           </Button>
         </div>
 
         <div className="flex justify-center mt-12">
-          <Button asChild className="bg-red-600 hover:bg-red-700 text-white w-full sm:w-auto">
+          <Button asChild className="bg-brand-magenta hover:bg-brand-magenta-dark text-white w-full sm:w-auto">
             <Link href="/marketing#footer">← Back</Link>
           </Button>
         </div>

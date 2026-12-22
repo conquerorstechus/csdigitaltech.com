@@ -73,7 +73,7 @@ export default function AIOptimisedEcommerceDevelopmentClient() {
               AI-Optimised eCommerce Development
             </h1>
             <p className='lg:text-lg text-base font-bold drop-shadow-md tracking-wider mt-4'>
-              "Cornerstone Digital Technologies  Transforming Online Shopping with AI-Powered Solutions
+              Cornerstone Digital Technologies: transforming online shopping with AI-powered solutions
             </p>
           </div>
         </section>
@@ -85,10 +85,8 @@ export default function AIOptimisedEcommerceDevelopmentClient() {
               Best AI-Optimised eCommerce Development Company in Florida
             </h2>
             <p className='mt-4 text-gray-500  text-sm sm:text-lg lg:leading-8'>
-              At Cornerstone Digital Technologies, we combine cutting-edge artificial intelligence technologies with robust 
-              eCommerce platforms to create intelligent, personalized, and highly efficient online stores. 
-              Our AI-optimised eCommerce development services help businesses increase sales, improve 
-              customer experiences, and optimize operations through data-driven insights and automation.
+              We combine AI with solid eCommerce platforms to build stores that feel personal and run smoothly.
+              These services help businesses sell more, serve shoppers better, and automate routine store work.
             </p>
           </div>
         </section>
@@ -101,9 +99,7 @@ export default function AIOptimisedEcommerceDevelopmentClient() {
                   AI-Powered Shopping Experience
                 </h2>
                 <p className='text-gray-500 lg:text-base text-sm font-medium lg:leading-8 mb-4'>
-                  Our AI-optimised eCommerce solutions leverage machine learning and advanced algorithms 
-                  to create personalized shopping experiences, intelligent product recommendations, and 
-                  automated processes that drive conversions and customer satisfaction.
+                  Our stores use machine learning to personalize shopping, recommend products, and automate tasks that lift conversions.
                 </p>
                 <ul className='list-disc list-inside text-gray-500 lg:text-base text-sm font-medium lg:leading-8 space-y-2'>
                   {aiFeatures.map((item, index) => (

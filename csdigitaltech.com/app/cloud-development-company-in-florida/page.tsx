@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import CloudDevelopmentClient from "./CloudDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Cloud development Company in Florida",
-  "Cornerstone Digital Technologies is a leading cloud development company in Florida offering cloud services, cloud infrastructure support, 24/7 cloud monitoring, DevOps services, and managed cloud solutions. Expert cloud developers for AWS, Azure, and Google Cloud.",
+  "Cloud Development Florida",
+  "Cloud development in Florida for AWS, Azure, and Google Cloud, plus monitoring and managed support.",
   "/cloud-development-company-in-florida",
   "/WebDevlopment/8-1.jpg",
   [

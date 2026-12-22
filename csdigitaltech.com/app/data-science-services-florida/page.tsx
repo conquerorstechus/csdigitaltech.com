@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import DataScienceServicesClient from "./DataScienceServicesClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Data Science services in Florida",
-  "Get advanced data science solutions in Florida with Cornerstone Digital Technologies. We turn your data into actionable insights, predictive models, and business growth.",
+  "Data Science Florida",
+  "Data science services in Florida that turn business data into forecasts, models, and clear insights.",
   "/data-science-services-florida",
   "/WebDevlopment/one-min-1.jpg",
   [

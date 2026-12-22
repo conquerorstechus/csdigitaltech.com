@@ -79,23 +79,24 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
   if (!post) {
     return {
-      title: 'Blog Post Not Found | Cornerstone Digital Technologies',
+      title: 'Blog Post Not Found | Cornerstone Digital',
       description: 'The requested blog post could not be found.',
     }
   }
 
   const canonical = postCanonical(post.slug)
   const image = post.image ? absoluteUrl(post.image) : undefined
+  const serpTitle = post.seoTitle || post.title
 
   return {
-    title: post.title,
+    title: serpTitle,
     description: post.description,
     alternates: {
       canonical,
     },
     authors: post.author ? [{ name: post.author }] : undefined,
     openGraph: {
-      title: post.title,
+      title: serpTitle,
       description: post.description,
       type: 'article',
       url: canonical,
@@ -105,7 +106,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     },
     twitter: {
       card: 'summary_large_image',
-      title: post.title,
+      title: serpTitle,
       description: post.description,
       images: image ? [image] : undefined,
     },

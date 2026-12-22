@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import FullstackDevelopmentClient from "./FullstackDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Top Fullstack Development in  Florida",
-  "Get end-to-end web and app solutions with Cornerstone Digital Technologies, a leading Fullstack Development Company in Florida delivering scalable, secure, and high-performance products.",
+  "Full Stack Development Florida",
+  "Full stack development in Florida for secure web and app products built end to end.",
   "/fullstack-development-company-florida",
   "/WebDevlopment/2020-08-05-3.jpg",
   [

@@ -153,33 +153,33 @@ const industries = [
   {
     title: 'Healthcare',
     desc: 'We deliver aspired outcomes in web applications design, development, support and maintenance services',
-    icon: <HeartPulse className='w-10 h-10 text-[#262152]' />
+    icon: <HeartPulse className='w-10 h-10 text-[#001028]' />
     
   },
   {
     title: 'Agri-Tech',
     desc: 'We provide full stack development services with our skilled workforce in Angular, ReactJS, Node JS, Java',
-    icon: <Leaf className='w-10 h-10 text-[#262152]' />
+    icon: <Leaf className='w-10 h-10 text-[#001028]' />
   },
   {
     title: 'Edu-Tech',
     desc: 'Create complex enterprise software, ensure reliable software integration, modernise your legacy system.',
-    icon: <GraduationCap className='w-10 h-10 text-[#262152]' />
+    icon: <GraduationCap className='w-10 h-10 text-[#001028]' />
   },
   {
     title: 'E-Commerce',
     desc: 'Trust our top minds to eliminate workflow pain points, implement new tech, and consolidate app.',
-    icon: <ShoppingCart className='w-10 h-10 text-[#262152]' />
+    icon: <ShoppingCart className='w-10 h-10 text-[#001028]' />
   },
   {
     title: 'Travel & Logistics',
     desc: 'Build the product you need on time with an experienced team that uses a clear and effective design.',
-    icon: <Truck className='w-10 h-10 text-[#262152]' />
+    icon: <Truck className='w-10 h-10 text-[#001028]' />
   },
   {
     title: 'Manufacturing',
     desc: 'Turn to our experts to perform comprehensive, multi-stage testing and auditing of your software.',
-    icon: <Factory className='w-10 h-10 text-[#262152]' />
+    icon: <Factory className='w-10 h-10 text-[#001028]' />
   }
 ]
 
@@ -207,7 +207,7 @@ export default function ServicesClient () {
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-white'>
             {services.map((service, i) => {
               const cardClassName =
-                'group bg-[#262152] rounded-xl lg:p-6 px-6 py-8 relative overflow-hidden h-80 lg:h-96 flex flex-col justify-between transition-colors duration-300 hover:bg-white hover:shadow-2xl'
+                'group bg-[#001028] rounded-xl lg:p-6 px-6 py-8 relative overflow-hidden h-80 lg:h-96 flex flex-col justify-between transition-colors duration-300 hover:bg-white hover:shadow-2xl'
 
               const learnMoreClassName =
                 'group inline-flex items-center gap-2 text-green-400 font-semibold text-sm transition-all duration-300'

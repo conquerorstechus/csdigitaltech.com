@@ -58,7 +58,7 @@ export default function MobileAppDevelopmentClient() {
     <>
       <main className='bg-white'>
         <section className="relative text-white lg:py-24 py-16 text-center bg-cover bg-center bg-no-repeat bg-[url('/bg-pheader.jpg')]">
-          <div className='absolute inset-0 bg-indigo-700 opacity-50'></div>
+          <div className='absolute inset-0 bg-brand-navy opacity-50'></div>
           <div className='relative z-10'>
             <h1 className='lg:text-4xl text-2xl font-bold drop-shadow-md tracking-wider'>
               Mobile App Development Company
@@ -90,7 +90,7 @@ export default function MobileAppDevelopmentClient() {
                 <a
                   href={service.link}
                   key={index}
-                  className='relative bg-[#211B50] text-white rounded-xl px-6 py-8 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group'
+                  className='relative bg-[#001028] text-white rounded-xl px-6 py-8 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group'
                 >
                   <h3 className='text-lg font-bold leading-snug mb-4'>
                     {service.title}
@@ -114,7 +114,7 @@ export default function MobileAppDevelopmentClient() {
           <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
             <div className='text-center mb-16'>
               <h2 className='text-3xl sm:text-4xl font-bold text-gray-900 mb-6'>
-                AI-Enhanced Hybrid & Native Mobile App Development Company in Florida, USA
+                Hybrid and Native Mobile Apps for Florida
               </h2>
               <div className='text-gray-600 text-base sm:text-lg leading-relaxed space-y-4 max-w-5xl mx-auto'>
                 <p>
@@ -191,9 +191,9 @@ export default function MobileAppDevelopmentClient() {
 
                 {/* Card 4 */}
                 <div className='group relative bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 border border-orange-100 hover:border-orange-300 overflow-hidden'>
-                  <div className='absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-orange-400 to-red-500 rounded-bl-full opacity-10'></div>
+                  <div className='absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-orange-400 to-brand-magenta rounded-bl-full opacity-10'></div>
                   <div className='relative'>
-                    <div className='w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300'>
+                    <div className='w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500 to-brand-magenta-dark flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-all duration-300'>
                       <svg className='w-7 h-7 text-white' fill='none' viewBox='0 0 24 24' stroke='currentColor'>
                         <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M13 10V3L4 14h7v7l9-11h-7z' />
                       </svg>
@@ -310,10 +310,10 @@ export default function MobileAppDevelopmentClient() {
               </div>
 
               <div className='group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 overflow-hidden'>
-                <div className='absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-orange-500 to-red-600 rounded-bl-full opacity-10 group-hover:opacity-20 transition-opacity duration-500'></div>
+                <div className='absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-orange-500 to-brand-magenta-dark rounded-bl-full opacity-10 group-hover:opacity-20 transition-opacity duration-500'></div>
                 <div className='relative'>
                   <div className='flex items-start gap-4'>
-                    <div className='flex-shrink-0 w-12 h-12 bg-gradient-to-br from-orange-500 to-red-600 rounded-lg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300'>
+                    <div className='flex-shrink-0 w-12 h-12 bg-gradient-to-br from-orange-500 to-brand-magenta-dark rounded-lg flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300'>
                       <svg className='w-6 h-6 text-white' fill='none' viewBox='0 0 24 24' stroke='currentColor'>
                         <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' />
                       </svg>

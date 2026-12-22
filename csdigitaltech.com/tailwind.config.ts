@@ -13,6 +13,29 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        brand: {
+          navy: '#001028',
+          magenta: '#F00084',
+          'magenta-dark': '#C4006C',
+          'magenta-light': '#FDE7F3',
+          blue: '#0064F0',
+          'blue-dark': '#0050C4',
+          'blue-light': '#E8F1FE',
+          taupe: '#847868',
+        },
+        blue: {
+          50: '#E8F1FE',
+          100: '#D1E4FD',
+          200: '#A3C9FB',
+          300: '#6AABF8',
+          400: '#3388F4',
+          500: '#1470F2',
+          600: '#0064F0',
+          700: '#0050C4',
+          800: '#003D96',
+          900: '#001028',
+          950: '#000814',
+        },
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

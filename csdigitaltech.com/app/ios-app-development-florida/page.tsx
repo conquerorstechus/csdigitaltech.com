@@ -3,8 +3,8 @@ import StructuredData from "@/components/ui/StructuredData";
 import IOSAppDevelopmentClient from "./IOSAppDevelopmentClient";
 
 export const metadata = getComprehensiveMetadata(
-  "Ios App Development Services in Florida | Cornerstone Digital Technologies Tech",
-  "Cornerstone Digital Technologies is a leading iOS app development company in Florida offering custom iPhone app development, native iOS development, and expert iOS developers. Get high-performance iOS apps built with Swift and Objective-C.",
+  "iOS App Development Florida",
+  "iOS app development in Florida for native iPhone apps built with Swift and Objective-C.",
   "/ios-app-development-florida",
   "/WebDevlopment/IOsappright.png",
   [

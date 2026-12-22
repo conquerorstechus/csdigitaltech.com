@@ -15,12 +15,12 @@ export default function TechnologySection() {
                 filter: 'grayscale(100%)'
               }}
             />
-            <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/40 via-blue-500/30 to-blue-400/20"></div>
+            <div className="absolute inset-0 bg-gradient-to-tr from-brand-blue/40 via-brand-blue/30 to-brand-blue/20"></div>
           </div>
 
           {/* Panel 2 - 45+ Countries */}
           <div className="bg-white lg:py-0 py-8 flex flex-col justify-center items-start text-left px-8 relative">
-            <div className="lg:text-8xl text-6xl font-bold text-[#84B642] mb-2">45+</div>
+            <div className="lg:text-8xl text-6xl font-bold text-brand-magenta mb-2">45+</div>
             <div className="lg:text-4xl text-2xl font-bold text-gray-900 mb-2">Countries</div>
             <div className="lg:text-4xl text-2xl font-bold text-gray-900 mb-4">Worldwide</div>
             <div className="lg:text-lg text-sm text-gray-700 leading-relaxed">
@@ -40,12 +40,12 @@ export default function TechnologySection() {
                 filter: 'grayscale(100%)'
               }}
             />
-            <div className="absolute inset-0 bg-gradient-to-tr from-purple-600/40 via-purple-500/30 to-purple-400/20"></div>
+            <div className="absolute inset-0 bg-gradient-to-tr from-brand-magenta/40 via-brand-magenta/30 to-brand-magenta/20"></div>
           </div>
 
           {/* Panel 4 - 12+ Years */}
           <div className="bg-white lg:py-0 py-8 flex flex-col justify-center items-start text-left px-8 relative">
-            <div className="lg:text-8xl text-6xl font-bold text-[#84B642] mb-2">16+</div>
+            <div className="lg:text-8xl text-6xl font-bold text-brand-blue mb-2">16+</div>
             <div className="lg:text-4xl text-2xl font-bold text-gray-900 mb-2">Years of Excellence</div>
             {/* <div className="text-4xl font-bold text-gray-900 mb-2"></div> */}
             <div className="lg:text-lg text-sm text-gray-600 leading-relaxed mt-4">

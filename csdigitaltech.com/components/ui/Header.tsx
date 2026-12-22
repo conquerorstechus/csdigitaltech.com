@@ -94,8 +94,8 @@ const Header = () => {
   const getNavLinkClassName = (href: string) =>
     `flex items-center font-medium ${
       isActive(href)
-        ? 'text-red-600'
-        : 'text-gray-700 font-semibold hover:text-red-600'
+        ? 'text-brand-magenta'
+        : 'text-gray-700 font-semibold hover:text-brand-magenta'
     }`
 
   return (
@@ -166,7 +166,7 @@ const Header = () => {
                                         {isExternalUrl(service.href) ? (
                                           <a
                                             href={service.href}
-                                            className='block text-sm text-gray-700 hover:text-red-600 transition-colors'
+                                            className='block text-sm text-gray-700 hover:text-brand-magenta transition-colors'
                                           >
                                             {service.label}
                                           </a>
@@ -174,7 +174,7 @@ const Header = () => {
                                           <Link
                                             href={service.href}
                                             onClick={() => handleNavigation(service.href)}
-                                            className='block text-sm text-gray-700 hover:text-red-600 transition-colors'
+                                            className='block text-sm text-gray-700 hover:text-brand-magenta transition-colors'
                                           >
                                             {service.label}
                                           </Link>
@@ -193,7 +193,7 @@ const Header = () => {
                               <Link
                                 href='/contact-us'
                                 onClick={() => handleNavigation('/contact-us')}
-                                className='inline-block px-5 py-2 bg-red-600 text-white text-sm font-semibold rounded-md hover:bg-red-700 transition-colors'
+                                className='inline-block px-5 py-2 bg-brand-magenta text-white text-sm font-semibold rounded-md hover:bg-brand-magenta-dark transition-colors'
                               >
                                 Contact Us
                               </Link>
@@ -259,8 +259,8 @@ const Header = () => {
       }
       className={`w-full text-left py-2 px-3 rounded-md font-medium flex justify-between items-center ${
         isActive(item.href)
-          ? 'text-red-600 bg-gray-100'
-          : 'text-gray-700 hover:text-red-600 hover:bg-gray-50'
+          ? 'text-brand-magenta bg-gray-100'
+          : 'text-gray-700 hover:text-brand-magenta hover:bg-gray-50'
       }`}
     >
       {item.label}
@@ -283,7 +283,7 @@ const Header = () => {
                   <a
                     key={service.label}
                     href={service.href}
-                    className='block py-2 px-3 text-sm text-gray-600 hover:text-red-600 hover:bg-red-50 rounded-md'
+                    className='block py-2 px-3 text-sm text-gray-600 hover:text-brand-magenta hover:bg-brand-magenta-light rounded-md'
                   >
                     {service.label}
                   </a>
@@ -292,7 +292,7 @@ const Header = () => {
                     key={service.label}
                     href={service.href}
                     onClick={() => handleNavigation(service.href)}
-                    className='block py-2 px-3 text-sm text-gray-600 hover:text-red-600 hover:bg-red-50 rounded-md'
+                    className='block py-2 px-3 text-sm text-gray-600 hover:text-brand-magenta hover:bg-brand-magenta-light rounded-md'
                   >
                     {service.label}
                   </Link>
@@ -310,8 +310,8 @@ const Header = () => {
                       onClick={() => handleNavigation(item.href)}
                       className={`block py-2 px-3 rounded-md font-medium ${
                         isActive(item.href)
-                          ? 'text-red-600 bg-gray-100'
-                          : 'text-gray-700 hover:text-red-600 hover:bg-gray-50'
+                          ? 'text-brand-magenta bg-gray-100'
+                          : 'text-gray-700 hover:text-brand-magenta hover:bg-gray-50'
                       }`}
                     >
                       {item.label}

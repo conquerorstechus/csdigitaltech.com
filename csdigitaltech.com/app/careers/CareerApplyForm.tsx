@@ -189,7 +189,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
   }
 
   const invalidInputClass = (field: keyof typeof fieldErrors, value = '') =>
-    showFieldError(field, value) ? 'border-red-500 focus:ring-red-400' : 'border-gray-300 focus:ring-red-400'
+    showFieldError(field, value) ? 'border-red-500 focus:ring-red-400' : 'border-gray-300 focus:ring-brand-magenta'
 
   useEffect(() => {
     if (!captchaToken || !captchaAnswer.trim()) {
@@ -476,7 +476,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
             required
             value={formData.projectType}
             onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
-            className='w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-400 outline-none bg-white'
+            className='w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-magenta outline-none bg-white'
           >
             {roles.length === 0 ? (
               <option value=''>Select a role from Open positions</option>
@@ -543,7 +543,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
               type='file'
               accept='.pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document'
               onChange={handleFileChange}
-              className='w-full text-sm text-gray-700 file:mr-4 file:rounded-md file:border-0 file:bg-red-600 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-red-700'
+              className='w-full text-sm text-gray-700 file:mr-4 file:rounded-md file:border-0 file:bg-brand-magenta file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-brand-magenta-dark'
             />
             {(resumeFile || resumeFileName) && (
               <p className='text-sm text-gray-600 mt-2'>Selected: {resumeFile?.name || resumeFileName}</p>
@@ -627,7 +627,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
               onClick={loadCaptcha}
               disabled={captchaLoading}
               aria-label='Refresh security verification question'
-              className='text-red-600 hover:text-red-700 disabled:opacity-60 text-sm font-medium'
+              className='text-brand-magenta hover:text-brand-magenta-dark disabled:opacity-60 text-sm font-medium'
             >
               Refresh
             </button>
@@ -639,7 +639,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
             value={captchaAnswer}
             onChange={(e) => setCaptchaAnswer(e.target.value)}
             disabled={!captchaToken || captchaLoading}
-            className='w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-400 outline-none mt-2 bg-white disabled:bg-gray-100'
+            className='w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-magenta outline-none mt-2 bg-white disabled:bg-gray-100'
             placeholder='Enter your answer'
           />
           <VerificationStatusMessage status={securityStatus} />
@@ -649,7 +649,7 @@ export default function CareerApplyForm({ selectedRole = '', formId = '' }: { se
         <button
           type='submit'
           disabled={!canSubmit}
-          className='bg-red-600 hover:bg-red-700 disabled:opacity-70 disabled:cursor-not-allowed text-white font-semibold py-3 px-6 rounded-md transition duration-200 w-full'
+          className='bg-brand-magenta hover:bg-brand-magenta-dark disabled:opacity-70 disabled:cursor-not-allowed text-white font-semibold py-3 px-6 rounded-md transition duration-200 w-full'
         >
           {loading ? 'Sending...' : 'Submit application'}
         </button>
