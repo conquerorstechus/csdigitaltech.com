@@ -31,7 +31,7 @@ const categories = [
   {
     id: 'marketing-cookies',
     title: 'Marketing Cookies',
-    description: 'Optional. Used to support marketing activities. Off until you allow them.',
+    description: 'Optional. Used to measure our ads, including the Meta (Facebook) Pixel. Off until you allow them.',
     locked: false,
     key: 'marketing',
   },

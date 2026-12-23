@@ -7,7 +7,7 @@ const SECURITY_HEADERS: Record<string, string> = {
   'X-Frame-Options': 'SAMEORIGIN',
   'Content-Security-Policy': [
     "default-src 'self'",
-    "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://widgets.leadconnectorhq.com https://*.leadconnectorhq.com https://*.msgsndr.com https://www.googletagmanager.com https://www.google-analytics.com",
+    "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://widgets.leadconnectorhq.com https://*.leadconnectorhq.com https://*.msgsndr.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net",
     "style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com",
     "font-src 'self' data: https://cdnjs.cloudflare.com",
     "img-src 'self' data: blob: https:",

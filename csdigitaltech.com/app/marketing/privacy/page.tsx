@@ -69,7 +69,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-2xl font-bold mb-4">6. Cookies and Tracking</h2>
             <p className="text-gray-700">
-              Our website uses cookies and similar tracking technologies to enhance your experience. You can control cookie settings through your browser preferences. Please note that disabling cookies may affect functionality.
+              Our website uses cookies and similar tracking technologies to enhance your experience. With your permission, we use Google Analytics to understand site traffic and the Meta (Facebook) Pixel to measure our ads, including when a contact form is sent. Both stay off until you allow them in our cookie settings. You can control cookie settings through your browser preferences. Please note that disabling cookies may affect functionality.
             </p>
           </section>
 

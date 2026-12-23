@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { trackMetaLead } from '@/lib/meta-pixel'
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -76,6 +77,7 @@ export default function ContactForm() {
       })
 
       if (res.ok) {
+        trackMetaLead('contact-us')
         setSubmitted(true)
         setFormData({ name: '', email: '', phone: '', projectType: '', message: '' })
         generateCaptcha()

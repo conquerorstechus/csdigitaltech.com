@@ -1,5 +1,6 @@
 'use client'
 
+import { trackMetaLead } from '@/lib/meta-pixel'
 import { useState } from 'react'
 import { Mail, Phone, MapPin, Send } from 'lucide-react'
 import Link from 'next/link'
@@ -34,6 +35,7 @@ export default function ContactPage() {
           submittedAt: new Date().toISOString(),
         }),
       })
+      trackMetaLead('marketing-contact')
     } catch (err) {
       console.error('Webhook error:', err)
     }

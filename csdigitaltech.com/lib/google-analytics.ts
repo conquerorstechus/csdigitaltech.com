@@ -1,8 +1,7 @@
 /**
- * The only optional tracking tag in this project is the existing GA4 property.
- * No Google Tag Manager container, Meta Pixel, or other advertising script is installed.
- * Marketing consent is stored and, when analytics is also allowed, applied to
- * Google consent signals. It does not load an additional marketing tag.
+ * GA4 loader. The other optional tag is the Meta Pixel (lib/meta-pixel.ts), which
+ * loads only with marketing consent. No Google Tag Manager container is installed.
+ * Marketing consent, when analytics is also allowed, is applied to Google consent signals.
  */
 export const GA_MEASUREMENT_ID = 'G-S0TVKR1DTW'
 
