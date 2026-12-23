@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { AlertTriangle, CheckCircle2 } from 'lucide-react'
 import { AUDIT_PRODUCT } from '@/lib/audit'
-import { getStripe, isStripeConfigured } from '@/lib/stripe'
+import { forwardPaidAuditOrder, loadPaidAuditOrder } from '@/lib/audit-order'
+import { isSquareConfigured } from '@/lib/square'
 
 export const metadata: Metadata = {
   title: 'Order confirmed | Cornerstone Digital Technologies',
@@ -11,27 +12,25 @@ export const metadata: Metadata = {
 
 export const dynamic = 'force-dynamic'
 
-async function loadPaidOrder(sessionId: string | undefined) {
-  if (!sessionId || !/^cs_[A-Za-z0-9_]+$/.test(sessionId) || !isStripeConfigured()) return null
-  try {
-    const session = await getStripe().checkout.sessions.retrieve(sessionId)
-    if (session.metadata?.product !== AUDIT_PRODUCT.key || session.payment_status !== 'paid') return null
-    return {
-      websiteUrl: session.metadata?.website_url ?? '',
-      email: session.customer_details?.email ?? session.customer_email ?? '',
-    }
-  } catch {
-    return null
-  }
-}
-
 export default async function AuditSuccessPage({
   searchParams,
 }: {
-  searchParams: Promise<{ session_id?: string }>
+  searchParams: Promise<{ order_id?: string; orderId?: string; transactionId?: string }>
 }) {
-  const { session_id } = await searchParams
-  const order = await loadPaidOrder(session_id)
+  const params = await searchParams
+  const orderId = params.order_id || params.orderId
+  const paymentId = params.transactionId
+  const order =
+    isSquareConfigured() && (orderId || paymentId) ? await loadPaidAuditOrder({ orderId, paymentId }) : null
+
+  // Without a webhook signature key the webhook can't be verified, so forward from here.
+  if (order && !process.env.SQUARE_WEBHOOK_SIGNATURE_KEY) {
+    try {
+      await forwardPaidAuditOrder(order)
+    } catch (error) {
+      console.error('[square] Audit paid, but order forwarding failed', error)
+    }
+  }
 
   return (
     <main className="bg-gray-50">

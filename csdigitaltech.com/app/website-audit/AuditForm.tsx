@@ -39,7 +39,7 @@ export default function AuditForm() {
         setSubmitting(false)
         return
       }
-      // Hand off to Stripe's hosted checkout page.
+      // Hand off to Square's hosted checkout page.
       window.location.assign(result.url)
     } catch {
       setError('We could not reach the server. Please check your connection and try again.')
@@ -88,7 +88,7 @@ export default function AuditForm() {
           id="notes"
           name="notes"
           rows={3}
-          maxLength={450}
+          maxLength={255}
           placeholder="e.g. slow on mobile, low Google rankings, not getting leads"
           className={inputClass}
         />
@@ -123,7 +123,7 @@ export default function AuditForm() {
 
       <p className="flex items-center justify-center gap-1.5 text-xs text-gray-500">
         <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-        Secure payment by Stripe. We never see your card details.
+        Secure payment by Square. We never see your card details.
       </p>
     </form>
   )

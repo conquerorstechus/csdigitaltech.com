@@ -86,3 +86,50 @@ export function verifySquareWebhookSignature(
   if (expectedBuffer.length !== receivedBuffer.length) return false
   return timingSafeEqual(expectedBuffer, receivedBuffer)
 }
+
+export type SquareMoney = { amount?: number; currency?: string }
+
+export type SquarePayment = {
+  id?: string
+  status?: string
+  order_id?: string
+  created_at?: string
+  buyer_email_address?: string
+  amount_money?: SquareMoney
+}
+
+export type SquareOrderSummary = {
+  id?: string
+  location_id?: string
+  metadata?: Record<string, string>
+  tenders?: Array<{ id?: string; payment_id?: string }>
+  total_money?: SquareMoney
+}
+
+const SQUARE_ID_PATTERN = /^[A-Za-z0-9_-]{8,192}$/
+
+export function isSquareId(value: string | undefined): value is string {
+  return Boolean(value && SQUARE_ID_PATTERN.test(value))
+}
+
+/** Returns null when the payment can't be fetched (bad id, not found, API error). */
+export async function retrieveSquarePayment(paymentId: string): Promise<SquarePayment | null> {
+  if (!isSquareId(paymentId)) return null
+  try {
+    const body = await squareRequest<{ payment?: SquarePayment }>(`/v2/payments/${paymentId}`)
+    return body.payment ?? null
+  } catch {
+    return null
+  }
+}
+
+/** Returns null when the order can't be fetched (bad id, not found, API error). */
+export async function retrieveSquareOrder(orderId: string): Promise<SquareOrderSummary | null> {
+  if (!isSquareId(orderId)) return null
+  try {
+    const body = await squareRequest<{ order?: SquareOrderSummary }>(`/v2/orders/${orderId}`)
+    return body.order ?? null
+  } catch {
+    return null
+  }
+}

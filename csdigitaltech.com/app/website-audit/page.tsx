@@ -24,7 +24,7 @@ const covers = [
 
 const steps = [
   { icon: ClipboardCheck, title: 'Tell us your site', body: 'Enter your website address and where to send the report.' },
-  { icon: CreditCard, title: `Pay ${AUDIT_PRODUCT.priceLabel}`, body: 'Checkout is handled securely by Stripe.' },
+  { icon: CreditCard, title: `Pay ${AUDIT_PRODUCT.priceLabel}`, body: 'Checkout is handled securely by Square.' },
   { icon: Mail, title: 'Get your report', body: `We email your audit within ${AUDIT_PRODUCT.turnaround}.` },
 ]
 
