@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/marketing/ui/button"
 import { SCHEDULE_APPOINTMENT_URL } from "@/lib/marketing/utils"
-import { Check, Star } from "lucide-react"
+import { Check } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import type { PortfolioExample } from "@/data/marketing/portfolio-examples"
@@ -201,12 +201,7 @@ export function HeroSection() {
             {/* Badge */}
             <div className="inline-flex w-fit mb-6">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-magenta/20 border border-brand-magenta/40">
-                <div className="flex gap-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-[#FFBB1B] text-[#FFBB1B]" />
-                  ))}
-                </div>
-                <span className="text-sm font-medium text-gray-200">TOP 1% OF GLOBAL CREATIVE TALENT</span>
+                <span className="text-sm font-medium text-gray-200">Monthly plans · Cancel anytime</span>
               </div>
             </div>
 
@@ -263,7 +258,7 @@ export function HeroSection() {
             {/* Trust Line */}
             <div className="text-sm text-gray-200">
               <span>
-                Trusted by <strong className="text-white"> Growing Brands & Businesses</strong>
+                Sample work and plan prices are on this page.
               </span>
             </div>
           </div>

@@ -7,40 +7,31 @@ export function FeaturesSection() {
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Card 1: Top 1% Talent */}
+          {/* Card 1: Monthly delivery */}
           <div className="group bg-gradient-to-br from-[#F9FAFB] to-gray-50 border border-gray-300 rounded-2xl p-8 hover:shadow-lg transition-all hover:scale-105 duration-300">
             <div className="mb-6">
               <span className="inline-block px-3 py-1 text-xs font-semibold text-[#F00084] bg-[#F3F4F6] rounded-full mb-4">
-                Fully Managed Creative Talent
+                Done for you
               </span>
               <h3 className="text-2xl sm:text-3xl font-bold text-gray-900">
-                Top 1% of global creative talent
+                A monthly marketing team, without hiring one
               </h3>
             </div>
 
-            <div className="relative h-48 flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-br from-brand-magenta/10 to-cyan-400/10 rounded-xl blur-2xl" />
-              <div className="relative grid grid-cols-2 gap-4 w-full">
-                {[
-                  { name: "Chris Meadow", role: "Graphic Designer", color: "from-purple-400 to-pink-400" },
-                  { name: "Sarah Chen", role: "Video Editor", color: "from-brand-magenta to-cyan-400" },
-                  { name: "Carla Rodriguez", role: "Social Media", color: "from-orange-400 to-pink-400" },
-                  { name: "Jordan Kim", role: "UI/UX Designer", color: "from-green-400 to-cyan-400" },
-                ].map((person, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-white/80 backdrop-blur border border-white/50 rounded-xl p-3 text-center shadow-lg hover:shadow-xl transition-shadow"
-                  >
-                    <div
-                      className={`w-12 h-12 rounded-full bg-gradient-to-br ${person.color} mx-auto mb-2`}
-                    />
-                    <p className="text-xs font-semibold text-gray-900 truncate">
-                      {person.name.split(" ")[0]}
-                    </p>
-                    <p className="text-xs text-[#6B7280]">{person.role}</p>
-                  </div>
-                ))}
-              </div>
+            <div className="space-y-3">
+              {[
+                "Flyers designed in your branding",
+                "Emails written and laid out",
+                "SEO blog posts for your site",
+                "Local SEO work listed in your plan",
+              ].map((item) => (
+                <div
+                  key={item}
+                  className="flex items-center gap-3 p-3 bg-white/80 rounded-lg border border-gray-200"
+                >
+                  <span className="text-sm text-gray-900 font-medium">{item}</span>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -139,10 +130,10 @@ export function FeaturesSection() {
 
             <div className="space-y-3">
               {[
-                { label: "Upgrade/Downgrade", icon: "↕️" },
+                { label: "Switch plans", icon: "↕️" },
                 { label: "Cancel anytime", icon: "✕" },
-                { label: "Pause anytime", icon: "⏸" },
-                { label: "No contracts", icon: "📋" },
+                { label: "CRM included", icon: "📋" },
+                { label: "No long-term contract", icon: "✓" },
               ].map((item, idx) => (
                 <div
                   key={idx}

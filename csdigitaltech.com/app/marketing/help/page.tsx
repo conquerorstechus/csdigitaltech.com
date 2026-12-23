@@ -45,9 +45,9 @@ const FAQ_GROUPS = [
           'Results timeline varies by service. Most clients see initial engagement within 1-2 weeks, with significant improvements within 1-3 months depending on the service and campaign goals.',
       },
       {
-        question: "What's your client satisfaction rate?",
+        question: "How can I check the work before I buy?",
         answer:
-          "We maintain a 99% client satisfaction rate. We're committed to delivering exceptional results.",
+          "Sample flyers and posts are on the Marketing page, and each plan lists the monthly deliverables and price. You can review those before you start.",
       },
       {
         question: 'Will I know what you are working on?',

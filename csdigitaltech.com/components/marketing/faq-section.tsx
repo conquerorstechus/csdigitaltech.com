@@ -18,7 +18,7 @@ const faqItems = [
   {
     id: 3,
     question: "What makes your services more affordable than traditional marketing agencies?",
-    answer: "We use a streamlined workflow and global creative talent to deliver premium digital marketing services at up to 80% lower costs than traditional agencies — without compromising quality."
+    answer: "Starter is $99/month, Growth is $499/month, and Scale is $999/month. Each plan lists the flyers, emails, blogs, and SEO included, and CRM is included with every plan."
   },
   {
     id: 4,

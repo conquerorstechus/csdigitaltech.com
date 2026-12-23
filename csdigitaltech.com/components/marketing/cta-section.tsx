@@ -14,7 +14,7 @@ export function CTASection() {
         {/* Badge */}
         <div className="inline-flex items-center gap-2 mb-8 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full">
           <Sparkles className="w-4 h-4 text-[#F00084]" />
-          <span className="text-sm font-semibold text-white">Limited Time Offer</span>
+          <span className="text-sm font-semibold text-white">Starter, Growth, and Scale</span>
         </div>
 
         {/* Main Heading */}
@@ -54,7 +54,7 @@ export function CTASection() {
 
         {/* Trust signal */}
         <p className="mt-12 text-gray-200 text-sm">
-          Join 50+ growing businesses already transforming their social media presence
+          Compare the plans and sample work on this page before you start.
         </p>
       </div>
     </section>

@@ -57,7 +57,7 @@ export function WhyChooseUsSection() {
             {/* Highlighted Warning Box */}
             <div className="bg-gradient-to-r from-red-50 to-orange-50 border border-red-200 rounded-2xl p-4 mt-8">
               <p className="text-gray-900 font-bold italic text-sm">
-                Hiring a full-time marketer can cost <span className="text-black-600">$999 / month.</span>
+                A full-time marketer is a salary. These plans start at $99/month.
               </p>
             </div>
           </div>
@@ -73,7 +73,7 @@ export function WhyChooseUsSection() {
               THE SOLUTION
             </h3>
             <h4 className="text-2xl font-bold text-gray-900 mb-6 leading-tight">
-              Your Complete Social Media Team — For Less Than the Cost of a Coffee Per Day
+              Monthly content, email, and SEO in one published plan
             </h4>
 
             <p className="text-[#6B7280] mb-8 font-medium text-sm">
