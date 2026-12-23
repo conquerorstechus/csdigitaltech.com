@@ -212,13 +212,13 @@ export function HeroSection() {
 
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-5xl font-bold text-white leading-tight mb-6 text-pretty">
-              Expert social media management from{" "}
-              <span className="text-[#F00084]">only $99/mo</span>
+              Marketing plans from{" "}
+              <span className="text-[#F00084]">$99/mo</span>
             </h1>
 
             {/* Subheading and Description */}
             <p className="text-lg text-gray-200 mb-8 leading-relaxed">
-              Stop struggling with social media. Get <strong>8+ high-quality posts every month</strong> — without hiring a marketing team. We create, design, and schedule your content so your brand stays active, visible, and growing.
+              Pick Starter, Growth, or Scale. Each plan includes flyers, email, blogs, SEO, and CRM, so you can start without a custom quote.
             </p>
 
             {/* What You Get Section */}
@@ -227,7 +227,7 @@ export function HeroSection() {
               <div className="space-y-3">
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-50">Done-for-you social media management</span>
+                  <span className="text-gray-50">Done-for-you flyers, email, blogs, and SEO</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#F00084] flex-shrink-0 mt-0.5" />
@@ -250,7 +250,7 @@ export function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link href="#build-your-plan">
                 <Button size="lg" className="bg-[#F00084] text-white hover:bg-white hover:text-gray-900 px-8 py-6 text-lg font-semibold">
-                  Build your plan
+                  See the plans
                 </Button>
               </Link>
               <Link href={SCHEDULE_APPOINTMENT_URL} target="_blank" rel="noopener noreferrer">

@@ -17,7 +17,7 @@ const FAQ_GROUPS = [
       {
         question: 'How much does your service cost?',
         answer:
-          'Our services are affordably priced, starting from $99/mo. Pricing varies by service: static and video ads start from $149, while Meta Ads and Google Ads management start from $549/mo. Visit our Pricing page for detailed information on each service tier.',
+          'Plans are $99, $499, or $999 per month. Starter covers flyers, email, a blog post, and foundation SEO. Growth adds more content, local posting, and stronger SEO. Scale adds ads management and cold email outreach. CRM is included with every plan.',
       },
       {
         question: 'Do you work with small businesses?',
@@ -32,7 +32,7 @@ const FAQ_GROUPS = [
       {
         question: 'Can I combine more than one service?',
         answer:
-          'Yes. Many clients pair a creative service, such as static ads or video ads, with a management service like Meta Ads or Google Ads, so the creatives and the campaigns that run them work together. The Pricing page lets you configure each service.',
+          'Yes. Each monthly plan already combines content, email, blogs, and SEO. Scale also includes ads management and cold email outreach.',
       },
     ],
   },
@@ -179,10 +179,10 @@ export default function HelpCenter() {
             Explore our services
           </h2>
           <p className="text-gray-600 mb-4">
-            Build a plan, or read the policies before you start.
+            Choose a plan, or read the policies before you start.
           </p>
           <ul className="grid gap-2 sm:grid-cols-2 text-brand-magenta">
-            <li><Link href="/marketing#build-your-plan" className="hover:underline">Build your plan</Link></li>
+            <li><Link href="/marketing#build-your-plan" className="hover:underline">See the plans</Link></li>
             <li><Link href="/marketing/contact" className="hover:underline">Contact</Link></li>
             <li><Link href="/marketing/terms" className="hover:underline">Terms of Service</Link></li>
             <li><Link href="/marketing/privacy" className="hover:underline">Privacy Policy</Link></li>

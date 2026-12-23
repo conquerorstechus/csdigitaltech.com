@@ -4,8 +4,11 @@ export const CHECKOUT_CART_STORAGE_KEY = 'conquerors-checkout-services-v1'
 
 export const CHECKOUT_REVIEW_FORM_STORAGE_KEY = 'conquerors-checkout-review-form-v1'
 
-/** Persisted after "Submit Request" for `/marketing/checkout/success` (see localStorage.setItem("orderData", ...)). */
+/** Legacy confirmation payload. Paid orders are confirmed from Square, not this key. */
 export const ORDER_DATA_STORAGE_KEY = 'orderData'
+
+/** Square order id saved before redirecting to hosted checkout. */
+export const PENDING_SQUARE_ORDER_KEY = 'csdt-square-order-id'
 
 export type StoredOrderServiceLine = {
   name: string

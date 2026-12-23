@@ -53,7 +53,7 @@ const faqItems = [
   {
     id: 10,
     question: "Are there contracts or long-term commitments?",
-    answer: "No long-term contracts required. We offer flexible plans starting at $99/month so you can scale your digital marketing services as your business grows."
+    answer: "No long-term contracts required. Choose Starter at $99/month, Growth at $499/month, or Scale at $999/month, and cancel anytime."
   },
   {
     id: 11,
