@@ -13,6 +13,8 @@ import LeadConnectorWidget from "@/components/ui/LeadConnectorWidget"
 import CookieConsent from "@/components/cookie-consent/CookieConsent"
 import { SITE_NAME, SITE_URL } from "@/lib/site"
 import { ogImage } from "@/lib/og"
+import StructuredData from "@/components/ui/StructuredData"
+import { siteJsonLd } from "@/lib/json-ld"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -77,6 +79,7 @@ export default function RootLayout({
         <meta name="google-site-verification" content="ADSA5Li8wGXyc8528cNUQt68EJo2c6RNHx3nV5pSX7Q" />
       </head>
       <body className="antialiased">
+        <StructuredData data={siteJsonLd()} />
         <CookieConsent>
           <Loader />
           <Header />

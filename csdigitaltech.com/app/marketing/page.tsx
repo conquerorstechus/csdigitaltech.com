@@ -9,12 +9,15 @@ import { ClientReviewsSection } from "@/components/marketing/client-reviews"
 import { FeaturesSection } from "@/components/marketing/features-section"
 import { FAQSection } from "@/components/marketing/faq-section"
 import { CTASection } from "@/components/marketing/cta-section"
+import StructuredData from "@/components/ui/StructuredData"
+import { marketingPageJsonLd } from "@/lib/json-ld"
 
 export const metadata = marketingMeta("/marketing")
 
 export default function HomePage() {
   return (
     <main className="min-h-screen">
+      <StructuredData data={marketingPageJsonLd()} />
       <HeroSection />
       <PlanBuilder />
       <SocialChannels />

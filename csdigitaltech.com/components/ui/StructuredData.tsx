@@ -1,19 +1,21 @@
-'use client';
+type JsonLd = Record<string, unknown> | Array<Record<string, unknown>>
 
-import Script from 'next/script';
-
-interface StructuredDataProps {
-  data: any;
+function serializeJsonLd(data: Record<string, unknown>) {
+  return JSON.stringify(data).replace(/</g, '\\u003c')
 }
 
-export default function StructuredData({ data }: StructuredDataProps) {
+export default function StructuredData({ data }: { data: JsonLd }) {
+  const graphs = Array.isArray(data) ? data : [data]
+
   return (
-    <Script
-      id="structured-data"
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(data),
-      }}
-    />
-  );
+    <>
+      {graphs.map((graph, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(graph) }}
+        />
+      ))}
+    </>
+  )
 }

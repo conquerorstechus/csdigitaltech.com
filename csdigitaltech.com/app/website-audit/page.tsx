@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { CheckCircle2, ClipboardCheck, CreditCard, Mail } from 'lucide-react'
 import { getComprehensiveMetadata } from '@/lib/seo-metadata'
 import { AUDIT_PRODUCT } from '@/lib/audit'
+import StructuredData from '@/components/ui/StructuredData'
+import { websiteAuditJsonLd } from '@/lib/json-ld'
 import AuditForm from './AuditForm'
 
 export const metadata = getComprehensiveMetadata(
@@ -37,6 +39,7 @@ export default async function WebsiteAuditPage({
 
   return (
     <main className="bg-white">
+      <StructuredData data={websiteAuditJsonLd(AUDIT_PRODUCT.priceLabel, AUDIT_PRODUCT.turnaround)} />
       <section className="bg-gradient-to-b from-gray-50 to-white">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-start lg:px-8 lg:py-20">
           <div>

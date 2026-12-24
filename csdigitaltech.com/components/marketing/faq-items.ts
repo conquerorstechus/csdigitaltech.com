@@ -1,0 +1,89 @@
+export const MARKETING_FAQ_ITEMS = [
+  {
+    id: 1,
+    question: 'What services do you offer in digital marketing and creative solutions?',
+    answer:
+      'We provide full-service digital marketing solutions, including social media management,  SEO services, graphic design, content writing, branding, and lead generation strategies to help businesses grow online.',
+  },
+  {
+    id: 2,
+    question: 'How does your social media management service help my business grow?',
+    answer:
+      'Our social media management services create professional branded content, increase engagement, improve brand visibility, and attract new customers through strategic posting, audience targeting, and performance optimization.',
+  },
+  {
+    id: 3,
+    question: 'What makes your services more affordable than traditional marketing agencies?',
+    answer:
+      'Starter is $99/month, Growth is $499/month, and Scale is $999/month. Each plan lists the flyers, emails, blogs, and SEO included, and CRM is included with every plan.',
+  },
+  {
+    id: 4,
+    question: 'Do you offer custom website development for small businesses and startups?',
+    answer:
+      'Yes. We build responsive, SEO-friendly websites designed for speed, mobile optimization, and conversions — helping small businesses, startups, and eCommerce brands establish a strong online presence.',
+  },
+  {
+    id: 5,
+    question: 'How can SEO services improve my website ranking on Google?',
+    answer:
+      'Our search engine optimization (SEO) strategies improve keyword rankings, increase organic traffic, enhance website performance, and help your business appear in local and global search results.',
+  },
+  {
+    id: 6,
+    question: 'What type of graphic design services do you provide?',
+    answer:
+      'We create professional graphic design solutions including logos, social media graphics, brand identity kits, advertisements, marketing materials, and promotional designs that strengthen brand recognition.',
+  },
+  {
+    id: 7,
+    question: 'Do you provide content writing for websites, blogs, and social media?',
+    answer:
+      'Yes. Our SEO content writing services include blog articles, website copy, social media captions, product descriptions, and marketing content designed to improve search visibility and audience engagement.',
+  },
+  {
+    id: 8,
+    question: 'Can you help generate leads and increase online sales?',
+    answer:
+      'Absolutely. We implement lead generation strategies, conversion-focused design, targeted advertising, and marketing funnels to attract qualified prospects and increase sales.',
+  },
+  {
+    id: 9,
+    question: 'Are your digital marketing strategies suitable for local businesses?',
+    answer:
+      'Yes. Our local SEO and digital marketing solutions help businesses rank in local searches, attract nearby customers, and improve visibility in their service areas.',
+  },
+  {
+    id: 10,
+    question: 'Are there contracts or long-term commitments?',
+    answer:
+      'No long-term contracts required. Choose Starter at $99/month, Growth at $499/month, or Scale at $999/month, and cancel anytime.',
+  },
+  {
+    id: 11,
+    question: 'How do I get started with your  marketing services?',
+    answer:
+      "Simply schedule a Free Demo Call. We'll analyze your current online presence, identify growth opportunities, and recommend the best digital marketing strategy tailored to your business goals.",
+  },
+  {
+    id: 12,
+    question: 'How quickly do you start?',
+    answer: 'Most clients receive their first content batch within 72 hours.',
+  },
+  {
+    id: 13,
+    question: 'Do I need to provide content?',
+    answer:
+      'No, you don’t need to provide the content—our team will take care of the creative work. However, if you’d like to share any content, you’re welcome to do so.',
+  },
+  {
+    id: 14,
+    question: 'Which platforms do you support?',
+    answer: 'We support major platforms including Instagram, Facebook, LinkedIn, and more.',
+  },
+  {
+    id: 15,
+    question: 'Can I cancel anytime?',
+    answer: 'Yes. There are no long-term contracts.',
+  },
+]

@@ -3436,15 +3436,11 @@ export function getComprehensiveMetadata(
   canonicalUrl?: string
 ) {
   const metadata = getMetadata(pageTitle, pageDescription, pagePath, imagePath, keywords);
-  const structuredData = getStructuredData(pageTitle, pageDescription, pagePath, pageType);
 
   return {
     ...metadata,
     alternates: {
       canonical: canonicalUrl || pagePath
-    },
-    other: {
-      "structured-data": JSON.stringify(structuredData),
     },
   };
 }
